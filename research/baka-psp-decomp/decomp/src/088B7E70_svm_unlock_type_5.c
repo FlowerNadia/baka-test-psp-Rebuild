@@ -1,0 +1,2 @@
+typedef struct{void(*fn)(s32);s32 arg;}CB;extern volatile CB D_08AE57D0;extern volatile s32 D_08AE57BC,D_08AE57C0;extern char D_0894C86C[];extern void svm_report_errorf(char*,s32,s32,...);
+void svm_unlock_type_5(void){if(D_08AE57D0.fn){D_08AE57BC--;if(D_08AE57BC==0){if(D_08AE57C0!=5)svm_report_errorf(D_0894C86C,D_08AE57C0,5);D_08AE57C0=0;}D_08AE57D0.fn(D_08AE57D0.arg);}}

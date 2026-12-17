@@ -1,0 +1,1 @@
+s32 setup_step_position_to_target(volatile s16*p,s8 step,s16 target,u8 flag){s32 x,v,r=0; struct {s32 old,delta;} a;if(!p)return 1;a.old=*p;a.delta=step;*p=a.old+a.delta;x=*p;if(a.delta>0){if(x>=target)r=1;}else {if(x<=target)r=1;}if(r){v=target;if(!flag)v=x;*p=v;}return r;}

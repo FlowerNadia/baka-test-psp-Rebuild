@@ -1,0 +1,3 @@
+extern void *ACSSND_GetAdxt(void*,s32);extern void *ACSSND_GetAixp(void*,s32);extern s32 aixp_get_track_handle(void*,s32);extern void adxt_dispatch_ahx_detach(s32);extern void acs_report_error(char*);extern char D_0894CCD0[],D_0894CD00[];
+#define I(a,o) (*(s32*)((u8*)(a)+(o)))
+void ACSSND_DetachAhx(void*a){s32 i,n;if(!I(a,0x58)){acs_report_error(D_0894CD00);return;}if(!I(a,0xA0)){acs_report_error(D_0894CCD0);return;}for(i=0;i<I(a,0xA8);i++){if(I(a,0x9C)==1)n=aixp_get_track_handle(ACSSND_GetAixp(a,i),0);else n=(s32)ACSSND_GetAdxt(a,i);adxt_dispatch_ahx_detach(n);}}

@@ -1,0 +1,2 @@
+s32 sound_play_rotating_effect(s32);s32 extras_step_selection(void*,s32,s32);s32 extras_begin_scroll(s32,s32,s32,s32*);s32 extras_track_update_selection(s32,s32);s32 render_track_title_rows();extern s32 extras_menu_state;
+s32 extras_track_cursor_down(void){void *p; p=(u8*)&extras_menu_state+0x154;extras_begin_scroll(1,1,12,&extras_menu_state);extras_step_selection((u8*)p+0x27,10,1);*((s8*)p+0x24)=1;extras_track_update_selection(0,0);render_track_title_rows();sound_play_rotating_effect(2);return 0;}

@@ -1,0 +1,4 @@
+typedef struct {u32 hash;s32 len,value;char data[32];} CacheEntry;
+extern char crifs_default_prefix[];extern s32 CountAsciiBeforeColon(char*);extern CacheEntry*crifs_find_binder_record(char*,s32);extern void libc_copy_bytes(void*,void*,s32);extern u32 crifs_hash_binder_name(void*,s32);
+static inline char *base(void){return crifs_default_prefix;}
+CacheEntry*crifs_upsert_binder_record(char*a,s32 v){s32 n=CountAsciiBeforeColon(a);CacheEntry*p=crifs_find_binder_record(a,n);if(!p){u32 i;p=(CacheEntry*)(base()+32);for(i=0;i<16;i++,p++){if(!p->value)break;}if(i>=16)return 0;}libc_copy_bytes(p->data,a,n);p->data[n]=0;u32 hash=crifs_hash_binder_name(p->data,n);p->len=n;p->value=v;p->hash=hash;return p;}

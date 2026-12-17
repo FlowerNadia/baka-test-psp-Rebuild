@@ -1,0 +1,2 @@
+extern s32 board_tile_count(void),board_tile_id(s32),board_tile_price(s32);
+s32 board_cpu_mean_property_price(void){s32 sum=0;u8 count=0;s32 i=0;for(;i<board_tile_count();i++){u8 index=i;if(board_tile_id(index)>=10){sum+=board_tile_price(index);count++;}}s32 result;switch(count){case 0:return 0;default:result=(s32)((f32)sum/(f32)count);break;}return result;}

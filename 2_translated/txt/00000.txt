@@ -1,49 +1,49 @@
 [0000]
 Mizuki Himeji
 **********
-O-Ok! I'm going to begin the explanation!
-Everyone, please take your seats!
+O-Ok! I'm going to begin the
+explanation! Everyone, please
+take your seats!
 
 --------------------
 [0001]
 Minami Shimada
 **********
-Aki!　Hurry up and sit down!
+Aki! Hurry up and sit down!
 
 --------------------
 [0002]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
-Haha!~ 
-...
+Yes ma'am!
 
 --------------------
 [0003]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
-Wait ... what I'm kneeling for?!
+...Is what I WOULD say if we
+had anything to sit down on!
 
 --------------------
 [0004]
 Kouta Tsuchiya
 **********
-Just do what she says. 
-It's our fate as men to obey...
+Just deal with it. It's our fate
+as men to obey...
 
 --------------------
 [0005]
 Yuuji Sakamoto
 **********
-Those suits sure make them look 
+Those suits sure do make them look
 intimidating.
 
 --------------------
 [0006]
 Kouta Tsuchiya
 **********
-...With glasses, too.
-The essence of intimidation is in 
-those glasses.
+The glasses, too.
+They really bring the look together.
 
 --------------------
 [0007]
@@ -52,90 +52,85 @@ Mizuki Himeji
 What's the matter, everyone?
 Why are you looking at us like that?
 
-
 --------------------
 [0008]
-Male S
+Male Student
 **********
-Himeji, please try to look stricter!
+Himeji, there's no need to be polite!
 Don't be nice, please abuse us!
 
 --------------------
 [0009]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
 What kind of weirdo would ask Himeji
 to do something like that?!
 
 --------------------
 [0010]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
-I could understand asking to marry her...
-But begging for abuse? 
-I can't stand for that!
+I could understand asking for her hand
+in marriage... But begging for abuse?
+I won't stand for that!
 
 --------------------
 [0011]
 Kouta Tsuchiya
 **********
-...... Rewards should be shared.
+I guess you two will just have
+to share her.
 
 --------------------
 [0012]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
 Wait, what?
-Muttsurini, I'm pretty sure you've got 
-the wrong idea.
+I think you've got the wrong idea.
 
 --------------------
 [0013]
 Kouta Tsuchiya
 **********
-...I think it's pretty clear
-If I had to decribe you, Akihisa,
-I'd say you're a M (Masochist).
-
+To the contrary. I think it's pretty clear
+that you're both masochists.
 
 --------------------
 [0014]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
-No way! I may be an idiot, 
-but I am definitely not a M!
-
+No way! I may be an idiot, but I am
+definitely not a masochist!
 
 --------------------
 [0015]
 Yuuji Sakamoto
 **********
-It must've felt pretty good disobeying
-Shimada earlier, huh?
+You must really love it when
+Shimada punishes you, huh?
 
 --------------------
 [0016]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
-Yeah, ...... losing consciousness is
-addictive. Especially that moment right
-before ...,No, I'm not like that at all!
+Yeah... That moment of euphoria
+right before I lose consciousness?
+That moment... DOESN'T EXIST!
 
 --------------------
 [0017]
 Hideyoshi Kinoshita
 **********
-Well, Akishisa does seem to have a thing
+Akihisa does seem to have a thing
 for suffering.
 
 --------------------
 [0018]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
 I told you already! I'm no masochist!
 Yuuji is more of a masochist than me!
-He and Kiris-
-
+He and Shouko-
 
 --------------------
 [0019]
@@ -145,60 +140,62 @@ For the last time, Aki, sit down!
 
 --------------------
 [0020]
-Author (Stage Direction orginally)
+(Stage Directions)
 **********
-Let's go back to when this all began.
+Let's go back a bit,
+to when this all began.
 
 --------------------
 [0021]
-Kaoru Todo
+Kaoru Toudou
 **********
 I don't have much time, so I'll be brief.
-I know it's sudden, but starting today,
-you will be testing a new summoner system
+Starting today, you will be testing a
+new summoner system.
 
 --------------------
 [0022]
-Kaoru Todo
+Kaoru Toudou
 **********
 Because of the large gap in test scores,
-I think you'll agree that this change in
-the system will be to your advantage.
+I think you'll agree that a change in
+system will be to your advantage.
 
 --------------------
 [0023]
-Kaoru Todo
+Kaoru Toudou
 **********
 Now, I'll go over the rules. I'll only
-explain these once, so listen carefully.
+explain these once, so you better
+listen carefully.
 
 --------------------
 [0024]
-Aki&Yu (Yoshii Akihisa Yoshii & Yuuji Sakamoto)
+Akihisa & Yuuji
 **********
-What the hell was that?!
+What the hell?!
 
 --------------------
 [0025]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
-Now what? Did anyone get any of that?
+Now what?
+Did anyone get any of that?
 
 --------------------
 [0026]
 Hideyoshi Kinoshita
 **********
-That's too bad. I guess we'll just have 
-to make it up as we go.
+That's too bad. I guess we'll just have
+to figure things out as we go along.
 
 --------------------
 [0027]
 Yuuji Sakamoto
 **********
-I understood that we're testing some kind
-of new Summoner Test System...
-But then I got lost.
-
+Here's what I understood:
+We're testing a new Summoner Test
+System, and... that's all I got.
 
 --------------------
 [0028]
@@ -211,11 +208,11 @@ she said, it'd have to be...
 [0029]
 Mizuki Himeji
 **********
-U-Um... perhaps...
+U-Um... Perhaps...
 
 --------------------
 [0030]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
 It'd be Himeji, of course!
 
@@ -223,9 +220,9 @@ It'd be Himeji, of course!
 [0031]
 Yuuji Sakamoto
 **********
-In that case, Himeji.
-Would you mind helping out 
-the rest of us idiots?
+In that case, Himeji, would you
+mind explaning things to the
+rest of us idiots?
 
 --------------------
 [0032]
@@ -238,7 +235,7 @@ should use the blackboard.
 [0033]
 Minami Shimada
 **********
-I'll help too.
+I'll help too!
 
 --------------------
 [0034]
@@ -252,49 +249,48 @@ on the blackboard for me?
 [0035]
 Minami Shimada
 **********
-Let's see. You will be using virtual
-currency to--Oh no! I'm getting
+Let's see... You will be using virtual
+currency to... Oh no! I'm getting
 chalk all over my clothes...
 
 --------------------
 [0036]
 Mizuki Himeji
 **********
-Oh... Me too...
+Oh... So am I...
 
 --------------------
 [0037]
 Kouta Tsuchiya
 **********
-If that's the case, try these.
+In that case, try these.
 
 --------------------
 [0038]
 Minami Shimada
 **********
-What are these?　Suits?
+What are these? Suits?
 
 --------------------
 [0039]
 Kouta Tsuchiya
 **********
-...If you're going to be teaching,
-these will fit best.
+If you're going to be teaching, you
+should look the part.
 
 --------------------
 [0040]
 Mizuki Himeji
 **********
-But wouldn't it be worse if we got these
-suits dirty?
+But wouldn't it be worse if we
+got these suits dirty?
 
 --------------------
 [0041]
 Kouta Tsuchiya
 **********
-...Don't worry about it.
-Get dirty... 
-the dirtier, the better...
+Don't worry about it.
+The dirtier, the better...
 
 --------------------
 [0042]
@@ -307,7 +303,6 @@ What do you think, Mizuki?
 Mizuki Himeji
 **********
 I don't know...
-What should we do?
 
 --------------------
 [0044]
@@ -319,41 +314,39 @@ Th-This is...!
 [0045]
 Minami Shimada
 **********
-We decided we'd wear them.
+We decided to wear them.
 And we added glasses too!
 
 --------------------
 [0046]
 Mizuki Himeji
 **********
-Well, Tsuchiya insisted,
-and we just couldn't refuse.I think it 
-really suits you, Minami, don't you?
-
+It was such a sweet gesture,
+we couldn't just turn Kouta down...
+I think it really suits you, Minami.
 
 --------------------
 [0047]
 Minami Shimada
 **********
-Y-You do?
+R-Really?
 What do you think, Aki?
 
 --------------------
 [0048]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
 (Of course it looks great on her.
-And that short skirt is really 
+And that short skirt is really
 showing off her legs...)
-
 
 --------------------
 [0049]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
 But compared to Himeji's figure, the
 flatness of the chest area is,
-how you say... disappointing.
+how you say... super disappointing.
 
 --------------------
 [0050]
@@ -363,27 +356,25 @@ I'll show you disappointing!
 
 --------------------
 [0051]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
-M-M-Minami! Stop!
-Judo's against the rules!
-Uncle! Uncleeeee! Uncle uncle uncle!!!
-
+M-M-M-Minami! Stop! Judo's against
+the rules! O-Okay, I give! Uncle!
+Uncle uncle uncle uncle!!!
 
 --------------------
 [0052]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
 Aaaaaaaaaghhhhh!
 
 --------------------
 [0053]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
 ...And now, we're back to the present.
-I was ready for the explanation, so
+I was all ready for the explanation, so
 how did I end up in that situation...?
-
 
 --------------------
 [0054]
@@ -394,14 +385,14 @@ do with you perving out on their suits?
 
 --------------------
 [0055]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
 Th-That's... Ok, yes, maybe, but...
 You were too, Yuuji!
 
 --------------------
 [0056]
-????? （Shouko)
+???
 **********
 Is that so?
 
@@ -419,7 +410,6 @@ Shouko Kirishima
 Yuuji, affairs will not be tolerated.
 You're not allowed to look at anyone
 but me.
-
 
 --------------------
 [0059]
@@ -440,36 +430,35 @@ Himeji, Shimada, what's with the suits?
 [0061]
 Kouta Tsuchiya
 **********
-And here... is the master of dominance
-appeal.
+Given our situation, we needed
+something that looked... stern.
 
 --------------------
 [0062]
 Shouko Kirishima
 **********
-I understand.
-If that's what you like, 
-then I shall join them.
+So that's how it is... In that case,
+I think I'll join them.
 
 --------------------
 [0063]
 Kouta Tsuchiya
 **********
-...H-mn! ...H-mn!
-
+...Hngh! Nnnnnghh...!
 
 --------------------
 [0064]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
-Wow! A female teacher that breathes
-sophistication, it's almost too perfect!
+Wow, she looks like a real teacher!
+That intellectual aura, it's almost
+too perfect!
 
 --------------------
 [0065]
 Shouko Kirishima
 **********
-...Yuuji, it's okay to look.
+Yuuji, it's okay to look.
 Come closer.
 
 --------------------
@@ -477,8 +466,8 @@ Come closer.
 Yuuji Sakamoto
 **********
 Come closer?!
-Himeji, could you hurry up and start 
-the explanation?
+Himeji, would you hurry it up
+a little with that explanation?
 
 --------------------
 [0067]
@@ -492,8 +481,8 @@ attention to the blackboard!
 [0068]
 Mizuki Himeji
 **********
-Here, I've written each of the key points
-that we are going to cover.
+Here, we've written each of the key
+points that we are going to cover.
 
 --------------------
 [0069]
@@ -515,16 +504,14 @@ avatars.
 [0071]
 Minami Shimada
 **********
-It won't be like the war between clases.
-This time, four people from each class
-will be playing in a single match.
-
+Instead of the usual class-wide Wars,
+four people from any class will be
+dueling in a single match...
 
 --------------------
 [0072]
 Shouko Kirishima
 **********
-Additionally,
 A player who is able to win three times
 in a row will receive a prize.
 
@@ -538,11 +525,10 @@ will be able to choose their own prize.
 
 --------------------
 [0074]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
-Seriously?!
-That means we can get
-anything we want?!
+Seriously? Does that mean we can
+pick anything we want?
 
 --------------------
 [0075]
@@ -550,7 +536,7 @@ Mizuki Himeji
 **********
 Right. I think that's what the Principal
 meant when she said that the change
-in system would be ''to our advantage''.
+in system would be ''to our advantage.''
 
 --------------------
 [0076]
@@ -562,11 +548,10 @@ I doubt I could pull that off.
 
 --------------------
 [0077]
-Miharu Shimizu Miharu
+Miharu Shimizu
 **********
-But, I can! I'll do my very best 
-just for you Onee-Sama!
-(Transl Note: Onee-Sama is a yuri Trope)
+But I could! And I'll do my very best
+just for you! Did you miss me, baby?
 
 --------------------
 [0078]
@@ -577,11 +562,11 @@ Shouldn't you be in Class D?
 
 --------------------
 [0079]
-Miharu Shimizu Miharu
+Miharu Shimizu
 **********
-Wherever my Onee-Sama goes,
-I shall follow!
-Because Miharu loves her Onee-Sama!
+Wherever my lover goes, so shall I
+follow! That's how you know I love
+you so much, my little honey bunch!
 
 --------------------
 [0080]
@@ -592,76 +577,76 @@ that way! Give it up already!
 
 --------------------
 [0081]
-Miharu Shimizu Miharu
+Miharu Shimizu
 **********
-Don't lie! I know Onee-Sama loves Miharu!
-Just yesterday, you wouldn't stop 
-telling Miharu ... in my dreams at least.
+No way! I know you love me, baby!
+Just last night, in my dreams, you
+kept telling me, over and over...!
 
 --------------------
 [0082]
 Minami Shimada
 **********
-I would never! 
-How many times do I have to say it? 
-I like boys! I'm just a regular girl!
+I did not!
+How many times do I have to say it?
+I like boys!
 
 --------------------
 [0083]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
-Minami and Miharu are just 
-as close as ever, huh?
-...Oh, right! About that prize
+Minami and Miharu are just as close as
+ever, huh? Oh, right! About that prize...
 
 --------------------
 [0084]
 Yuuji Sakamoto
 **********
-Winning three times in a row is quite 
-the order,but it seems appropriate for
-the reward.
+Winning three times in a row is quite
+the tall order, but it seems appropriate,
+given the reward.
 
 --------------------
 [0085]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
-What do you think, Muttsurini? 
-...Muttsurini?
+What do you think, Kouta?
+...Kouta?
 
 --------------------
 [0086]
 Kouta Tsuchiya
 **********
-(drip.. drip.. drip..)
+......
+*drip* *drip* *drip*
 
 --------------------
 [0087]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
-I didn't realize you were already lost in
-fantasies. As expected of Muttsurini,he's
+Ah, classic Kouta. Looks like he's
+lost in those fantasies of his. He's
 definitely gonna be aiming for the top.
 
 --------------------
 [0088]
 Mizuki Himeji
 **********
-I-I will too!
-There's something I want right now,
-but my allowance can't afford it...
+Th-Then I will too! There's something
+I want right now, but I don't have
+enough money for it at the moment...
 
 --------------------
 [0089]
 Minami Shimada
 **********
-If everyone is going to try, then we 
-should too. Hey!, Aki!, what sort of
-prize would you want if you won?
+If everyone's trying, then I guess
+I should too. Say, Aki, what prize
+are you going to ask for?
 
 --------------------
 [0090]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
 Hmmm, I haven't decided yet.
 It's too bad that we can't all win.
@@ -670,32 +655,30 @@ It's too bad that we can't all win.
 [0091]
 Yuuji Sakamoto
 **********
-Oho... Say, Akihisa.
-Do you actually believe you'll be
-winning this thing?
+Oho... Don't tell me that you
+actually think you can beat me?
 
 --------------------
 [0092]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
 Of course. I don't play to lose.
 
 --------------------
 [0093]
-Miharu Shimizu Miharu
+Miharu Shimizu
 **********
-No way!Miharu is going to be the winner!
-Then, my Onee-Sama and Miharu will
+No way! I'm the one who's gonna win!
+When I do, my Cuddle Bunny and I will
 fall into the depths of love together!
 
 --------------------
 [0094]
 Shouko Kirishima
 **********
-Shouko Kirishima
-If we're comparing the depths of love,
-my love runs deepest.
-...so I will not lose.
+If we're comparing the depths
+of love, my love runs deepest,
+so I will not lose.
 
 --------------------
 [0095]
@@ -709,25 +692,24 @@ help the person that I love, too!
 [0096]
 Hideyoshi Kinoshita
 **********
-Looks like this battle is going
+Looks like this war is going
 to be pretty intense. I hope
 everything goes smoothly.
 
 --------------------
 [0097]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
 Yeah! This war might even help cure
 a certain someone's flat ches-owowow
-AHHHG! my legs don't bend that waaaaay!
-
+owowmy legs don't bend that waaaaay!
 
 --------------------
 [0098]
-Author
+(Stage Directions)
 **********
---And so, the opening act came
-to a close as the curtains rose
-on a unusual Summoner Test War.
+And so, the opening act came to
+a close as the curtains rose on a
+rather unusual Summoner Test War.
 
 --------------------

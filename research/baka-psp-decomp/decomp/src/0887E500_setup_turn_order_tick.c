@@ -1,0 +1,2 @@
+extern u8 setup_scene_state[]; extern void (*setup_turn_order_handlers[])(void);
+s32 setup_turn_order_tick(void){setup_turn_order_handlers[setup_scene_state[0x64C]]();switch(setup_scene_state[0x651]){default:return 1;case 0:return 0;}}

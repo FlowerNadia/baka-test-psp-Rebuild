@@ -1,0 +1,1 @@
+void gmo_layer_set_uv_transform(s32*a,s32*b){if(a){s32 next;if(!b){s32 f=a[2];f=__builtin_allegrex_ins(f,0,0,1);a[2]=f;return;}a[16]=b[0];next=b[1];a[2]|=1;a[17]=next;a[18]=b[2];a[19]=b[3];}}

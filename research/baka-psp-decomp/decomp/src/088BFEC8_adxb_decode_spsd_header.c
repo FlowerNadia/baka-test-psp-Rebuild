@@ -1,0 +1,3 @@
+typedef struct {s16 p0,state;char p4[8];s8 c,d,e,f;s32 v10,v14,v18;s16 v1c,p1e;s32 v20;s16 v24,v26;s32 v28,v2c,v30,v34,v38,v3c,v40,v44,v48,v4c,v50,v54,v58,v5c,v60,v64;char gap68[32];s32 v88,v8c,p90,p94;s16 v98,p9a;s32 v9c;} Decoder;
+extern s32 spsd_parse_audio_header(s32,s32,s16*,s8*,s8*,s8*,s8*,s32*,s32*,s32*,s32*);
+s16 adxb_decode_spsd_header(Decoder*p,s32 a,s32 b){s16 v,r;p->state=1;if(spsd_parse_audio_header(a,b,&v,&p->c,&p->d,&p->f,&p->e,&p->v14,&p->v18,&p->v10,&p->v9c)>=0){p->v98=2;p->v1c=0;p->v26=0;p->v24=0;p->v8c=p->v20=p->v28=p->v2c=p->v30=0;p->v50=p->e;p->v54=p->f;p->v58=p->v10;p->v5c=p->v3c;p->v60=p->v40;p->v64=p->v44;p->v34=p->v88=0;r=v;}else r=0;return r;}

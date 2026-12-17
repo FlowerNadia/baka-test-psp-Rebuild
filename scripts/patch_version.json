@@ -1,0 +1,15 @@
+{
+  "version": "0.9pre",
+  "label": "EN {version}",
+  "game_title": "Baka and Test: Summon the Beasts Portable [EN {version}]",
+  "title_screen": [
+    406,
+    8
+  ],
+  "atlas_cell": [
+    0,
+    176,
+    64,
+    16
+  ]
+}

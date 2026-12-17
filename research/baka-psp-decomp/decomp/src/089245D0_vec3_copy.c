@@ -1,0 +1,1 @@
+float*vec3_copy(float*d,float*s){float x=s[0],y=s[1],z=s[2];d[0]=x;d[1]=y;d[2]=z;return d;}

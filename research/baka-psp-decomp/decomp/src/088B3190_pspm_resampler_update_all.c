@@ -1,0 +1,5 @@
+typedef struct {s8 active,state;char pad[22];s32 a,b,handle;char tail[4];} Entry;
+extern Entry pspm_resamplers[32];
+extern void rcv_service_one(s32);
+extern s32 rcv_get_input_count(s32),rcv_get_output_count(s32);
+void pspm_resampler_update_all(void){int i=0;int one=1;Entry*p=pspm_resamplers;loop:{if(p->active==one){if(p->state==one){rcv_service_one(p->handle);p->a=rcv_get_input_count(p->handle);p->b=rcv_get_output_count(p->handle);}} Entry*q1=p+1;if(q1->active==one){if(q1->state==one){rcv_service_one(q1->handle);q1->a=rcv_get_input_count(q1->handle);q1->b=rcv_get_output_count(q1->handle);}} Entry*q2=p+2;if(q2->active==one){if(q2->state==one){rcv_service_one(q2->handle);q2->a=rcv_get_input_count(q2->handle);q2->b=rcv_get_output_count(q2->handle);}} Entry*q3=p+3;s32 active=q3->active;if(active==one){if(q3->state==active){rcv_service_one(q3->handle);q3->a=rcv_get_input_count(q3->handle);q3->b=rcv_get_output_count(q3->handle);}} i+=4;p+=4;}if(i<32)goto loop;}

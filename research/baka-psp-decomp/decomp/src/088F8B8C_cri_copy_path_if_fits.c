@@ -1,0 +1,1 @@
+s32 libc_copy_cstring(s32,s32);u32 libc_cstring_length(s32);s32 cri_copy_path_if_fits(s32 a,u32 b,s32 c){s32 r=0;if(__builtin_expect(libc_cstring_length(c)<b,0))r=libc_copy_cstring(a,c);return r;}

@@ -1,0 +1,2 @@
+extern s32 board_normalize_map_index(s32),board_normalize_object_index(s32);typedef struct {s16 a,b,c,d;} E;typedef struct{E e[8];s32 flags;} R;extern R board_map_object_layouts[];
+s32 board_map_object_position(s32 a,s32 b){union{struct{s16 x,y;}h;s32 w;}r; s32 i,j;s16 x,y;a&=255;b&=255;i=board_normalize_map_index(a);j=board_normalize_object_index(b);E *p=(E*)((u8*)&board_map_object_layouts[i]+j*8);x=p->c;y=p->d;r.h.x=x;r.h.y=y;return r.w;}

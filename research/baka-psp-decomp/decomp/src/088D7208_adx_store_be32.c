@@ -1,0 +1,1 @@
+void adx_store_be32(volatile u8*p,u32 a){u32 b=a>>24,c=__builtin_allegrex_ext(a,16,8),d=__builtin_allegrex_ext(a,8,8);p[3]=a;p[0]=b;p[1]=c;p[2]=d;}

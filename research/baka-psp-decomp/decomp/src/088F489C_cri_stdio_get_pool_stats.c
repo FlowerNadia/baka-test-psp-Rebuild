@@ -1,0 +1,1 @@
+extern s32 cri_stdio_pool; void handle_manager_get_stats(s32,s32,s32,s32); s32 cri_stdio_get_pool_stats(s32 a,s32 b,s32 c){handle_manager_get_stats(cri_stdio_pool,a,b,c);return 0;}

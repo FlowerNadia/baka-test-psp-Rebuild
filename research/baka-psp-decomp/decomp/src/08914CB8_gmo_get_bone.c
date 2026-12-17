@@ -1,0 +1,2 @@
+typedef struct { char pad[0x18]; s32 *a,*b,*c; char pad24[8]; s32 na,nb,nc; char pad38[0x2c]; s32 ptr; } Obj;
+s32 gmo_get_bone(Obj *p,s32 i) { s32 r; i&=0xfff; r=0; if(p){ s32 v=0; if(i<p->na) v=p->a[i]; r=v; } return r; }

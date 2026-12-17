@@ -1,0 +1,3 @@
+typedef struct {s32 v0,refs,v8,vc;f32 f10;s32 v14,v18,v1c,v20,v24,v28,v2c,v30,v34,v38,v3c;f32 vec[4];} Obj195;
+extern Obj195*gmo_alloc_pool0(s32);extern void gmo_layer_release(Obj195*);extern s32 gmo_layer_load_chunks(Obj195*,void*);extern void gmo_uv_transform_set(f32*,f32,f32,f32,f32);extern f32 D_08956D34;
+Obj195*gmo_layer_create(void*a){Obj195*p=gmo_alloc_pool0(0x50);if(!p)return 0;{f32 f=D_08956D34;p->vc=0x82;p->v18=6;p->refs=1;p->v2c=1;p->v1c=7;p->v20=-1;p->v0=0;p->v8=0;p->f10=f;p->v14=0;p->v24=0;p->v28=0;p->v30=0;p->v34=0;p->v38=0;p->v3c=0;gmo_uv_transform_set(p->vec,0.0f,0.0f,f,f);}if(a&&!gmo_layer_load_chunks(p,a)){gmo_layer_release(p);return 0;}return p;}

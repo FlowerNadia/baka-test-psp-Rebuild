@@ -1,0 +1,1 @@
+extern void vfpu_matrix4_identity(float*);void matrix4_set_scale(float*p,float x,float y,float z){vfpu_matrix4_identity(p);p[0]*=x;p[5]*=y;p[10]*=z;}

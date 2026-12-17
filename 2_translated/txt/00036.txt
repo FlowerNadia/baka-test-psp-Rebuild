@@ -7,7 +7,7 @@ last round...
 
 --------------------
 [0001]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
 Hey, it's Hideyoshi! Perfect timing!
 Have you decided on your next opponents?
@@ -16,7 +16,7 @@ Have you decided on your next opponents?
 [0002]
 Hideyoshi Kinoshita
 **********
-No, not yet.
+Nope, not yet.
 
 --------------------
 [0003]
@@ -30,24 +30,21 @@ With you, we'll have four people.
 Yuuji Sakamoto
 **********
 Everyone here's from Class F, too.
-It's won't be as stressful playing with
-friends, wouldn't you say?
+It's won't be as stressful playing with friends, wouldn't you say?
 
 --------------------
 [0005]
 Hideyoshi Kinoshita
 **********
 Yeah.
-My first match was against Yuuko, Shouko,
-and Himeji...
+My first match was against Yuuko, Shouko, and Himeji...
 
 --------------------
 [0006]
 Yuuji Sakamoto
 **********
 Oh man, that's rough.
-Well, it's not your fault for losing 
-that one.
+Well, it's not your fault for losing that one.
 
 --------------------
 [0007]
@@ -60,12 +57,11 @@ Even I was surprised.
 [0008]
 Minami Shimada
 **********
-Are you for real!? 
-You're incredible Kinoshita!
+Seriously?! That's incredible!
 
 --------------------
 [0009]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
 All this for your new boyfriend, huh?
 It's like you don't need us anymore,
@@ -80,7 +76,7 @@ Why are you giving off that dark aura?!
 
 --------------------
 [0011]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
 Don't worry about it. But, whatever.
 I'm not going to lose to you.
@@ -97,9 +93,8 @@ Yuuji, what happened to Akihisa?
 [0013]
 Yuuji Sakamoto
 **********
-Hell if I know. I think he just went full
-Idiot.
-Anyway,we should go ahead and get started
+Hell if I know. I think he just went full retard.
+Anyway, we should go ahead and get started.
 
 --------------------
 [0014]

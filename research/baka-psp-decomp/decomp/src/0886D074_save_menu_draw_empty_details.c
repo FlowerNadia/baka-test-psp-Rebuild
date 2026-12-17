@@ -1,0 +1,30 @@
+typedef struct{u8 pad[0x250];u8 *p250;u8 pad2[12];u8 *p260;} Resources;
+typedef struct{u8 pad[0x84c];f32 value;} State;
+extern Resources sprite_resource_table;extern State savedata_work;
+extern void sprite_set_active_resource(s32),texture_bind_with_offsets(void*,s32,s32),sprite_draw_id_uv_offset_at(s32,s32,s32,s32,s32,s32),sprite_draw_id_at(s32,s32,s32,s32,s32);
+void save_menu_draw_empty_details(s32 arg0){
+sprite_set_active_resource(0x26);texture_bind_with_offsets(sprite_resource_table.p260+12,0,0);
+sprite_draw_id_uv_offset_at(0x6d,0x1b00000,0x72,0x3e,65535,arg0);
+sprite_set_active_resource(0x25);texture_bind_with_offsets(sprite_resource_table.p250+12,0,0);
+sprite_draw_id_at(14,122,68,65535,arg0);
+sprite_draw_id_at(10,176,50,65535,arg0);
+sprite_draw_id_at(10,182,50,65535,arg0);
+sprite_draw_id_at(10,188,50,65535,arg0);
+sprite_draw_id_at(10,194,50,65535,arg0);
+sprite_draw_id_at(52,200,50,65535,arg0);
+sprite_draw_id_at(10,210,50,65535,arg0);
+sprite_draw_id_at(10,216,50,65535,arg0);
+sprite_draw_id_at(53,222,50,65535,arg0);
+sprite_draw_id_at(10,232,50,65535,arg0);
+sprite_draw_id_at(10,238,50,65535,arg0);
+sprite_draw_id_at(54,244,50,65535,arg0);
+sprite_draw_id_at(7,254,50,65535,arg0);
+sprite_draw_id_at(10,260,50,65535,arg0);
+sprite_draw_id_at(10,266,50,65535,arg0);
+sprite_draw_id_at(10,272,50,65535,arg0);
+sprite_draw_id_at(10,328,50,65535,arg0);
+sprite_draw_id_at(10,334,50,65535,arg0);
+sprite_draw_id_at(10,346,50,65535,arg0);
+sprite_draw_id_at(10,352,50,65535,arg0);
+sprite_draw_id_at(7,340,50,65535,arg0);
+savedata_work.value=0.0f;sprite_draw_id_at(0x20,0x17e,0x28,65535,arg0);}

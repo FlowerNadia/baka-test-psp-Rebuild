@@ -1,0 +1,2 @@
+typedef struct {u8 pad[0xA8];s32 current;} Obj;extern char D_08953BE0[];void cri_report_error_code(s32,const char*,s32);
+s32 cri_loader_get_priority(Obj*p,s32*out){switch(p!=0){case 0:cri_report_error_code(0,D_08953BE0,-2);return -2;default:if(out)*out=p->current;return 0;}}

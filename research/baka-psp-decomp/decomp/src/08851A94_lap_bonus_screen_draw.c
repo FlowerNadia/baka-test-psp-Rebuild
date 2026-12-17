@@ -1,0 +1,20 @@
+typedef struct {u8 pad[0x370];u8 *p;} SceneTable;
+typedef struct {u8 pad[5];u8 value;} ByteState;
+typedef struct {u8 pad[0x134];s32 handle;} SceneState;
+extern SceneTable sprite_resource_table;extern ByteState board_exam_overlay_state;extern SceneState board_scene_state;
+extern void sprite_set_active_resource(s32);extern void sprite_draw_id_at(s32,s32,s32,s32,s32);
+extern void sprite_draw_horizontal_strip_at(s32,s32,s32,s32,s32,s32);
+extern void texture_bind_with_offsets(void*,s32,s32);
+extern void board_draw_panel(s32,s32,s32,s32,s32,s32);
+extern void board_draw_choice_rows(s32,s32,s32,u8,s32);
+extern void text_block_draw_all(s32,s32,s32,s32);
+void lap_bonus_screen_draw(void){ByteState *p=&board_exam_overlay_state;
+sprite_set_active_resource(0x37);
+texture_bind_with_offsets(sprite_resource_table.p+12,0,0);
+board_draw_panel(0,0xa9,0xb8,0x7e,0x12,-1);
+board_draw_choice_rows(0x137,0xb8,2,p->value,-1);
+sprite_draw_horizontal_strip_at(0x73,0xea,0xfd,0x80,0xffff,-1);
+sprite_draw_id_at(0x20,0xfc,0xfc,0xffff,-1);
+sprite_draw_id_at(0x52,0x11e,0x100,0xffff,-1);
+text_block_draw_all(board_scene_state.handle,0,0,-1);
+}

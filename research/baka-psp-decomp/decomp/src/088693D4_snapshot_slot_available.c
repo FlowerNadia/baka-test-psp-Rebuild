@@ -1,0 +1,2 @@
+extern u8 snapshot_menu_state[];extern u8 snapshot_slot_banks[];
+u32 snapshot_slot_available(u8 a,u8 b){if(a<2&&b<3&&snapshot_menu_state[a*4+b+4]==1){if(snapshot_slot_banks[a*0x3800+b*0xe00+0xdfd]==1)return 1;}return 0;}

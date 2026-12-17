@@ -6,7 +6,7 @@ What should we do?
 
 --------------------
 [0001]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
 We just have to go for it!
 We all have things we want.
@@ -21,7 +21,7 @@ That one thing... you know...
 
 --------------------
 [0003]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
 Oh, I see--
 
@@ -33,7 +33,7 @@ Aki, what are you looking at?
 
 --------------------
 [0005]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
 I didn't look, I didn't! There's no way
 I'd look at your chest and now my
@@ -47,7 +47,7 @@ Serves you right!
 
 --------------------
 [0007]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
 I'm sorry! I didn't mean anything by it!
 I won't talk out loud like that anymore!
@@ -55,7 +55,7 @@ I give! Uncle! Uncle!
 
 --------------------
 [0008]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
 Ahhhhhhhhhhh!
 
@@ -63,8 +63,7 @@ Ahhhhhhhhhhh!
 [0009]
 Minami Shimada
 **********
-I want some VIP tickets for 
-Kisaragi Grand Park.
+I want some VIP tickets for Kisaragi Grand Park.
 Hazuki said she wanted to go there.
 
 --------------------
@@ -82,7 +81,7 @@ the doll that you made her.
 
 --------------------
 [0012]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
 Going to the amusement park with Hazuki, huh?
 Sounds like fun.
@@ -92,12 +91,11 @@ Sounds like fun.
 Minami Shimada
 **********
 Want to join us, Aki?
-Hazuki was really insistent about you 
-coming with us.
+Hazuki was really insistent about you coming with us.
 
 --------------------
 [0014]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
 If that's how it is, I can't say no!
 Sure, I'll come along.
@@ -106,22 +104,22 @@ Sure, I'll come along.
 [0015]
 Minami Shimada
 **********
-Ah... I'll be going too, you know.
+Ah, I'll be going too, you know.
 Can't have you doing anything bad to
 my precious little Hazuki, can I?
 
 --------------------
 [0016]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
 I won't do anything.
-I don't have such interests!
+That's not where my interests lie!
 
 --------------------
 [0017]
 Yuuji Sakamoto
 **********
-No, I'd say it's possible as it's Akihisa.
+I'd say it's possible since it's Akihisa.
 
 --------------------
 [0018]
@@ -131,16 +129,16 @@ That's true.
 
 --------------------
 [0019]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
 I already said I'm not into that!
 
 --------------------
 [0020]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
-Really, I think everyone misunderstood
-since Minami said something weird.
+Geez, everyone's getting the wrong
+idea because of you, Minami.
 Could you please put a stop to it?
 
 --------------------
@@ -153,7 +151,7 @@ I-I'm sure everyone will believe you then!
 
 --------------------
 [0022]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
 Hm... I guess that's true.
 
@@ -161,55 +159,52 @@ Hm... I guess that's true.
 [0023]
 Minami Shimada
 **********
-Of... Of course it's not like 
-I really want to! It's just there
-isn't really any other way...
+Of... Of course it's not like I really want to!
+It's just there isn't really any other way...
 
 --------------------
 [0024]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
-Then you and Hazuki should go 
-together instead.
+Then you and Hazuki should go together instead.
 Isn't it better if I just don't go?
 
 --------------------
 [0025]
 Minami Shimada
 **********
-Eh...?
+Huh?
 
 --------------------
 [0026]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
-Wouldn't everything be fine then--
+That should fix up the misunder--
 
 --------------------
 [0027]
 Minami Shimada
 **********
-Do you really hate going out
-With me that much!?
+Do you really hate spending time with me
+that much?
 
 --------------------
 [0028]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
-I didn't mean that,
-But, if it's just two of us,
-Instead of Minami, Hideyoshi is more...
+I didn't say that!
+But if it's just the two of us?
+I'd rather go with Hideyoshi...
 
 --------------------
 [0029]
 Minami Shimada
 **********
-Who the heck do you think 
-is getting the prize?!
+Who the heck do you think is getting the prize?!
 
 --------------------
 [0030]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
 Ouch!
 I'm sorry! I was just thinking out loud!
@@ -224,17 +219,17 @@ to go to Kisaragi Grand Park together!
 
 --------------------
 [0032]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
-I know, I know!
+I get it, I get it!
 I want to go to Kisaragi Park together
-With Minami ahhhhhhhh!
+with you Minamiiiiiiiiiiiiiii!
 
 --------------------
 [0033]
 Kouta Tsuchiya
 **********
-………………明久と島田が、二人で。
+Akihisa and Minami. Just the two of them...
 
 --------------------
 [0034]
@@ -246,21 +241,21 @@ Isn't that what you'd call a date?
 [0035]
 Kouta Tsuchiya
 **********
-......The FFF Inquisition won't like it.
+The FFF inquisition won't like this.
 
 --------------------
 [0036]
 Miharu Shimizu
 **********
-Is that so!?
-You already have Miharu, why did Onee-Sama
-Want to ask such an idiot pig out!
+Is that so?
+Why do you need a filthy little pig, my lovely pumpkin pie
+when you have the one and only Miharu right here?
 
 --------------------
 [0037]
 Hideyoshi Kinoshita
 **********
-From where did you come from?!
+Where the hell did you come from?!
 
 --------------------
 [0038]
@@ -274,15 +269,15 @@ I'll never forgive him!
 [0039]
 Kouta Tsuchiya
 **********
-............I won't get in the way.
+I won't get in your way.
 
 --------------------
 [0040]
 Miharu Shimizu
 **********
-Good. Baby, you belong to me and no 
-one else! The one who's going with her to
-Kisaragi Grand Park will be me!
+Good. Baby, you belong to me and no one else!
+The one who's going with her to Kisaragi Park
+will be me!
 
 --------------------
 [0041]

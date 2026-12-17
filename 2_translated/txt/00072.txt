@@ -1,8 +1,7 @@
 [0000]
 Miharu Shimizu
 **********
-Sorry for the trouble! Principal,
-give Miharu the prize!
+Sorry for the trouble! Principal, give me the prize!
 
 --------------------
 [0001]
@@ -29,9 +28,9 @@ What new rule do you want?
 [0004]
 Miharu Shimizu
 **********
-Until graduation, everyone has to pair up
-with someone else from the school. They
-have to be together at school or at home.
+Until graduation, everyone has to
+Pair up with someone else from the school.
+They have to be together even at school or at home.
 
 --------------------
 [0005]
@@ -45,8 +44,9 @@ You're really Class D's......
 [0006]
 Miharu Shimizu
 **********
+Miharu Shimizu.
 Also, here is Miharu's permanent partner,
-Shimada Minami, my Onee-Sama.
+Minami Shimada, my Honey Bun.
 
 --------------------
 [0007]
@@ -59,30 +59,29 @@ We're not partners, and not forever!
 [0008]
 Kaoru Toudou
 **********
-Noisy. If you want to quarrel, 
-do it outside.
-......Then, the results.......
+Noisy. If you want to quarrel, do it outside.
+Then, the results...
 
 --------------------
 [0009]
 Kaoru Toudou
 **********
-Hmm......you're unexpectedly strong.
-It'll be enough this way.
+Hmm...you're unexpectedly strong.
+I guess we can do it.
 
 --------------------
 [0010]
 Miharu Shimizu
 **********
-If so, enforce the rule immediately...!
+If so, enforce the rule immediately......!
 
 --------------------
 [0011]
 Kaoru Toudou
 **********
-I know.
-After all......next year......No,
-We'll enforce it after next year.
+I know you're in a hurry.
+Maybe next year...
+No, we'll enforce it after next year.
 
 --------------------
 [0012]
@@ -95,9 +94,8 @@ It'll be too late by then!
 [0013]
 Kaoru Toudou
 **********
-Even if you want it, it's a troublesome
-rule. There are many problems we need to
-discuss
+Even if you want it, it's a troublesome rule.
+There are many problems we need to discuss.
 
 --------------------
 [0014]
@@ -119,15 +117,15 @@ I just didn't say when.
 [0016]
 Miharu Shimizu
 **********
-How, how did it turn out this way...
+How, how did it turn out this way......
 
 --------------------
 [0017]
 Minami Shimada
 **********
-Miharu, good to hear your dream came true
-Just that, by the time the rule kicks in
-We've all graduated.
+Miharu,  your dream came true.
+It's just that by the time the rule kicks in
+We'll all have graduated.
 
 --------------------
 [0018]
@@ -135,13 +133,13 @@ Miharu Shimizu
 **********
 Then there's no benefits at all!
 Aww...I thought it would go smoothly...
-That I would be bound to my One=Sama!
+That I would be bound to my Love!
 
 --------------------
 [0019]
 Minami Shimada
 **********
-No, that's never happening.
+No, that's never gonna happen.
 
 --------------------
 [0020]
@@ -154,30 +152,27 @@ That's why--principal!
 [0021]
 Kaoru Toudou
 **********
-What is it?
-You want to change your prize?
+What is it, you want to change your prize?
 
 --------------------
 [0022]
 Miharu Shimizu
 **********
 No.
-The prize is limited to 1 per person,
-correct?
+The prize is limited to 1 per person, correct?
 
 --------------------
 [0023]
 Kaoru Toudou
 **********
-No, there's no limit as long as its 
-during the event.
-But, I need to see results.
+No, there's no limit as long as it's during the event.
+But you need to win again.
 
 --------------------
 [0024]
 Miharu Shimizu
 **********
-If so, I'd like to ask for one more prize
+If so, I'd like to ask for one more prize!
 Please set up the rule tomorrow!
 
 --------------------
@@ -191,7 +186,7 @@ But, to make it a rule so quickly...
 [0026]
 Kaoru Toudou
 **********
-If you can get excellent results again
+Ah, if you can get excellent results again
 And bring it here
 Then we'll talk about it again.
 
@@ -200,15 +195,15 @@ Then we'll talk about it again.
 Minami Shimada
 **********
 Miharu, why don't you just give up?
-You need to win 3 times in a row again 
-during the event, It'll never happen.
+You need to win 3 times in a row again during the event,
+It'll never happen.
 
 --------------------
 [0028]
 Miharu Shimizu
 **********
 No problem! Miharu won't lose!
-Because I'm with my Onee-Sama!
+Because I'm with my sweetheart!
 
 --------------------
 [0029]
@@ -223,7 +218,7 @@ Where are we going!?
 Miharu Shimizu
 **********
 Of course to battle!
-This time 2 of us will be together!
+This time we'll be together!
 
 --------------------
 [0031]
@@ -235,8 +230,8 @@ Eh--!? Why should I!?
 [0032]
 Miharu Shimizu
 **********
-Because you love Miharu deeply!
-Onee-Sama, please take care of me!
+Of course it's because you love me deeply!
+Baby, please take care of me!
 
 --------------------
 [0033]
@@ -249,21 +244,20 @@ I'm interested in guys!!
 [0034]
 Miharu Shimizu
 **********
-Rather than that, being with Miharu
+Rather than a pig, being with me
 Will be more elegant, I'd say!
 
 --------------------
 [0035]
 Miharu Shimizu
 **********
-Come, Onee-Sama,
-Let's overcome all the obstacles to our
-love!
+Come, Honey Bun,
+Let's overcome all the obstacles to our love!
 
 --------------------
 [0036]
 Kaoru Toudou
 **********
-Haa...How the times change, geez.
+Haa...It's has become such a weird era, geez.
 
 --------------------

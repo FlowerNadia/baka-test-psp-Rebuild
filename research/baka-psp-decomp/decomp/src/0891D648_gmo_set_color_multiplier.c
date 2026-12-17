@@ -1,0 +1,2 @@
+typedef struct {u8 pad[0x14];s32 flags;u8 pad18[0x90];s32 c[3];} State;extern State gmo_command_context;
+void gmo_set_color_multiplier(s32 i,s32 v){if(__builtin_expect(v==0,0)){if(gmo_command_context.c[i]==0)return;}gmo_command_context.c[i]=v;gmo_command_context.flags|=0x400;}

@@ -1,0 +1,4 @@
+typedef struct Obj Obj;typedef struct VT {void(*pad[6])(void);void(*query)(Obj*,s32,s32,s32*);}VT;struct Obj{VT*vt;};typedef struct Layout{s32 pad0;void*handle;s32 pad8;Obj*items[4];s32 dims[2];s32 pad24[5];s32 limit,remaining,used;}Layout;
+s32 adxb_get_channel_count(void*);s32 sjrbf_get_buffer_base(Obj*);s32 adxb_get_pcm_buffer(void*);
+static inline s32 min5(s32 a,s32 b){return a<b?a:b;}
+s32 adxsjd_acquire_output_chunks(Layout*p,s32*a,s32*b,s32*c){Obj*first=p->items[0];s32 i;for(i=0;i<adxb_get_channel_count(p->handle);i++)p->items[i]->vt->query(p->items[i],0,0x4000,p->dims+i*2);{s32 width=sjrbf_get_buffer_base(first);*a=(p->dims[0]-width)/2;}*b=min5(p->dims[1]/2,p->limit);if(p->remaining>=0)*c=p->remaining-p->used;else *c=0x1fffffff;return adxb_get_pcm_buffer(p->handle);}

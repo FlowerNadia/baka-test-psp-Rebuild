@@ -14,46 +14,45 @@ R-Right! Let's have a fair fight!
 [0002]
 Hideyoshi Kinoshita
 **********
-Please take care of me too.
-Also, Yuuji,
-you look very serious.
+Just as she said.
+By the way, Yuuji,
+you seem pumped up.
 
 --------------------
 [0003]
 Yuuji Sakamoto
 **********
-I have no reason to resign myself.
+I have no reason to resign myself to losing.
 Sorry, but I'll be giving it my all.
 
 --------------------
 [0004]
 Kouta Tsuchiya
 **********
-............Me too.
+Me too.
 I absolutely can't lose.
 
 --------------------
 [0005]
 Yuuji Sakamoto
 **********
-Good, Muttsurini!
-Just bear with it. 
-I won't beat you too hard.
+Alright, Kouta!
+Just bear with it. I won't beat you too hard.
 
 --------------------
 [0006]
 Kouta Tsuchiya
 **********
-............I can't do that.
-I'm putting Kouta Trading Co. at stake.
+No can do.
+Kouta Trading Co. is at stake.
 
 --------------------
 [0007]
 Yuuji Sakamoto
 **********
-You're too naive.
+So naive.
 I don't have to imagine what's causing
-your nose to bleeding...
+that bleeding nose of yours...
 
 --------------------
 [0008]

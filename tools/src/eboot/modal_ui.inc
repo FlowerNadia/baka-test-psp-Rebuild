@@ -1,0 +1,10 @@
+.definelabel modal_native_depth,0x0882F934
+.definelabel modal_native_solid_begin,0x088257D8
+.definelabel modal_native_solid_rect,0x08825820
+.definelabel modal_native_answers,0x08887E50
+.definelabel modal_native_resource,0x08822FA4
+.definelabel modal_native_bind,0x0882FB00
+.definelabel modal_native_tile,0x0882FF98
+.align 4
+.importobj "tools/src/pr/generated/modal_runtime.o"
+.include "../pr/generated/modal_data.inc"

@@ -1,0 +1,3 @@
+extern s32 (*pad_api[])(s32); extern u8 board_scene_state[];
+extern void sound_play_rotating_effect(s32); extern void cursor_step_wrap(u8*,s32,s32,s32);
+s32 board_tile_menu_poll_input(u8 arg){s32 key=pad_api[4](0);u8*p=board_scene_state+0x88;if(key&0x10){sound_play_rotating_effect(2);cursor_step_wrap(p+2,-1,arg,1);}else if(key&0x40){sound_play_rotating_effect(2);cursor_step_wrap(p+2,1,arg,1);}else if(key&0x2000){return 1;}else if(key&0x4000){s32 n=arg-1;if(p[2]!=n){sound_play_rotating_effect(1);p[2]=n;}}else if(key&0x1000){p[2]=0xF0;return 1;}return 0;}

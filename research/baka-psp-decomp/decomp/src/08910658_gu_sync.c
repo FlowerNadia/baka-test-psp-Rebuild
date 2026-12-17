@@ -1,0 +1,2 @@
+extern s32 D_08AE9C58,D_08AE9C5C;extern s32 sceGeDrawSync(s32),sceGeListSync(s32,s32);
+s32 gu_sync(u32 a,s32 b){switch(a){case 0:return sceGeDrawSync(b);case 1:case 2:default:return 0;case 3:return sceGeListSync(D_08AE9C58,b);case 4:return sceGeListSync(D_08AE9C5C,b);}}

@@ -1,0 +1,1 @@
+s32 board_test_impossible_range(s32 a){s32 limit=16;if(limit<a)goto fail;if(a<111)goto fail;return 1;fail:return 0;}

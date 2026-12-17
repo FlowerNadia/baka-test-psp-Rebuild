@@ -1,0 +1,1 @@
+extern s32 audio_output_channel_ids[]; extern s32 sceAudioSetChannelDataLen(s32,s32); s32 audio_set_channel_data_length(u32 ch,s32 n){if(ch>=4)return 0x80440010;if((u32)(n-64)>0xff80)return 0x80440011;if(n&63)return 0x80440011;return sceAudioSetChannelDataLen(audio_output_channel_ids[ch],n);}

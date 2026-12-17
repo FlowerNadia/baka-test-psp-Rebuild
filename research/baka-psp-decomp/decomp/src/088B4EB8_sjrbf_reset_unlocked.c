@@ -1,0 +1,3 @@
+extern char D_0894C49C[],D_0894C4A8[],D_0894C4B4[],D_0894C4D4[];
+extern void crw_strcpy_ignoring_capacity(char*,s32,const char*),crw_strcat_ignoring_capacity(char*,s32,const char*),sj_report_error(char*);
+void sjrbf_reset_unlocked(s32*p){if(!p){char msg[64];crw_strcpy_ignoring_capacity(msg,64,D_0894C49C);crw_strcat_ignoring_capacity(msg,64,D_0894C4D4);sj_report_error(msg);return;}if(!p[1]){char msg[64];crw_strcpy_ignoring_capacity(msg,64,D_0894C4A8);crw_strcat_ignoring_capacity(msg,64,D_0894C4B4);sj_report_error(msg);return;}volatile s32*q=p;q[13]=0;q[3]=0;q[5]=0;q[6]=0;q[4]=p[8];q[10]=0;q[11]=0;q[12]=0;}

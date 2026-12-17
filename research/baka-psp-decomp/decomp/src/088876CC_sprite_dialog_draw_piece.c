@@ -1,0 +1,2 @@
+extern void sprite_draw_id_at(u16,s16,s16,u16,s32); extern s32 sprite_get_x_advance(u16);
+void sprite_dialog_draw_piece(u16 a,s16 *p,s16 b,s32 c){if(a<83){sprite_draw_id_at(a,*p,b,65535,c);*p+=sprite_get_x_advance(a);}}

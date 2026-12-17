@@ -1,69 +1,68 @@
 [0000]
 Miharu Shimizu
 **********
-Ugh... decimated...
-Miharu totally lost...
+Ugh... Totally decimated...
+I've been ground into the dust.
 
 --------------------
 [0001]
 Minami Shimada
 **********
-Not surprising, us losing to Himeji.But, 
-I'll get a delicious homecooked meal out
-of it, So at least there's that.
+I'm not surprised we lost to Himeji.
+But we'll get a delicious homecooked
+meal out of it, so I guess it's alright.
 
 --------------------
 [0002]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
-Ye-yeah......lo-looking forward to it
-......haha.
+Y-Yeah. Delicious. R-Really
+looking forward to it... Haha...
 
 --------------------
 [0003]
 Mizuki Himeji
 **********
-We-well... I was only able to win because 
-of Akihisa-kun and everyone helping me.
-So......Thank you very much!
+W-Well... If it weren't for Akihisa and
+everyone else supporting me, I'd never
+have won. So, thank you very much!
 
 --------------------
 [0004]
 Minami Shimada
 **********
-Heeeeey! Aki, you were helping Himeji?
+Wait, what? Aki was helping you?
 
 --------------------
 [0005]
 Miharu Shimizu
 **********
-What?! Oh, I get it, Onee-Sama!
-This disgusting pig was on Himeji's
-side the whole time!
+Huh? Oh, I think I get it, sweetie!
+That disgusting pig was on Himeji's
+side the entire time!
 
 --------------------
 [0006]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
-You, You've got it all wrong! 
-This is a misunderstanding!
-I... I...
+You, You've got it all wrong! This is all
+a big misunderstanding! The truth is...
 
 --------------------
 [0007]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
 (This is bad! If I tell the truth,
-Himeji-san will definitely notice!
-And in that case, then this--)
+Himeji will definitely find out!
+If that happens here, then...!)
 
 --------------------
 [0008]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
 Y-You see, I wanted to beat Himeji!
-But only so my gift to her could
-be cooking utensils!
+But only so I'd be able to gift her the
+cooking utensils she wanted, myself!
 
 --------------------
 [0009]
@@ -76,15 +75,14 @@ Akihisa... you...
 Mizuki Himeji
 **********
 I-I'm off to the principal's office!
-Once I get the reward, 
-I'll start cooking right away!
+Once I get my reward, I'll start
+cooking right away!
 
 --------------------
 [0011]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
-Eh!?
-You, you don't have to be in such a hurry!
+What?! S-Slow down, there!
 
 --------------------
 [0012]
@@ -97,42 +95,42 @@ I'm not done with you!
 [0013]
 Miharu Shimizu
 **********
-Sweet justice. Your punishment for 
-interfering with Miharu and Onee-Sama's
-love will be swiftly inflicted upon you!
+Justice shall be served! For getting
+in the way of our love, I sentence
+you to death. Prepare your body!
 
 --------------------
 [0014]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
-Wa-Wait a second! Lying! I was lying!
-It's not like that! It's actually the 
-other way around!
+W-Wait! You've got it all wrong!
+It's not like that! It's actually
+the other way around!
 
 --------------------
 [0015]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
 Huh. I finished talking, but now I can't
 move my arms or le-aaaaaaggggghhh!
-W-Wait you two! Objection! Objection!
+P-Please, have mercy! Objection!
 
 --------------------
 [0016]
 Minami Shimada
 **********
-Excuses!
+Overruled!
 
 --------------------
 [0017]
 Miharu Shimizu
 **********
-No deal!
+Get ready for the death penalty!
 
 --------------------
 [0018]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
-Aaaaaaaaaaaaaaaaahhhhh!
+Aaaaaaaaaaaaggggghhhhh!
 
 --------------------

@@ -1,0 +1,5 @@
+/* identical to bmp_read_le16 (matched), with its names changed by decompdecomp */
+u8 *tga_read_le16(u8*p,u16*out){if((u32)p&1)*out=p[0]|(p[1]<<8);else *out=*(u16*)p;return p+2;}
+u8 *bmp_read_le32(u8*p,u32*out){s32 v;if((u32)p&3)v=(p[3]<<24)|(p[2]<<16)|(p[1]<<8)|p[0];else v=*(u32*)p;*out=v;return p+4;}
+void copy_packed4_rows_swap_nibbles(s8*d,u8*s,s32 w,s32 h){s32 ds,ss,n; s8*row,*q;u8*p;s32 v;w=(w+1)/2;ds=(w+15)&~15;row=d+ds*(h-1);if(h<0){row=d;h=-h;ds=-ds;}if(h>0){do{p=s;q=row;if(w>0){n=w;do{v=*p;n--;p++;*q=(v<<4)|((s32)v>>4);q++;}while(n);}h--;s+=(w+3)&~3;row-=ds;}while(h);}}
+void copy_bitmap8_rows(u8*d,u8*s,s32 w,s32 h){s32 ds,ss,n;u8*row,*q,*p;u8 v;ds=(w+15)&~15;row=d+ds*(h-1);if(h<0){row=d;h=-h;ds=-ds;}if(h>0){do{p=s;q=row;if(w>0){n=w;do{v=*p;n--;p++;*q=v;q++;}while(n);}h--;s+=(w+3)&~3;row-=ds;}while(h);}}

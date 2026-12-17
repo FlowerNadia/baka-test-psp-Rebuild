@@ -1,40 +1,39 @@
 [0000]
 Yuuji Sakamoto
 **********
-Damn! you won, hideyoshi.
+Damn! You won, Hideyoshi.
 
 --------------------
 [0001]
 Minami Shimada
 **********
 Amazing.
-No wonder you beat Mizuki and the others.
+No wonder you beat Mizuki and the others......
 
 --------------------
 [0002]
 Hideyoshi Kinoshita
 **********
 No, it was just dumb luck.
-I have a feeling future matches won't be
-as easy.
+I have a feeling future matches won't be as easy.
 
 --------------------
 [0003]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
 Let's battle again!
-atleast until I win!
+Atleast until I win!
 
 --------------------
 [0004]
 Hideyoshi Kinoshita
 **********
-Cut it with the nonsense,
+Don't be ridiculous,
 You're acting stranger than earlier.
 
 --------------------
 [0005]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
 It's all your fault, Hideyoshi.
 You already have me,
@@ -44,21 +43,20 @@ Why would you need another man!?
 [0006]
 Hideyoshi Kinoshita
 **********
-Akihisa......
-what in the world are you talking about.
+Akihisa......what are you talking about.
 
 --------------------
 [0007]
 Minami Shimada
 **********
 You just said he already has you......
-What is Aki and Hideyoshi's relationship?
+Are Aki and Hideyoshi together?
 
 --------------------
 [0008]
 Yuuji Sakamoto
 **********
-Just classmates,
+No, Just classmates,
 What else would they be?
 
 --------------------
@@ -69,19 +67,17 @@ Minami Shimada
 
 --------------------
 [0010]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
 Wrong!
 Of course we're more than classmates!
-I'm Hideyoshi's,and Hideyoshi is mine...!
+I'm Hideyoshi's,and Hideyoshi is mine......!
 
 --------------------
 [0011]
 Hideyoshi Kinoshita
 **********
-I'm mine, you're yours, 
-I don't think there's anything special
-between us?
+I'm mine, you're yours, I don't think there's anything special between us?
 
 --------------------
 [0012]
@@ -92,7 +88,7 @@ Maybe Aki should lay down for a bit.
 
 --------------------
 [0013]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
 My brain is fine!
 Hideyoshi, why don't you love me!?
@@ -105,23 +101,22 @@ Give it a rest, go lay down.
 
 --------------------
 [0015]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
-Huh!?
+What!?
 
 --------------------
 [0016]
 Yuuji Sakamoto
 **********
 ......He should calm down now.
-See you later, Hideyoshi. 
-Good luck on your next battle.
+See you later, Hideyoshi. Good luck on your next battle.
 
 --------------------
 [0017]
 Hideyoshi Kinoshita
 **********
-Of course,
-Good luck to you guys as well.
+Thank you,
+Good luck to you aswell, Yuuji and Shimada.
 
 --------------------

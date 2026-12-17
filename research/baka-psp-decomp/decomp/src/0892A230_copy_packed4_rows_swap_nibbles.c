@@ -1,0 +1,2 @@
+static inline s32 last_index(s64 h){return (s32)(h-1);}
+void copy_packed4_rows_swap_nibbles(s8*d,u8*s,s32 w,s32 h){s32 ds,ss,n,positive; s8*row,*q;u8*p;s32 v;w=(w+1)/2;ds=w+15;ds=__builtin_allegrex_ins(ds,0,0,4);ss=w+3;ss=__builtin_allegrex_ins(ss,0,0,2);row=d+ds*last_index(h);if(h<0){row=d;h=-h;ds=-ds;}if(h>0){positive=w>0;do{p=s;q=row;if(positive){n=w;do{v=*p;n--;p++;*q=(v<<4)|((s32)v>>4);q++;}while(n);}h--;s+=ss;row-=ds;}while(h);}}

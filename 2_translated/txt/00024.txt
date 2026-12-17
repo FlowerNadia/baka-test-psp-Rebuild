@@ -8,8 +8,7 @@ Pardon the intrusion!
 Kaoru Toudou
 **********
 What is it? You're so noisy.
-You need to make an appointment before
-entering.
+Don't just enter willy-nilly without an appointment.
 
 --------------------
 [0002]
@@ -29,8 +28,7 @@ It should be related to the prize.
 [0004]
 Minami Shimada
 **********
-Right! 
-Two VIP tickets to Kisaragi Grand Park,
+Right! Two VIP tickets to Kisaragi Grand Park,
 It's something I really want...
 
 --------------------
@@ -38,8 +36,8 @@ It's something I really want...
 Kaoru Toudou
 **********
 You must be Shimada Minami from Class F.
-Results.....Oh, unexpectedly good.
-If so it's fine to give it to you.
+Let's see... Your results are... Unexpectedly good.
+Alright. You shall recieve the prize.
 
 --------------------
 [0006]
@@ -88,18 +86,17 @@ trust a principal?
 [0012]
 Minami Shimada
 **********
-Well, it's because you're... 
-The principal.
+Well, it's because you're... the principal.
 
 --------------------
 [0013]
 Kaoru Toudou
 **********
-......Ah, is that so.
+Ah, is that so.
 
 --------------------
 [0014]
-Narrator
+(Stage Directions)
 **********
 And on that Sunday...
 
@@ -111,7 +108,7 @@ What is it?
 
 --------------------
 [0016]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
 It... says it's closed today.
 
@@ -119,34 +116,31 @@ It... says it's closed today.
 [0017]
 Minami Shimada
 **********
-Why?! Why would it be closed on Sunday?!
-There's no such thing as a park closed 
-on weekends!
+Why?! Why would it be closed on a Sunday?!
+There's no such thing as a park closed on weekends!
 
 --------------------
 [0018]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
-Due to technical difficulties,
-We had to...something something...
-it can't be helped.
+Due to technical difficulties, we had to...
+Something something... it can't be helped.
 
 --------------------
 [0019]
 Minami Shimada
 **********
-Man... I was really looking forward to 
-this date...
+Man... I was really looking forward to this date...
 
 --------------------
 [0020]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
 Wait, did you say date?
 
 --------------------
 [0021]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
 Huh?!
 
@@ -155,34 +149,32 @@ Huh?!
 Minami Shimada
 **********
 No!
-I did not say such things!
-I said da, da, da--
+I didn't say anything like that!
+I said d-d-d--
 
 --------------------
 [0023]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
-Fat? It can't be that, 
-you said that you've got fat?
+Donut? How many have you been eating?
 
 --------------------
 [0024]
 Minami Shimada
 **********
-To be frank, my waist......
-has increased by 0.5cm......
+Well... I have gotten a little bigger around the waist...
 
 --------------------
 [0025]
 Minami Shimada
 **********
-...No, no! I didn't mention fat at all!
-Although I may have gain a little weight,
-I'm not fat!
+N-No! I haven't been eating donuts!
+Just because I've gained a little weight
+doesn't mean I've been pigging out!
 
 --------------------
 [0026]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
 Then what did you say?
 
@@ -206,38 +198,36 @@ Miharu?! Why are you here?!
 
 --------------------
 [0030]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
-And Muttsurini as well!?
+Kouta, too?!
 
 --------------------
 [0031]
 Kouta Tsuchiya
 **********
-............Naturally, as a member of the
-FFF Inquisition. 
-...There's opportunity for new products
+It is my duty as a member of the FFF inquisition.
+Not to mention... Product value.
 
 --------------------
 [0032]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
-new product? 
-Are you talking about Minami?
+Product? Are you talking about Minami?
 
 --------------------
 [0033]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
 How's there product value in pictures
-of a girl with a chest as flat as 
+of a girl with a chest as flat as
 my leg being viciously twiiiiiiiiiiisted!
 
 --------------------
 [0034]
 Kouta Tsuchiya
 **********
-Photo opportunity!
+A photo op!
 
 --------------------
 [0035]
@@ -250,13 +240,13 @@ What's that about me being flat?!
 Miharu Shimizu
 **********
 Yeah! How dare you insult
-my Onee-Sama's lovely figure?!
+my baby's lovely curves?!
 
 --------------------
 [0037]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
-Shimizu too... My wriiiiiiiiiiiist!
+M-Miharu too... My wriiiiiiiiiiiist!
 Wait, you two! Stop! You've got it wrong!
 I didn't say anything like that...
 
@@ -264,27 +254,25 @@ I didn't say anything like that...
 [0038]
 Miharu Shimizu
 **********
-It's useless!
+No excuses!
 
 --------------------
 [0039]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
 Ouuuuuch!
-My hand! My hand is going to break! 
-My leg, too!
+My hand! My hand is going to break! My leg, too!
 
 --------------------
 [0040]
 Miharu Shimizu
 **********
-I'll buy all the photos of my Onee-Sama, 
-don't you worry!
-I'll make sure appreciate and enjoy them!
+I'll buy all the photos of my precious darling, don't you worry!
+I'll make sure appreciate and enjoy them, too!
 
 --------------------
 [0041]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
 A-Aren't those the same things?
 
@@ -293,39 +281,39 @@ A-Aren't those the same things?
 Miharu Shimizu
 **********
 They're totally different!
-appreciation just looking at the pictures
-When I enjoy, I'll put it to my face ri--
+Appreciation is just looking at the pictures!
+When I enjoy them, I'll put it to my face and--
 
 --------------------
 [0043]
 Minami Shimada
 **********
-There's nothing after that!
-Also, I don't allow you to take any photos!
+Nothing should happen after that!
+I didn't even give him permission to take photos!
 
 --------------------
 [0044]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
 M-Minami, please calm down!
-You're not stepping on Muttsurini here!
+You're not stepping on the photographer here!
 I've already said that's my leg!
 
 --------------------
 [0045]
 Miharu Shimizu
 **********
-I can't allow that!
-Miharu wants more Onee-Sama's photos!
-For appreciation, enjoyment and storage!
+I can't stand for that!
+I'm going to buy all of those pictures!
+And I'll enjoy them all I want!
 
 --------------------
 [0046]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
-Shimizu! Wa, wait!
-You should be saying that to Muttsurini!
-That's why, let go of my hand--
+Shimizu, w-wait!
+You should be saying that to Kouta!
+So please, let go of my hand--
 
 --------------------
 [0047]
@@ -336,7 +324,7 @@ I finally get a date and...!
 
 --------------------
 [0048]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
 D-Date?
 You just said date, right?
@@ -357,8 +345,8 @@ date a pig like you!
 
 --------------------
 [0051]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
-Ahhhhhhhhhh!
+Gaaaaaaaaaah!
 
 --------------------

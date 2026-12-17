@@ -1,0 +1,1 @@
+void crilayla_read_body_size(u8*p,u32 n,s32*out){if(n<4)*out=-1;else *out=p[8]|(p[9]<<8)|(p[10]<<16)|(p[11]<<24);}

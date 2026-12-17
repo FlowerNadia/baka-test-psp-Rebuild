@@ -1,0 +1,2 @@
+extern s32 board_tile_kind(u8),board_tile_branch_value(u8);extern void board_collect_neighbors(u8,u8,u8*);extern u8 board_neighbor_in_direction(u8,u8);
+u8 board_cpu_trace_unbranched_destination(u8 a,u8 b,u8 c){u8 next,current,count;count=c-1;u8 prev=a;current=board_neighbor_in_direction(prev,b);while(count>0){if(board_tile_branch_value(current)<3){if(board_tile_kind(current)!=2){board_collect_neighbors(current,prev,&next);prev=current;count--;current=next;}else{return 255;}}else{return 255;}}return current;}

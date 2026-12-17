@@ -1,0 +1,6 @@
+typedef struct {u32 unused;u16*pc;u8 p8[4];u8 active,padD,flag;u8 pF[6];u8 ready;u8 p16[0x29a];s16 id;u8 p2b2[0x9b2];u8 b64,b65,b66,b67;} Script;
+extern Script dialogue_script_state;extern u16 script_pop_label(void);extern u16*script_lookup_text_with_hook(u16);extern void text_wrap_cursor(u8*,u8*,u8,u8);extern s32 msg_scaled_step(s32);extern void msg_step_alpha(s32,s32);
+void script_discard_label(void){dialogue_script_state.active=1;dialogue_script_state.flag=0;script_pop_label();dialogue_script_state.pc++;}
+void script_begin_replay_skip(void){dialogue_script_state.active=1;dialogue_script_state.flag=0;if(dialogue_script_state.pc[1]==1){dialogue_script_state.b64=0;dialogue_script_state.b65++;text_wrap_cursor(&dialogue_script_state.b64,&dialogue_script_state.b65,dialogue_script_state.b66,dialogue_script_state.b67);}dialogue_script_state.ready=1;dialogue_script_state.pc+=2;}
+void script_pop_jump(void){u16 v=script_pop_label();dialogue_script_state.active=1;dialogue_script_state.flag=0;if(v!=65535)dialogue_script_state.pc=script_lookup_text_with_hook(v);else dialogue_script_state.pc++;}
+void script_end_replay_skip(void){dialogue_script_state.active=1;dialogue_script_state.flag=0;dialogue_script_state.pc++;dialogue_script_state.ready=0;if(dialogue_script_state.id!=255)msg_step_alpha(msg_scaled_step(256),1);}

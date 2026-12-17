@@ -1,0 +1,1 @@
+extern char D_089537B4[];extern s32 cri_loader_prepare_source(s32,s32,s32,s32,s32);extern void cri_report_error_code(s32,char*,s32);s32 cri_loader_prepare_path(u32 a,s32 b,s32 c){s32 r;switch(a==0){case 0:r=cri_loader_prepare_source(a,b,c,-1,0);break;default:cri_report_error_code(0,D_089537B4,-2);r=-2;break;}return r;}

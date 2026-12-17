@@ -1,0 +1,1 @@
+extern u32 *gmo_command_cursor;void gmo_end_inline_sublist(u32*out){u32*st=(u32*)((char*)&gmo_command_cursor-8);u32 u,hi;if(st[3]<st[2]+4){st[3]=0;return;}u=(u32)gmo_command_cursor;*(u32*)u=0x0B000000;u+=4;gmo_command_cursor=(u32*)u;hi=(__builtin_allegrex_ext(u,24,4)<<16)|0x10000000;u=__builtin_allegrex_ins(u,0,24,8);out[-2]=hi;out[-1]=u|0x08000000;}

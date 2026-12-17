@@ -1,0 +1,2 @@
+extern void cri_binder_collect_dpk_maxima(void*,u32*,u32*);extern u32 cpk_mount_header_work_size(s32);extern u32 cpk_mount_itoc_work_size(s32,u32,s32);
+u32 cri_binder_calc_dpk_work_parts(void*a,s32 b,u32*c,u32*d){u32 x=0,y=0,r,v;s32 t;cri_binder_collect_dpk_maxima(a,&x,&y);r=0;if(!x||!y){*c=0;*d=0;}else{t=cpk_mount_header_work_size(b);x=cpk_mount_itoc_work_size(0,x,b);if(x<(u32)t)x=t;*c=x+0x328;*d=y;r=*c+y;}return r;}

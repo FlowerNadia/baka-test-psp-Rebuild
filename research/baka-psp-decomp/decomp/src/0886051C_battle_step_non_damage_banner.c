@@ -1,0 +1,3 @@
+typedef struct {u8 pad[0x294];u8 first;u8 p1[3];u8 second;u8 p2[5];u8 payload[10];f32 scale,grow;u8 rest[16];} Anim;
+extern Anim D_08B0FEF8;extern struct {u8 pad[0x4c];s32 (*check)(void*,s32,s32);} D_0893C00C;
+s32 battle_step_non_damage_banner(void){f32 x=D_08B0FEF8.scale-0.1f;D_08B0FEF8.scale=x;if(x<=1.0f){D_08B0FEF8.scale=1.0f;D_08B0FEF8.first=1;}if(D_08B0FEF8.first){f32 y=D_08B0FEF8.grow+0.1f;D_08B0FEF8.grow=y;if(!(y<3.0f)){D_08B0FEF8.grow=3.0f;D_08B0FEF8.second=1;}}if(D_08B0FEF8.second){if(D_0893C00C.check(D_08B0FEF8.payload,8,0))return 1;}return 0;}

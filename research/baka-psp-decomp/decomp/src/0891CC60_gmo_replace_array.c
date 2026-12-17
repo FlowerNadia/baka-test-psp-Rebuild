@@ -1,0 +1,2 @@
+extern void*gmo_alloc_pool0(s32);extern void gmo_free_pool0(void*);
+s32 gmo_replace_array(void**a,s32 b){void*p=*a;if(p)gmo_free_pool0(p);p=(void*)1;if(b>0){p=gmo_alloc_pool0(b);*a=p;p=(void*)(p!=0);}else *a=0;return (s32)p;}

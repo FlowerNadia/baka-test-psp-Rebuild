@@ -77,7 +77,7 @@ Miharu will order 3 of them!
 [0011]
 Kouta Tsuchiya
 **********
-... only by trading your equipments.
+... Only by trading your equipments.
 
 --------------------
 [0012]
@@ -97,7 +97,7 @@ business with you.
 [0014]
 Shouko Kirishima
 **********
-... me too.
+... Me too.
 
 --------------------
 [0015]
@@ -131,7 +131,7 @@ challenge!
 Miharu Shimizu
 **********
 Himeji, please have a match
-with Me!
+with me!
 
 --------------------
 [0020]
@@ -193,13 +193,13 @@ that you have!
 [0028]
 Kouta Tsuchiya
 **********
-... bitter defeat.
+... Bitter defeat.
 
 --------------------
 [0029]
 Miharu Shimizu
 **********
-Duel with Me!
+Duel with me!
 
 --------------------
 [0030]
@@ -212,7 +212,7 @@ Shouko Kirishima
 [0031]
 Miharu Shimizu
 **********
-accept my
+Accept my
 challenge!
 
 --------------------
@@ -367,7 +367,7 @@ This bout, it's my victory!
 [0054]
 Kouta Tsuchiya
 **********
-... failure.
+... Failure.
 
 --------------------
 [0055]
@@ -380,7 +380,7 @@ Come and take the supplementary class!
 [0056]
 Kouta Tsuchiya
 **********
-... roger.
+... Roger.
 
 --------------------
 [0057]
@@ -405,7 +405,7 @@ Do you understand?!
 [0060]
 Shouko Kirishima
 **********
-... understood. I'll end this
+... Understood. I'll end this
 quick.
 
 --------------------
@@ -493,7 +493,7 @@ done.
 [0073]
 Miharu Shimizu
 **********
-if this keeps up, a win
+If this keeps up, a win
 is imminent!
 
 --------------------
@@ -535,7 +535,7 @@ mine!
 [0079]
 Miharu Shimizu
 **********
-and I owns sis
+And I owns sis
 as well!
 
 --------------------
@@ -582,7 +582,7 @@ Miharu!?
 [0086]
 Miharu Shimizu
 **********
-That's right! if we are resting, might as 
+That's right! If we are resting, might as 
 well stop for the night!
 
 --------------------
@@ -625,7 +625,7 @@ done!?
 Miharu Shimizu
 **********
 This sabotage.
-it's impossible!
+It's impossible!
 
 --------------------
 [0093]

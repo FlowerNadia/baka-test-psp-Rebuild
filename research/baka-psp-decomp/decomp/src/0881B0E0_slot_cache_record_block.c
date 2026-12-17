@@ -1,0 +1,2 @@
+typedef struct {s16 count,other;s32 base;u16(*data)[2];s32 pos;} Queue16;extern Queue16 D_089587E0[];extern u8 D_0896AC30[];
+void slot_cache_record_block(s32 a,s32 b,s32 c){s32 k=a&255;s16 val=b;Queue16*p=&D_089587E0[c&255];s32 old=p->pos;if(D_0896AC30[0x3B1]){s32 n=old+1;p->pos=n;if(n>=p->count)p->pos=0;{s32 v=k;if(v!=5&&k>=3&&k<7)v=3;p->data[old][0]=v&255;p->data[old][1]=val;}}}

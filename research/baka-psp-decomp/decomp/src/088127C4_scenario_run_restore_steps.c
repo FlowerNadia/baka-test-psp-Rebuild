@@ -1,0 +1,6 @@
+typedef struct{u8 active,index;u8 pad[6];} State8;
+typedef struct{u8 pad[0x5c];u16 id;u8 gap[0xd4-0x5e];u16 a,b;u8 data[16],data2[16];u8 gap2[6];u8 c,d;} Source8;
+typedef struct{u8 pad[0x264];u16 a,b;u8 data[16],data2[16];u8 gap[0x420-0x288];u8 c,d;} Dest8;
+extern State8 scenario_modes;extern Source8 scenario_session;extern Dest8 dialogue_script_state;extern s32(*D_08957DD8[])(void);
+extern void libc_copy_bytes(void*,const void*,s32);
+s32 scenario_run_restore_steps(void){s32 result=1;scenario_modes.active=result;if(scenario_session.id!=0xffff){if(D_08957DD8[scenario_modes.index]()){s32 next=scenario_modes.index+1;scenario_modes.index=next;if((u8)next>=12){scenario_modes.index=0;dialogue_script_state.a=scenario_session.a;dialogue_script_state.b=scenario_session.b;libc_copy_bytes(dialogue_script_state.data,scenario_session.data,16);libc_copy_bytes(dialogue_script_state.data2,scenario_session.data2,16);dialogue_script_state.c=scenario_session.c;dialogue_script_state.d=scenario_session.d;return result;}}return 0;}return 2;}

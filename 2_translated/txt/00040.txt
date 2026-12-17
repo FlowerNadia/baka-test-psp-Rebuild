@@ -1,22 +1,21 @@
 [0000]
 Hideyoshi Kinoshita
 **********
-......Alright, All I have to do is claim
-the prize. Should be easy enough.
+......Alright, All I have to do is claim the prize.
+Should be easy enough.
 
 --------------------
 [0001]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
-After all the principal said it herself,
-The prize can still be claimed......
+The principle said so herself,
+Win the contest, recieve the prize...
 
 --------------------
 [0002]
 Yuuko Kinoshita
 **********
-......But what about after it gets
-claimed.
+......But what about after it gets claimed.
 
 --------------------
 [0003]
@@ -32,11 +31,10 @@ We want to see what your prize is.
 
 --------------------
 [0005]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
 That's right!
-And we're more curious who you're giving
-it to!
+And we're more curious who you're giving it to!
 
 --------------------
 [0006]
@@ -55,19 +53,19 @@ Or is it someone from another school?
 
 --------------------
 [0008]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
-No way! Hideyoshi can't betray us, right?
-Hideyoshi belongs to everyone of this 
-world!
+No way
+Hideyoshi can't betray us, right?
+Hideyoshi belongs to everyone of this world!
 
 --------------------
 [0009]
 Hideyoshi Kinoshita
 **********
-Can't you both just listen to me.
-I can't really make out what you're
-thinking,But it's very wrong.
+Can't you both just listen for a second.
+I Don't understand what you're talking about,
+But whatever it is, you've got the wrong idea.
 
 --------------------
 [0010]
@@ -94,22 +92,21 @@ That's my sister.
 [0013]
 Yuuko Kinoshita
 **********
-I'm Kinoshita Yuko from Class 2A.
-I'm just here to accompany my little
-brother.
+I'm Yuuko Kinoshita from Class 2A.
+I'm just here to accompany my little brother.
 
 --------------------
 [0014]
 Kaoru Toudou
 **********
-Oh, I heard of your name before.
+Oh, I thought your last name sounded familiar.
 
 --------------------
 [0015]
 Hideyoshi Kinoshita
 **********
 Principal, please confirm my results.
-Should've met all the conditions
+I met all the conditions of the contest
 I think......
 
 --------------------
@@ -129,8 +126,8 @@ You're right, you did everything.
 [0018]
 Hideyoshi Kinoshita
 **********
-If so thanks for your kindness.
-May I receive it now?
+Thank you for noticing,
+May I have the prize now?
 
 --------------------
 [0019]
@@ -144,38 +141,37 @@ So only you can use it.
 [0020]
 Hideyoshi Kinoshita
 **********
-I didn't expect you to be so considerate.
+I didn't think I'd get it this easily.
 Thank you very much.
 
 --------------------
 [0021]
 Kaoru Toudou
 **********
-Don't misunderstand.
-I also want to know if this prototy works
-So I'm also using you to test it.
+Don't get me wrong.
+This is a prototype model.
+Think of yourself as a test subject.
 
 --------------------
 [0022]
 Kaoru Toudou
 **********
-I said it before,it's a defective product
-What'll happen cannot be anticipated?
+You may know this, but it's not a final model.
+No telling what will happen with it.
 
 --------------------
 [0023]
 Hideyoshi Kinoshita
 **********
-That'll depend on how I use it.
-I will find a way to use it correctly.
+It's just a matter on how I use it.
+I'll make it work.
 No worries.
 
 --------------------
 [0024]
 Kaoru Toudou
 **********
-You're pretty ambitious, for a Class F
-student.
+You're pretty ambitious, for a Class F student.
 Okay, it's yours now.
 
 --------------------
@@ -189,7 +185,7 @@ I truly appreciate this, principal.
 [0026]
 Kaoru Toudou
 **********
-I could only do this much for you.
+You earned it.
 
 --------------------
 [0027]
@@ -202,15 +198,14 @@ I guess it's over now.
 Yuuko Kinoshita
 **********
 But, Hideyoshi,
-Isn't that ring a little too big?
+Isn't that ring a little too bulky?
 
 --------------------
 [0029]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
-No......that's not a ring.
-Isn't that the iron bracelet for Summoner
-Test?
+No......it's not a ring.
+Isn't that the iron bracelet for Summoner Test Wars?
 
 --------------------
 [0030]
@@ -223,15 +218,15 @@ Now I'll be able to contribute more.
 [0031]
 Yuuko Kinoshita
 **********
-Wait!
-What you want......is this?
+Hold on a second!
+That's what you wanted?
 Not a ring?
 
 --------------------
 [0032]
 Hideyoshi Kinoshita
 **********
-What are you saying, sis?
+What do you mean, sis?
 Why would I want a ring?
 
 --------------------
@@ -250,16 +245,16 @@ Hideyoshi Kinoshita
 [0035]
 Yuuko Kinoshita
 **********
-D..Didn't you said...(blushing) a small
-ring or something like that...., Everyone
-would think it's for a boyfriend, right?
+Did..didn't you said......(blushing) a small ring
+Or something like that....,
+Everyone would think it's a ring for your boyfriend, right?
 
 --------------------
 [0036]
 Hideyoshi Kinoshita
 **********
 That's all wrong!
-Firstly, I'm man! Even if it's a ring,
+Firstly, I'm male! Even if it's a ring,
 I'd be giving it to a girlfriend!
 
 --------------------
@@ -280,8 +275,8 @@ That's what I've been saying!
 Yuuko Kinoshita
 **********
 In that case, everything's fine.
-But if you dare to have a boyfriend
-before me, I won't forgive you, okay?
+But if you dare to have a boyfriend before me,
+I won't forgive you, okay?
 
 --------------------
 [0040]
@@ -298,10 +293,9 @@ I'll be leaving.
 
 --------------------
 [0042]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
-I'm sorry, Hideyoshi......
-Just a misunderstanding.
+I'm sorry, Hideyoshi......Just a misunderstanding.
 But, it's fine too......
 
 --------------------
@@ -312,7 +306,7 @@ What's fine?
 
 --------------------
 [0044]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
 Because you already have me!
 If you chose someone besides me,
@@ -333,7 +327,7 @@ He's always like this.
 
 --------------------
 [0047]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
 Yuuji, why are you here?
 
@@ -341,8 +335,8 @@ Yuuji, why are you here?
 [0048]
 Yuuji Sakamoto
 **********
-Kouta told me to come, He said Hideyoshi
-is going to claim the prize.
+Kouta told me to come,
+He said Hideyoshi is going to claim the prize.
 He said it's for a boyfriend?
 
 --------------------
@@ -356,15 +350,15 @@ I just wanted the iron bracelet.
 [0050]
 Yuuji Sakamoto
 **********
-You're interesting,
-Isn't this just a defective product?
+You're something else, Hideyoshi,
+Isn't this just a hunk of junk?
 
 --------------------
 [0051]
 Hideyoshi Kinoshita
 **********
-I know.
-But the principal said this is tweaked,
+It was.
+But the principal said it's customized,
 So that I can use it.
 
 --------------------
@@ -372,15 +366,14 @@ So that I can use it.
 Yuuji Sakamoto
 **********
 The old hag?
-You're can't just believe what she says.
+How do you know she's not pulling your leg?
 
 --------------------
 [0053]
 Hideyoshi Kinoshita
 **********
-I'm worried it might still be problematic
-Even so, I will still find a way to use
-it.
+I'm worried it might be a bit buggy.
+Even so, I'll make it work.
 
 --------------------
 [0054]
@@ -401,7 +394,6 @@ Then--Summon!
 [0056]
 Hideyoshi Kinoshita
 **********
-Hideyoshi Kinoshita
 Oh, looks like it's working.
 
 --------------------
@@ -409,18 +401,17 @@ Oh, looks like it's working.
 Yuuji Sakamoto
 **********
 ......Not yet.
-If you can't summon your avatar,
-it's useless.
+If you can't summon your avatar, it's useless.
 
 --------------------
 [0058]
 Hideyoshi Kinoshita
 **********
-If so――Summon!
+Right, Summon!
 
 --------------------
 [0059]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
 Hideyoshi, how is it?
 
@@ -429,19 +420,18 @@ Hideyoshi, how is it?
 Hideyoshi Kinoshita
 **********
 It works perfectly.
-It didn't explode like I thought it would
+It didn't explode like I thought it would.
 
 --------------------
 [0061]
 Yuuji Sakamoto
 **********
 ......Wait.
-Guys, look, doesn't the avatar looks
-weird?
+Is it me or does your avatar look funny?
 
 --------------------
 [0062]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
 Yeah......why are the clothes......
 Kinda sexy......
@@ -463,14 +453,13 @@ You've got a whole new set of bugs?
 [0065]
 Kouta Tsuchiya
 **********
-......This, can be sold for a lot of 
-money!
+......This, could make a great photoset!
 
 --------------------
 [0066]
 Hideyoshi Kinoshita
 **********
-Muttsurini, when did you get here?
+Kouta, when did you get here?
 
 --------------------
 [0067]
@@ -490,18 +479,17 @@ Why should I......
 Kouta Tsuchiya
 **********
 ......Hurry!
-Do it with your avatar!
+Make your avatar do it!
 
 --------------------
 [0070]
 Hideyoshi Kinoshita
 **********
-I-I guess I might as well......
-I-is this fine?
+I-I guess I might as well......I-is this fine?
 
 --------------------
 [0071]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
 Whoaohhhh!? Great! Great, Hideyoshi!!
 Amazing!
@@ -511,13 +499,12 @@ Amazing!
 Kouta Tsuchiya
 **********
 ......Ngh! ......Ngh!
-*nod* *nod*
 
 --------------------
 [0073]
 Yuuji Sakamoto
 **********
-In the end it didn't function properly.
-This bracelet......
+In the end it didn't work right.
+This troublesome bracelet......
 
 --------------------

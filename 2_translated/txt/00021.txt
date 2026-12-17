@@ -2,7 +2,7 @@
 Minami Shimada
 **********
 Even with Mizuki here,
-I won...
+I actually won...
 
 --------------------
 [0001]
@@ -28,14 +28,14 @@ it was you who won.
 [0004]
 Minami Shimada
 **********
-Sakamoto......?
+Yuuji...?
 
 --------------------
 [0005]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
-Congratulations, Minami! And, thank you!
-Minami now is like a goddess......!
+Congrats, Minami! And thank you!
+You're a life saver!
 
 --------------------
 [0006]
@@ -54,7 +54,7 @@ I guess I should be too.
 
 --------------------
 [0008]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
 Yeah! Let's be happy together!
 Thank you, Minami!
@@ -64,12 +64,12 @@ Thank you, Minami!
 Minami Shimada
 **********
 D-Does this mean you're...
-Actually looking forward to going to
-the park with me?
+Actually looking forward to going to 
+the park with me? Or something?
 
 --------------------
 [0010]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
 Didn't I already say it?
 If it's a two-person thing then Hideyoshi
@@ -83,15 +83,15 @@ How many times do I have to say it?!
 
 --------------------
 [0012]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
-I'm sorry! I do want to go with you.
-I want to say it but my mind won't let me
+I'm sorry! I do want to go with you, Minami.
+I want to say it but my mind won't let me--
 Wait! STOP!
 
 --------------------
 [0013]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
 Ahhhhhhhhhhh!
 

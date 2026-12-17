@@ -1,0 +1,1 @@
+extern void cri_utf_close(void*);void cpk_close_toc(void**p){if(*p){cri_utf_close(*p);*p=0;}}

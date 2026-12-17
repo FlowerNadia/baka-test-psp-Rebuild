@@ -1,0 +1,1 @@
+extern void adxstmf_enter_noop(void);extern void adxstmf_leave_noop(void);s32 adxstmf_get_size_sectors(s32 *a){s32 r;adxstmf_enter_noop();r=a[6];adxstmf_leave_noop();return r;}

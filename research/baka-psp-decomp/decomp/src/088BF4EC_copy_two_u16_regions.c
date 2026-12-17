@@ -1,0 +1,1 @@
+void copy_two_u16_regions(u16 *data,s32 offset,s32 stride,s32 count){ {u16 *src=data+offset;u16 *dst=data;s32 n=count;while(n>0){*dst++=*src++;n--;}} {u16 *dst=data+stride;u16 *src=data+(stride+offset);while(count>0){*dst++=*src++;count--;}} }

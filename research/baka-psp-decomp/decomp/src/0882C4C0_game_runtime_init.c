@@ -1,0 +1,28 @@
+typedef struct {u8 pad[16];s32 a,b;void *c;s32 d;} Init6;
+typedef struct {u8 *frame0,*frame1;s32 p8,sema,mutex,p14,p18,p1c,p20;} G6;
+typedef struct {void (*a)(void),(*b)(void);} Api6;
+typedef struct {void (*a)(void),(*b)(void);void (*start)(s32,s32);void (*end)(void);u8 pad[36];void (*set)(s32);} Api6b;
+extern G6 display_state;extern s32 display_swap_thread_id;extern u32 display_end_frame_hooks[];extern u8 gu_command_buffers[],D_00088000[];
+extern char D_0893B7A4[],D_0893B7AC[],D_0893B7B8[],D_0893B7C4[];
+extern Api6 pad_api;extern Api6b asset_file_callbacks;extern void (*game_heap_api)(s32),(*media_playback_api)(void);
+extern s32 sceUmdActivate(s32,char*),sceUmdWaitDriveStat(s32);
+extern void gu_initialize(void),gu_start_list(s32,void*,s32),gu_set_draw_buffer(s32,s32,s32),gu_set_display_buffer(s32,s32,u32,s32),sceGuDepthBuffer(s32,s32),gu_set_screen_offset(s32,s32),gu_finish_list(void),gu_sync(s32,s32),gu_display_enable(s32),sceDisplayWaitVblankStartCB(void);
+extern u8 *sceGeEdramGetAddr(void);
+extern s32 sceKernelCreateMutex(char*,s32,s32,s32),sceKernelCreateSema(char*,s32,s32,s32,s32),sceKernelCreateThread(char*,void*,s32,s32,s32,s32);
+extern void display_swap_thread(void);extern s32 game_init_audio_modules(void);
+extern void audio_init_service(void),asset_io_init(s32),audio_init_playback(void),render_init_state_and_allocators(void),render_init_matrix_pools(void),audio_init_channels(void*);
+s32 game_runtime_init(Init6 *p){s32 i,r,success;u32 *q;u8 *fb;
+if(sceUmdActivate(1,D_0893B7A4)<0)return 0;
+if(sceUmdWaitDriveStat(32)<0)return 0;
+gu_initialize();gu_start_list(0,gu_command_buffers,0x10000);gu_set_draw_buffer(3,0,512);
+gu_set_display_buffer(480,272,(u32)D_00088000,512);sceGuDepthBuffer(0x110000,512);gu_set_screen_offset(0x710,0x778);gu_finish_list();gu_sync(0,0);gu_display_enable(1);sceDisplayWaitVblankStartCB();
+fb=sceGeEdramGetAddr();display_state.frame0=fb;display_state.frame1=fb+(u32)(u8*)0x88000;display_state.p20=-1;
+game_heap_api(p->d);pad_api.a();pad_api.b();
+i=0;q=display_end_frame_hooks;do{*q=0;i++;q++;}while(i<1);
+r=sceKernelCreateMutex(D_0893B7AC,0,0,0);display_state.mutex=r;if(r<0)return 0;
+r=sceKernelCreateSema(D_0893B7B8,0,1,1,0);display_state.sema=r;if(r<0)return 0;
+r=sceKernelCreateThread(D_0893B7C4,display_swap_thread,16,1024,0,0);display_swap_thread_id=r;if(r<0)return 0;
+if(!game_init_audio_modules())return 0;
+audio_init_service();success=1;asset_io_init(1);audio_init_playback();media_playback_api();render_init_state_and_allocators();render_init_matrix_pools();
+if(p){asset_file_callbacks.start(p->a,p->b);asset_file_callbacks.set(0);asset_file_callbacks.end();audio_init_channels(p->c);return success;}return 0;
+}

@@ -1,0 +1,5 @@
+typedef struct EntryFD{s32 value;u8 pad[5];u8 active;u8 rest[30];}EntryFD;typedef struct{u8 pad[0x34];EntryFD*entries;}ContainerFD;extern s32 cri_utf_type_size(s32);
+s32 cri_utf_compute_column_offset(void*p,u32 count){union{u64 all;struct{EntryFD*e;u32 i;}s;}v;v.s.e=(EntryFD*)p;v.s.i=0;s32 total=0;s32 r;p=((ContainerFD*)p)->entries;if(!count)goto done;v.s.e=p;r=count&3;if(count>=2)goto dispatch;
+one:if(*(volatile u8*)&v.s.e->active)total+=cri_utf_type_size(v.s.e->value);v.s.i++;v.s.e++;if(v.s.i>=count)goto done;
+body:v.s.i+=4;if(v.s.e[0].active)total+=cri_utf_type_size(v.s.e[0].value);if(v.s.e[1].active)total+=cri_utf_type_size(v.s.e[1].value);if(v.s.e[2].active)total+=cri_utf_type_size(v.s.e[2].value);if(v.s.e[3].active)total+=cri_utf_type_size(v.s.e[3].value);v.s.e+=4;if(v.s.i<count)goto body;
+done:return total;dispatch:{if(!r)goto body;if(r<2)goto one;if(r<3)goto two;if(v.s.e->active)total=cri_utf_type_size(v.s.e->value);v.s.i++;v.s.e++;two:if(v.s.e->active)total+=cri_utf_type_size(v.s.e->value);v.s.i++;v.s.e++;goto one;}}

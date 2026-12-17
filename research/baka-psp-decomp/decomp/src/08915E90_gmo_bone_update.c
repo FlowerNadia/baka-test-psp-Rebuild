@@ -1,0 +1,5 @@
+extern void gmo_bone_release(s32);extern void gmo_free_pool0(void*);extern void resource_clear_contents(void*);extern void gmo_clear_owner_links(void*);extern void gmo_bone_finish_channel_blend(void*,void*);extern void gmo_bone_update_world_matrix(void*,void*);
+s32 *gmo_get_vertex_transform(s32*p){s32*r=p+52;if(p){if(!(p[5]&2))r=0;}else r=0;return r;}
+void gmo_bone_clear_contents(s32*p){if(p){gmo_bone_release(p[4]);p[4]=0;gmo_free_pool0((void*)p[7]);gmo_free_pool0((void*)p[8]);gmo_free_pool0((void*)p[9]);gmo_free_pool0((void*)p[10]);p[7]=p[8]=p[9]=p[10]=p[11]=p[12]=p[13]=p[14]=0;}}
+void gmo_bone_update(void*p,void*q,s32 f){if(p){if(f&1)gmo_bone_finish_channel_blend(p,q);if(f&2)gmo_bone_update_world_matrix(p,q);}}
+void gmo_resource_release(s32*p){if(p){if(--p[4]==0){resource_clear_contents(p);gmo_clear_owner_links(p);gmo_free_pool0(p);}}}

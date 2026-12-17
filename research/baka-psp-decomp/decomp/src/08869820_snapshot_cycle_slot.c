@@ -1,0 +1,2 @@
+extern u8 snapshot_menu_state[];void text_preview_render_texture(s32,u8,s32);
+s32 snapshot_cycle_slot(s32 a,s8 b){s32 i=a&255;if(b>0){u8*p=snapshot_menu_state+i;s32 v=p[14]+1;p[14]=v;if((u8)v>=3)p[14]=0;text_preview_render_texture(i,p[14],1);return 1;}if(b<0){u8*p=snapshot_menu_state+i;s32 v=p[14]-1;p[14]=v;if((u8)v>=3)p[14]=2;text_preview_render_texture(i,p[14],1);return 1;}return 0;}

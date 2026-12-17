@@ -1,0 +1,1 @@
+extern void adxstmf_close_async(void),adxstmf_open_range_async(s32,s32,s32,s32,s64),adxstmf_set_boundary_sector(s32,u32);void movie_reader_open_file(s32 a,s32 b){adxstmf_close_async();adxstmf_open_range_async(a,b,0,0,0x7ffff800LL);adxstmf_set_boundary_sector(a,0xfffff);}

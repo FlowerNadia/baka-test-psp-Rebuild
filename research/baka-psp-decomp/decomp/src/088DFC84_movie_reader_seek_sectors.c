@@ -1,0 +1,2 @@
+extern void adxstmf_set_sector_position(s32,s32);extern s32 adxstmf_get_sector_position(s32),adxstmf_get_size_bytes(s32);
+s32 movie_reader_seek_sectors(s32 a,s32 b,s32 mode){s32 n;if(mode==0)adxstmf_set_sector_position(a,b);else if(mode==1){n=adxstmf_get_sector_position(a);n+=b;b=n;adxstmf_set_sector_position(a,b);}else if(mode==2){n=(adxstmf_get_size_bytes(a)+2047)/2048;n+=b;b=n;adxstmf_set_sector_position(a,b);}return 0;}

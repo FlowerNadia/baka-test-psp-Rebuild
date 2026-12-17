@@ -7,8 +7,8 @@ How about that... I won!
 [0001]
 Shouko Kirishima
 **********
-...I've lost.
-But, how is it possible?...
+I've lost.
+How is this possible...?
 
 --------------------
 [0002]
@@ -31,22 +31,20 @@ Shouko Kirishima
 **********
 Yuuji, thank you.
 I understand. You're proposing to me.
-You're finally being honest with yourself
+You're finally being honest with yourself.
 
 --------------------
 [0005]
 Yuuji Sakamoto
 **********
---Huh? W-Wait, 
-no! That's not what I meant!
+--Huh? W-Wait, no! That's not what I meant!
 I'm just telling you why you lost, okay?!
 
 --------------------
 [0006]
 Yuuko Kinoshita
 **********
-No, that's wrong. 
-It was definitely a confession.
+No, that's wrong. It was definitely a confession.
 There's no doubt about it.
 
 --------------------

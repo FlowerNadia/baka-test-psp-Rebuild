@@ -1,0 +1,5 @@
+typedef struct NodeE NodeE;struct NodeE{NodeE*prev,*next,*child;void(*cb)(NodeE*);char pad[0x20];s32 kind;char pad2[8];s32 field3c;};typedef struct{char pad[0x3c];NodeE **head;} StateE;extern StateE*D_08AE6E0C;extern void cri_binder_recycle_node(NodeE*);
+void cri_binder_run_cleanup_tree(NodeE*p){if(p){if(p->child)cri_binder_run_cleanup_tree(p->child);if(p->next)cri_binder_run_cleanup_tree(p->next);if(p->cb){p->cb(p);p->cb=0;p->field3c=0;}}}
+void cri_binder_run_queued_cleanup(void){NodeE*p=*D_08AE6E0C->head;if(p)cri_binder_run_cleanup_tree(p);}
+s32 cri_binder_release_queued_node(NodeE*a){NodeE*n=0;NodeE*p=*D_08AE6E0C->head;while(p){if(p==a)break;p=p->next;}if(p){NodeE*prev=p->prev;if(prev)prev->next=p->next;if(p->next){p->next->prev=prev;n=p->next;}p->next=0;p->prev=0;cri_binder_recycle_node(p);if(p==*D_08AE6E0C->head)*D_08AE6E0C->head=n;return 1;}return 0;}
+void cri_binder_release_queued_by_tag(s32 k){NodeE*head=0,*p=*D_08AE6E0C->head;while(p){NodeE*t=p;p=p->next;if(t->kind!=k){if(!head)head=t;}else{NodeE*prev=t->prev;if(prev)prev->next=t->next;if(t->next)t->next->prev=prev;cri_binder_recycle_node(t);}}*D_08AE6E0C->head=head;}

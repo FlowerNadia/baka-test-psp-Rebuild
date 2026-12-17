@@ -1,0 +1,2 @@
+extern s32 (*game_heap_api[])(u32,s32);extern s32 font18_bitmap_base,scenario_file_buffer,asset_shared_scratch,asset_resident_base,audio_resident_bank,D_08AEF000,D_08AEF004;
+void allocate_game_resource_buffers(void){font18_bitmap_base=game_heap_api[1](0x4e800,0);asset_resident_base=game_heap_api[1](0xa5800,0);audio_resident_bank=game_heap_api[1](0xd2000,0);scenario_file_buffer=game_heap_api[1](0x1b000,0);asset_shared_scratch=game_heap_api[1](0xd8000,0);D_08AEF000=game_heap_api[1](0x4000,0);D_08AEF004=game_heap_api[1](0x80000,0);}

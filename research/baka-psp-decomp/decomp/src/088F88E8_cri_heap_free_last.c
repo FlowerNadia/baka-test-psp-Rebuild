@@ -1,0 +1,3 @@
+typedef struct HeapNode {u32 unk;struct HeapNode*next;u32 value,lo,hi;} HeapNode;extern char D_08954258[],D_08954298[],D_089542C8[];void cri_report_error(s32,char*);
+static inline s32 free_tail(HeapNode*p,u32 v){while(p&&p->value!=v)p=p->next;if(!p){cri_report_error(0,D_08954258);return -1;}if(p->next&&p->next->next){cri_report_error(0,D_08954298);return -1;}p->next=0;p->value=(u32)(p+1);return 0;}
+s32 cri_heap_free_last(HeapNode*p,u32 v){switch(p!=0){case 0:cri_report_error((s32)p,D_089542C8);return -1;default:return free_tail(p,v);}}

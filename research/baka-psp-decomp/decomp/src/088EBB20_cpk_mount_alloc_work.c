@@ -1,0 +1,2 @@
+extern s32 cri_heap_alloc_aligned(s32,s32,s32);extern s32 cri_allocator_alloc(s32,s32);extern void cri_report_error(s32,const char*);extern char D_08952724[];
+s32 cpk_mount_alloc_work(s32*p,s32 a,s32 unused,s32 b){s32 r;if(p[88]){r=cri_heap_alloc_aligned(p[88],a,b);if(r)return r;}if(p[98])return cri_allocator_alloc(p[98],a+b);cri_report_error(0,D_08952724);return 0;}

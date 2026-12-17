@@ -1,0 +1,2 @@
+extern s32 cpk_mount_align_up_32(s32),cpk_header_work_size(s32),cpk_header_work_block_count(void);
+s32 cpk_mount_header_work_size(s32 a){s32 t; t=cpk_header_work_size(0x800);t=cpk_mount_align_up_32(t)+a;t=t+cpk_header_work_block_count()*52+52;return t;}

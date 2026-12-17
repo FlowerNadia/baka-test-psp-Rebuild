@@ -1,0 +1,2 @@
+extern void *window_slots[32];extern s32 window_get_state(void*);
+s32 window_slot_get_state(s32 a){s32 i=a&255;void*p=window_slots[i];if(p&&i<32)return window_get_state(p);{union {s32 value;u32 bits;} result;result.value=0;return result.value;}}

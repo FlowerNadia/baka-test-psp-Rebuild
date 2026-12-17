@@ -1,0 +1,1 @@
+s32 cri_loader_classify_fallback_error(u32 a,s32 b){if(!a)goto zero;if(a<5){a=3;if(b!=-11){a=b==-12?1:2;}goto done;}a=a<7;if(__builtin_expect(a,1)){a=1;goto done;}zero:a=0;done:return a;}

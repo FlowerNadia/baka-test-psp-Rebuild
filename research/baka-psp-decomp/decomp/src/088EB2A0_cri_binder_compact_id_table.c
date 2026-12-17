@@ -1,0 +1,2 @@
+typedef struct{s32 a,b;} Entry;extern Entry*cri_binder_id_table;extern s32 cri_binder_id_count;
+void cri_binder_compact_id_table(Entry*p){s32 total;s32 n=p-cri_binder_id_table;total=cri_binder_id_count-n;n=total-1;s32 r,tmp;if(n>0){r=-n&3;tmp=total+((r>>2)-2);if(__builtin_expect(tmp>0,0))goto dispatch;goto one;dispatch:if(r==0)goto loop;if(r>=3)goto one;if(r<2){*p=p[1];p++;n=total-2;}*p=p[1];p++;n--;one:*p=p[1];p++;n--;if(n<=0)goto done;loop:do{*p=p[1];p++;*p=p[1];p++;*p=p[1];p++;*p=p[1];p++;n-=4;}while(n>0);}done:p->a=0;p->b=0;}

@@ -1,0 +1,2 @@
+extern s32 adx_requested_server_mode,adx_group4_thread_priority;extern void adx_set_server_mode(s32),adx_init_service_threads(void*);
+s32 adx_init_server_mode(s32 a,void*p){s32 r=1;adx_set_server_mode(a==1?r:2);adx_requested_server_mode=a;switch((u32)a){case 1:adx_group4_thread_priority=-1;break;case 0:case 2:adx_init_service_threads(p);break;default:r=0;break;}return r;}

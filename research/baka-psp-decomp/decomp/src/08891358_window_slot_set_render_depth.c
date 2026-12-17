@@ -1,0 +1,2 @@
+extern void *const window_slots[32];extern void window_set_render_depth(void*,s32);
+void window_slot_set_render_depth(s32 a,s32 b){s32 i=a&255;void *const *p=&window_slots[i];if(*p&&i<32)window_set_render_depth(*p,b);}

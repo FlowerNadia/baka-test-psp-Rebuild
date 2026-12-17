@@ -1,0 +1,1 @@
+void ahx_stream_set_output(void *p,s32 i,s32 v){((s32 *)((u32)p+(i<<2)))[5]=v;}

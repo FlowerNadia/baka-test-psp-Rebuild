@@ -1,0 +1,53 @@
+{
+  "version": "0.9pre",
+  "toolchain": {
+    "python": "3.10.10",
+    "psp_gcc": "psp-gcc.exe (GCC) 8.2.0",
+    "ffmpeg": "ffmpeg version 4.2.3",
+    "dotnet_sdk": "9.0.309",
+    "dotnet_runtime": "Microsoft.NETCore.App 6.0.36",
+    "freetype_py_engine": "2.13.2",
+    "pillow_freetype": "2.13.3"
+  },
+  "python_packages": {
+    "pandas": "2.2.3",
+    "openpyxl": "3.1.5",
+    "numpy": "2.2.1",
+    "Pillow": "11.1.0",
+    "freetype-py": "2.5.1",
+    "pypng": "0.20220715.0",
+    "python-dateutil": "2.9.0.post0",
+    "pytz": "2025.1",
+    "tzdata": "2024.1",
+    "et-xmlfile": "2.0.0",
+    "six": "1.16.0"
+  },
+  "font_sha256": {
+    "tools/src/eboot/FOT-RodinWanpaku Pro EB.otf": "99ab8121a0e12681b03868ace49334612d04f3e61ebf54f2fd604b06ea27fa2c",
+    "tools/src/eboot/FOT-RodinWanpaku Pro M.otf": "26173d5b2d85b68c5feb975bb176cdec779398938b77e418eafb0936f2af827d",
+    "Windows/Fonts/ARIALN.TTF": "cad552553cf2a75afca01955751aaa115e2a64fd6c6eea42e1fbd236630b7e0a",
+    "Windows/Fonts/ARIALNB.TTF": "6c4a4b643461def5411e0217b74a625dcf2fb681252ef5da1db0af4eae80aa7e",
+    "Windows/Fonts/arialbd.ttf": "766f06ac8761f82f25d032a220e89438f6064591af9915061f20b949efdedf69",
+    "Windows/Fonts/timesbd.ttf": "621b4a765fef5d255d19530f4bf936104c6519f2e232a0eef1923474e5b9cf22",
+    "Windows/Fonts/yumindb.ttf": "2400cecd5733c10ef7f836ee6097954a6ec02502a47de21f33215e6bf60121ac",
+    "Windows/Fonts/CHILLER.TTF": "64327ea7bccc5583396d6796cbc535d27c0389906a36312e5811d9ec535c6a03"
+  },
+  "executable_sha256": {
+    "psp-gcc.exe": "680c9f441a71dee03ee5916ec85ec45928871ac8b4d1280f0a48f1c15ec4b221",
+    "cc1.exe": "30aca25c59faf4b40fd6cc342fd28d0af692264313910490df189c4780614c84",
+    "psp-as.exe": "2b13e9aacdf6c44a614b8466c7b080cba5229c2b6a1c6503b0292b62313d7322",
+    "ffmpeg.exe": "cd88ed3d35110f2a90054c119d14aae4feb5cc6006854995c1e3e375eb2dd911",
+    "tools/Armips/armips.exe": "1baf05a59efcec70ea28297b0b4e5e8767e85c0f6d387701e4cd83b77a39e149",
+    "tools/DecEboot/deceboot.exe": "3543db4eb4d20b77ca09377796f18413bec0ddf3e98f4173ad09718b466eb65a",
+    "tools/Baka/Baka.exe": "4cf1a84a21ab4099ea552c0313566d8a7c690851ff2e5cb38f22ae968f176ab6",
+    "tools/crifilesystem/cpkmakec.exe": "8cea88e11a5460ff8c4a2cc6b5fd214ebeb40e5a661aec596925538267ab4954",
+    "tools/UmdReplace/UMD-replace.exe": "0bd761e678b28460a2e4bc27c2481220eda721c3301f53e0bde17e56d2ae444d",
+    "tools/Xdelta3/xdelta3.exe": "2f1010a42dc3a99849fd2a4516d58e74df7c37e268e0718c9040b464c170a075"
+  },
+  "retained_helper_sha256": {
+    "tools/src/eboot/test.o": "a6de0c65601d3aa1d6114880c0a0065fbb412c5d448d6c0abb815a3a700a0aa1"
+  },
+  "original_iso_sha256": "bd2013b649cf2f964abbc96e0d6c086b30cf29ae401d83ae24eb50d8116aad9a",
+  "translated_iso_sha256": "f4b6a5fc1eec7fd007016be7baf19ed607fc783c2129964a56ac0d04635f7980",
+  "xdelta_sha256": "d5885729fcbd4807c4492412bcf61dffbf4092185da586766a72812a21c2105c"
+}

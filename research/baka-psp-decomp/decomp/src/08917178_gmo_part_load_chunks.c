@@ -1,0 +1,6 @@
+typedef struct Node {s16 type;u16 pad;s32 length,start;} Node;
+typedef struct {u8 pad[16];Node *root;s32 a,b,c;void **six;Node **seven;s32 n6,n7;} Obj;
+extern void gmo_part_clear_contents(void);extern void*gmo_mesh_create(Node*);extern s32 gmo_count_children(Node*,s32),gmo_replace_array(void*,s32),gmo_copy_pool1_array(void*,void*,s32);
+static inline s32 copyRoot(void *dst,s32 len,void*src){return gmo_copy_pool1_array(dst,src,len);}
+static inline s32 allocateBoth(Obj*o,s32 a,s32 b){if(!gmo_replace_array(&o->six,a))return 0;return gmo_replace_array(&o->seven,b*4);}
+s32 gmo_part_load_chunks(Obj *o,Node *input){Node *r,*end,*p; s32 a,b;void *v;if(!o)return 0;if(!input)return 0;gmo_part_clear_contents();if(!copyRoot(&o->root,input->length,input))return 0;r=o->root;r->type=1;a=gmo_count_children(r,6);b=gmo_count_children(r,7);a*=4;if(!allocateBoth(o,a,b))return 0;end=(Node*)((u8*)r+r->length);p=end;if(r->type>=0)p=(Node*)((u8*)r+r->start);r=p;while((u32)r<(u32)end){switch(__builtin_allegrex_ins((u32)(u16)r->type,0,15,1)){case 6:v=gmo_mesh_create(r);if(!v)return 0;o->six[o->n6++]=v;break;case 7:o->seven[o->n7++]=r;break;}r=(Node*)((u8*)r+r->length);}return 1;}

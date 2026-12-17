@@ -1,0 +1,47 @@
+{
+  "source_eboot_sha256": "f0b7116245c71d3cf40bcbc395146fc4dd786cf177cc0b2d66389bf0dd7be481",
+  "fields": [
+    {
+      "key": "psp_install_title",
+      "address": 143912592,
+      "pointer_slot": 143912644,
+      "source_bytes": 49,
+      "original_japanese": "バカとテストと召喚獣　ポータブル"
+    },
+    {
+      "key": "psp_install_subtitle",
+      "address": 143912648,
+      "pointer_slot": 143912668,
+      "source_bytes": 19,
+      "original_japanese": "ゲームデータ"
+    },
+    {
+      "key": "psp_install_detail",
+      "address": 143912672,
+      "pointer_slot": 143912716,
+      "source_bytes": 43,
+      "original_japanese": "ゲームデータが入っています。"
+    },
+    {
+      "key": "psp_save_title",
+      "address": 143913464,
+      "pointer_slot": 143913516,
+      "source_bytes": 49,
+      "original_japanese": "バカとテストと召喚獣　ポータブル"
+    },
+    {
+      "key": "psp_save_subtitle",
+      "address": 143913520,
+      "pointer_slot": 143913540,
+      "source_bytes": 19,
+      "original_japanese": "セーブデータ"
+    },
+    {
+      "key": "psp_save_detail",
+      "address": 143913544,
+      "pointer_slot": 143913680,
+      "source_bytes": 134,
+      "original_japanese": "バカとテストと召喚獣　ポータブルの \nセーブデータです。 \n進行やクリア情報も含まれています。"
+    }
+  ]
+}

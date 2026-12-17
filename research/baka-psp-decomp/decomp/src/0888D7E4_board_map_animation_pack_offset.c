@@ -1,0 +1,2 @@
+extern s32 board_map_animation_pack_offsets;
+s32 board_map_animation_pack_offset(s32 arg0){s32 temp_4;temp_4=arg0&0xffff;if(temp_4<0x10){return *(s32*)((temp_4*4)+(u32)&board_map_animation_pack_offsets);}return 0;}

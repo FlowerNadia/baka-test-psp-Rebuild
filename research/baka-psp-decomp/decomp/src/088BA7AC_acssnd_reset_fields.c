@@ -1,0 +1,4 @@
+/* Hypothesis: volatile state resets preserve required store order; address/constant setup remains schedulable. */
+#define F(p,o) (*(volatile s32*)((char*)(p)+(o)))
+void acssnd_reset_fields(void *p){void*q=(char*)p+12;
+F(p,8)=0;F(p,12)=0;F(p,16)=0;F(p,20)=0;F(p,0)=0;F(p,24)=0;F(p,28)=0;F(p,32)=0;F(p,4)=0;F(q,32)=0;F(q,24)=0;F(q,28)=0;F(p,48)=0;F(p,52)=0;F(p,56)=0;F(p,60)=0;F(p,64)=0;F(p,68)=0;F(p,72)=0;F(p,76)=0;F(p,80)=0;F(p,84)=0;F(p,88)=0;F(p,92)=0;F(p,96)=0;F(p,100)=0;F(p,104)=0;F(p,108)=0;F(p,112)=0;F(p,116)=0;F(p,120)=0;F(p,124)=0;F(p,128)=0;F(p,132)=0;F(p,0xB0)=30;F(p,0xC0)=60;F(p,0xDC)=0;F(p,136)=0;F(p,140)=0;F(p,144)=0;F(p,148)=0;F(p,152)=0;F(p,156)=0;F(p,160)=0;F(p,164)=0;F(p,168)=0;*((volatile s8*)p+0xAC)=0;F(p,180)=0;F(p,184)=0;F(p,188)=0;F(p,196)=0;F(p,200)=0;F(p,204)=0;F(p,208)=0;F(p,224)=0;F(p,212)=0;F(p,216)=0;}

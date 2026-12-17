@@ -1,0 +1,7 @@
+extern u8 board_player_table[],board_scene_state[];s32*items_get_or_default(void*,s32);s32 board_tile_price(s32),board_tile_owner(s32),board_tile_count(void);
+s32 board_can_afford_tile(u8 a,u8 b){register s32 yes=1;s32 n=*items_get_or_default(board_player_table,b);if(n>=board_tile_price(a))return yes;return 0;}
+void board_collect_owned_tiles(u8 a,u8*out,u8*count){s32 i,n;u8 c=0;i=0;n=board_tile_count();for(;i<n;i++){if(board_tile_owner(i&255)==a)out[c++]=i;}*count=c;}
+typedef struct {u8 state,flag;u16 id;} State;extern State board_sale_menu_state;void board_reset_sale_menu(void);s32 board_sale_transaction_step(void);
+s32 board_sale_menu_step(void){switch(board_sale_menu_state.state){case 0:board_sale_menu_state.flag=1;board_sale_menu_state.id=255;board_sale_menu_state.state=1;break;case 1:if(board_sale_transaction_step())board_sale_menu_state.state=2;break;default:board_reset_sale_menu();return 2;}return 0;}
+void board_event_overlay_clear(void),board_event_overlay_begin(s32,s32,s32);s32 board_event_overlay_tick(void);void memset(void*,s32,u32);
+s32 board_tile_event_12_tick(void){u8*p=board_scene_state+0xa4;switch(p[0]){case 0:board_event_overlay_begin(12,0,0);p[1]=1;p[0]++;break;case 1:if(board_event_overlay_tick())p[0]++;break;default:board_event_overlay_clear();memset(p,0,4);return 1;}return 0;}

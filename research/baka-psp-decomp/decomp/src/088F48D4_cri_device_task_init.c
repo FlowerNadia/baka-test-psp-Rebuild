@@ -1,0 +1,2 @@
+typedef struct Init48 {s32 value,limit,zero,context;struct Init48 *self;s32 state;} Init48;
+void cri_device_task_init(volatile Init48*p,s32 a,s32 b,s32 c){p->limit=c;p->context=a;p->value=b;p->zero=0;p->state=0;p->self=p;}

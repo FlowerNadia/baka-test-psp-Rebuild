@@ -1,0 +1,3 @@
+extern void cri_report_error_code(void*,char*,s32);extern char D_089516E4[];
+typedef struct StreamE { char first; char pad[3]; void *handle; s32 x8; s32 xc; s32 size; s32 pos; char rest[16]; } StreamE;
+s32 crifs_seek_sectors(StreamE *p,s32 off,s32 whence) {s32 pos=0;if(!p){cri_report_error_code(p,D_089516E4,-2);return -1;} if(whence==0)pos=off;else if(whence==2)pos=p->size+off;else if(whence==1)pos=p->pos+off; pos=pos<p->size?pos:p->size;pos=pos>0?pos:0;p->pos=pos;return pos;}

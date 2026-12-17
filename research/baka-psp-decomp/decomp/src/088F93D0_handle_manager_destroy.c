@@ -1,0 +1,3 @@
+typedef struct {s32 a,count; s32 pad[3];s8* used;void* storage;} Manager3;
+void cri_cs_destroy_lwmutex(void*);void cri_report_error(s32,const char*);extern char D_0895469C[];
+void handle_manager_destroy(Manager3*p){s32 i=0,n=p->count;s8*u;s32 r;if(n>0){u=p->used;r=n&3;if(__builtin_expect(n>=2,0))goto rem;one:if(u[i])goto done;i++;if(i>=n)goto done;loop:do{if(u[i])break;i++;if(u[i])break;i++;if(u[i])break;i++;if(u[i])break;i++;}while(i<n);}done:if(i!=n)cri_report_error(0,D_0895469C);if(p->storage){cri_cs_destroy_lwmutex(p->storage);p->storage=0;}return;rem:{if(r==0)goto loop;if(r<2)goto one;if(r<3)goto two;if(u[i])goto done;i++;two:if(u[i])goto done;i++;goto one;}}

@@ -1,0 +1,1 @@
+u32*flip_vec4_sign_bits(u32*a,const u32*b){u32 x=b[0],y=b[1],z=b[2],w=b[3];a[0]=x^0x80000000;a[1]=y^0x80000000;a[2]=z^0x80000000;a[3]=w^0x80000000;return a;}

@@ -1,0 +1,1 @@
+s32 extras_reduce_index_by_step(s32 a,s32 b,s32 c){a=(s8)a;b=(s8)b;c=(u8)c;if(b>0){while(a>=c)a=(s8)(a-b);}else if(b<0){while(a<0)a=(s8)(a+b);}return a&255;}extern int gzip_parse_header(int,int,int*,int*,int,int); int gzip_get_original_name(int a){int v;a=gzip_parse_header(a,0,&v,0,0,0);if(a<0)v=0;return v;}

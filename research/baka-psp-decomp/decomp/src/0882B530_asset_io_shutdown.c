@@ -1,0 +1,5 @@
+typedef struct{u8 pad[0x28];void*items[5];s32 handles[4];u8 pad4C[0x14];void*final;} CleanupState8;
+typedef struct{void*pad[3];void(*free)(void*);} CleanupApi8;
+extern CleanupState8 asset_io_manager;extern CleanupApi8 game_heap_api;
+extern void asset_unregister_power_callback(void),asset_release_binding(s32),crifs_shutdown(void),cri_fs_finalize(void),cri_set_extension_open_hook(s32,s32),cri_loader_destroy(s32);
+void asset_io_shutdown(u8 finish){s32 i;for(i=0;i<4;i++)cri_loader_destroy(asset_io_manager.handles[i]);for(i=0;i<5;i++)asset_release_binding(i);for(i=0;i<5;i++){if(asset_io_manager.items[i]){game_heap_api.free(asset_io_manager.items[i]);asset_io_manager.items[i]=0;}}if(finish)crifs_shutdown();asset_unregister_power_callback();cri_set_extension_open_hook(0,0);cri_fs_finalize();if(asset_io_manager.final){game_heap_api.free(asset_io_manager.final);asset_io_manager.final=0;}}

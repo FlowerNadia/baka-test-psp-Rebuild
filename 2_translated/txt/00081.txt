@@ -1,7 +1,7 @@
 [0000]
 Yuuko Kinoshita
 **********
-Guess The right thing? it's not to
+Guess the right thing? It's not to
 get in my way
 
 --------------------
@@ -126,7 +126,7 @@ The opponent is Himeji...
 [0019]
 Yuuko Kinoshita
 **********
-but I absolutely desire
+But I absolutely desire
 that equipment!
 
 --------------------
@@ -187,7 +187,7 @@ equipment to me?
 [0028]
 Kouta Tsuchiya
 **********
-... that's foolish. This can only be settled through
+... That's foolish. This can only be settled through
 battle.
 
 --------------------
@@ -362,7 +362,7 @@ It's my win.
 [0054]
 Kouta Tsuchiya
 **********
-... regretful.
+... Regretful.
 
 --------------------
 [0055]
@@ -375,7 +375,7 @@ Come!
 [0056]
 Kouta Tsuchiya
 **********
-....the worst.
+....The worst.
 
 --------------------
 [0057]
@@ -387,7 +387,7 @@ I won... against class rep...
 [0058]
 Shouko Kirishima
 **********
-... congratulation, Yuuko.
+... Congratulation, Yuuko.
 I won't lose next time.
 
 --------------------
@@ -434,7 +434,7 @@ that too!
 [0065]
 Yuuko Kinoshita
 **********
-... it was a battle that I should
+... It was a battle that I should
 have won.
 
 --------------------
@@ -493,7 +493,7 @@ Winning this is a given!
 [0074]
 Yuuko Kinoshita
 **********
-aah... for this to happen 
+Aah... for this to happen 
 to me...!
 
 

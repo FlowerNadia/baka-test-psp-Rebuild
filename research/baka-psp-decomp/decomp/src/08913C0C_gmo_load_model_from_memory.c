@@ -1,0 +1,2 @@
+s32 gmo_validate_header(void*,s32);void *gmo_find_model_chunk(void*,s32,s32);void *resource_load_chunks(void*,void*);
+void *gmo_load_model_from_memory(void*a,void*b,s32 c,s32 d){void *r,*n;if(!a)r=0;else if(!b)r=0;else if(!gmo_validate_header(b,c))r=0;else{n=gmo_find_model_chunk(b,c,d);if(!n)r=0;else r=resource_load_chunks(a,n);}return r;}

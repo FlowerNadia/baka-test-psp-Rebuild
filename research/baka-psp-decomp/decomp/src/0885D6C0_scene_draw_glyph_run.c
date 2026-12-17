@@ -1,0 +1,2 @@
+extern void sprite_set_tile_size(s32,s32);extern void sprite_set_pos_color(s16,s16,u16,s32);extern void sprite_set_packed_uv(s32);extern void sprite_draw_prepared_tile(void);
+void scene_draw_glyph_run(s16 arg0,s16 arg1,s32 arg2,s32 arg3,s32 arg4){s16 x,y;s32 count,i,base;count=arg2&65535;base=arg3;x=arg0-1;y=arg1-1;sprite_set_tile_size(14,14);for(i=0;i<count;i++){sprite_set_pos_color(x,y,65535,arg4);sprite_set_packed_uv(base);sprite_draw_prepared_tile();x+=12;base+=14;}}

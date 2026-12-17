@@ -1,0 +1,1 @@
+extern s32 D_0896AC30; u8 slot_get_selected_bank(s32 a){ a&=255; switch(a<7){case 0:return 0; default:return *(u8 *)((a<<7)+(s32)&D_0896AC30+9);}}

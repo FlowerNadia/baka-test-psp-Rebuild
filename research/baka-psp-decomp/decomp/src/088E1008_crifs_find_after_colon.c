@@ -1,0 +1,1 @@
+char *crifs_find_after_colon(char *p,u32 n) { u32 i; for(i=0;i<n;i++) { if(p[i]==':') return p+i+1; } return 0; }

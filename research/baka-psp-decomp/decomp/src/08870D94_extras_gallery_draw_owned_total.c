@@ -1,0 +1,3 @@
+void sprite_draw_id_at(s32,s16,s16,s32,s32);void ui_draw_two_digits_at(s32,s32,s16,s16,s32,s32);
+extern u8 extras_gallery_owned_counts[],extras_gallery_possible_counts[];
+void extras_gallery_draw_owned_total(u8 a,u8 b,s16 x,s16 y,s32 color){s32 i=b*20+a; s32 n=extras_gallery_owned_counts[i]&255; s32 m=extras_gallery_possible_counts[i]&255;if(m>=2 && n>0){s16 next;ui_draw_two_digits_at(5,n,x,y,color,3);next=x+20;sprite_draw_id_at(26,next,y,65535,color);ui_draw_two_digits_at(5,m,(s16)(next+6),y,color,3);}}

@@ -1,0 +1,1 @@
+f32 *vec3_from_s32(f32 *out,const s32 *in){out[0]=(f32)in[0];out[1]=(f32)in[1];out[2]=(f32)in[2];return out;}

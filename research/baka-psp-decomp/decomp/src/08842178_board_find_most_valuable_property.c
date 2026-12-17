@@ -1,0 +1,3 @@
+s32 board_tile_count(void);s32 board_tile_owner(u8);s32 board_tile_price(u8);s32 board_tile_kind(u8);
+typedef struct{u8 pad[0x1e];u8 kind;} Search7;
+u8 board_find_most_valuable_property(Search7*a){u8 best=255;s32 value=0; s32 n=board_tile_count();s32 i;for(i=0;i<n;i++){if(board_tile_kind(i)==3&&board_tile_owner(i)==a->kind&&value<board_tile_price(i)){value=board_tile_price(i);best=i;}}return best;}

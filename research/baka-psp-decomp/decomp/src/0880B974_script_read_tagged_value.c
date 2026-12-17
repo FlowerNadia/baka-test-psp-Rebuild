@@ -1,0 +1,3 @@
+extern s32 script_stat_is_nonzero(s32),script_read_stat(s32),script_read_register(s32),event_hook_query(s32,s32),script_test_global_flag(s32);
+extern u8 scenario_session[];
+s32 script_read_tagged_value(u16 value){u16 kind=value&0xF000; s32 index=value&0xFFF;switch(kind){case 0x1000:return (u8)event_hook_query(7,index);case 0x4000:return (u8)script_stat_is_nonzero(index);case 0x5000:return scenario_session[0x12]&0xFF;case 0x6000:return (u8)script_test_global_flag(index);case 0x7000:return (u16)script_read_stat(index);case 0x8000:return (u16)script_read_register(index);default:return value;}}

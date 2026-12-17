@@ -1,0 +1,1 @@
+extern s32 utf8_replacement_codepoint;s32 set_utf8_replacement_codepoint(s32 a){s32 old=utf8_replacement_codepoint;utf8_replacement_codepoint=a;return old;}

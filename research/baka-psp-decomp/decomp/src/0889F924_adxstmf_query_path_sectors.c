@@ -1,0 +1,2 @@
+s32 adxstmf_enter_noop(void);void adxstmf_leave_noop(void);s32 cvfs_get_file_size(s32);
+s32 adxstmf_query_path_sectors(s32 p,s32*out){s64 size;adxstmf_enter_noop();size=(s32)cvfs_get_file_size(p);size+=2047LL;*out=size/2048LL;adxstmf_leave_noop();return 1;}

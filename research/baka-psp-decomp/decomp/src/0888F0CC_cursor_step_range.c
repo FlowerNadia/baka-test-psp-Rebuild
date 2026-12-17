@@ -1,0 +1,2 @@
+s32 cursor_blocked_at_edge(u8,s8,u8,u8,u8);static inline u32 bound(s32 lo,s32 hi,s32 wrap){if(wrap)return lo;{u32 v=(u32)hi-1;return v;}}static inline u32 lower(s32 lo,s32 hi,s32 wrap){if(!wrap)return lo;{u32 v=(u32)hi-1;return v;}}
+s32 cursor_step_range(u8*p,s8 step,u8 lo,u8 hi,u8 wrap){s16 old=*p;s16 next;if(cursor_blocked_at_edge(*p,step,lo,hi,wrap)==1)return 2;next=old+step;if(next>=(s16)hi){*p=bound(lo,hi,wrap);return 1;}if(next<(s16)lo){*p=lower(lo,hi,wrap);return 1;}*p=next;return 0;}

@@ -1,0 +1,1 @@
+s32 fits_unsigned_16(u32 a){u32 r=a>65535U;return r<1U;}

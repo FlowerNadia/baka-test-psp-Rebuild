@@ -1,0 +1,4 @@
+typedef struct {u8 pad[0x58];s16 value,scaled;u8 pad5c[3];u8 mode;u8 pad60[4];s16 timer;} Settings;
+typedef struct {void *pad[18];s32 (*read)(void*,s32,s32);} API;
+extern API D_0893C00C;extern Settings sprite_dialog_state;
+s32 sprite_dialog_fade_in(void){s32 ok=D_0893C00C.read(&sprite_dialog_state.value,15,255);if(sprite_dialog_state.mode==0){sprite_dialog_state.timer=0;sprite_dialog_state.scaled=(sprite_dialog_state.value<<6)/255;}else if(sprite_dialog_state.mode==1){sprite_dialog_state.timer=0;sprite_dialog_state.scaled=(sprite_dialog_state.value<<7)/255;}else if(sprite_dialog_state.mode==3){sprite_dialog_state.scaled=0;sprite_dialog_state.timer=30;}else{sprite_dialog_state.scaled=0;sprite_dialog_state.timer=0;}switch(ok){default:return 1;case 0:return 0;}}

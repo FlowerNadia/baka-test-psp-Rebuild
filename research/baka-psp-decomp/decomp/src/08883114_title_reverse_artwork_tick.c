@@ -1,0 +1,2 @@
+typedef struct{u8 pad[0x5c];s16 a,b;u8 pad2[13];u8 state;} State;extern State title_scene_state;extern s32 title_fade_selection_out(void),title_close_row_animation_tick(void),title_slide_closed_tick(void);
+s32 title_reverse_artwork_tick(void){State*p=&title_scene_state;switch(p->state){case 0:p->state=1;break;case 1:if(title_fade_selection_out())p->state=2;break;case 2:if(title_close_row_animation_tick())p->state=3;break;case 3:if(title_slide_closed_tick()){p->b=0;p->state=4;}break;default:p->a=255;p->state=0;return 1;}return 0;}

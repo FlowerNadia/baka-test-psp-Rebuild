@@ -1,0 +1,2 @@
+extern char D_0894B874[],D_08B16200[];extern s32 D_08ADB1C8;extern char *volatile D_08ADB1CC;extern void lsc_enter_critical(void*),lsc_leave_critical(void*),lsc_set_error_callback(s32,s32),memset(void*,s32,s32);
+void lsc_init(void){s32 lock[4];D_08ADB1CC=D_0894B874;lsc_enter_critical(lock);if(!D_08ADB1C8){memset(D_08B16200,0,0x25b8);lsc_set_error_callback(0,0);}D_08ADB1C8++;lsc_leave_critical(lock);}

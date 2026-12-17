@@ -1,0 +1,11 @@
+pandas==2.2.3
+openpyxl==3.1.5
+numpy==2.2.1
+Pillow==11.1.0
+freetype-py==2.5.1
+pypng==0.20220715.0
+python-dateutil==2.9.0.post0
+pytz==2025.1
+tzdata==2024.1
+et-xmlfile==2.0.0
+six==1.16.0

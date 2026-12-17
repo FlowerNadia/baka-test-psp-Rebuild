@@ -1,0 +1,3 @@
+typedef struct{u32 a,b,*commands;u8 pad[0x9c];s32 enabled,x,y,xe,ye;} Rect;
+static inline u32 *emit1(Rect*g,u32 v){u32*p=g->commands;*p++=v;g->commands=p;return p;}
+void gu_set_scissor_rect(Rect*g,s32 x,s32 y,s32 w,s32 h){s32 xe=x+w-1,ye=y+h-1;g->x=x;g->y=y;g->xe=xe;g->ye=ye;if(g->enabled){u32*p=emit1(g,0xd4000000U|((u32)y<<10)|(u32)x);u32 xy=((u32)ye<<10)|(u32)xe;g->commands=p+3;((vu32*)p)[0]=0xd5000000U|xy;((vu32*)p)[1]=0x15000000U;((vu32*)p)[2]=0x16000000U|xy;}}

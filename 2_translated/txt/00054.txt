@@ -1,7 +1,7 @@
 [0000]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
-She, she's here! Yuuji, it's Kirishima!
+S-she's here, Yuuji! It's Shouko!
 
 --------------------
 [0001]
@@ -15,8 +15,7 @@ Shouko, you won't make it any further.
 Miharu Shimizu
 **********
 That's right!
-I'll show you,
-My love for onee-sama!
+I'll show you my love for my angel!
 
 --------------------
 [0003]
@@ -48,11 +47,10 @@ Akihisa, are you ready?
 
 --------------------
 [0007]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
-Understood!
-This competition, I definitely won't 
-lose!
+Ready and waiting!
+I definitely won't lose!
 
 --------------------
 [0008]
@@ -69,10 +67,10 @@ How can we leave him out?
 
 --------------------
 [0010]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
-Yuuji......Thank you!
-You're actually a friend I can trust!
+Yuuji... Thank you!
+I knew you'd stand up for me!
 
 --------------------
 [0011]
@@ -85,22 +83,22 @@ We just need to use Akihisa's stupidity!
 [0012]
 Miharu Shimizu
 **********
-I see, So that's what you're going to do.
+I see.
+So that's your strategy.
 I guess you may do alright for a pig.
 
 --------------------
 [0013]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
-Uhh......I'm an idiot for believing in
-Yuuji......
+I shouldn't have trusted Yuuji.
 
 --------------------
 [0014]
 Yuuji Sakamoto
 **********
 Don't worry, you're just an idiot.
-Alright, it's going to begin.
+Alright, let's get started.
 Shouko, are you ready?
 
 --------------------

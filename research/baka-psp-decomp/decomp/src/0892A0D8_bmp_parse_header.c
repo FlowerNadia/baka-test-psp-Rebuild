@@ -1,0 +1,2 @@
+extern u8*bmp_read_le16(u8*,void*);extern u8*bmp_read_le32(u8*,void*);
+u8*bmp_parse_header(u8*a,u8*b){a=bmp_read_le16(a,b);a=bmp_read_le32(a,b+4);a=bmp_read_le16(a,b+8);a=bmp_read_le16(a,b+10);a=bmp_read_le32(a,b+12);a=bmp_read_le32(a,b+16);a=bmp_read_le32(a,b+20);a=bmp_read_le32(a,b+24);a=bmp_read_le16(a,b+28);a=bmp_read_le16(a,b+30);a=bmp_read_le32(a,b+32);a=bmp_read_le32(a,b+36);a=bmp_read_le32(a,b+40);a=bmp_read_le32(a,b+44);a=bmp_read_le32(a,b+48);return bmp_read_le32(a,b+52);}

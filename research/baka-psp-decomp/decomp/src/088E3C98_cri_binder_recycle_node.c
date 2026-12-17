@@ -1,0 +1,3 @@
+typedef struct Node {struct Node *volatile prev,*volatile next,*p8;void(*cb)(void);s32 p10,p14,active;char pad[0x18];void *a,*b;}Node;
+extern Node*D_08AE6E0C;extern void cri_binder_reset_node_fields(Node*),cri_binder_unlink_node(Node*),cri_binder_unregister_bind_id(Node*),cri_binder_free_work(void*);
+void cri_binder_recycle_node(Node*p){Node*head=D_08AE6E0C,*last,*q;if((head==0)|(head==p))return;if(p->active){if(p->cb)p->cb();if(p->b){cri_binder_free_work(p->b);p->b=0;}if(p->a){cri_binder_free_work(p->a);p->a=0;}cri_binder_unlink_node(p);Node*first=head->next;last=head;if(first){q=first;do{Node*t=q->next;last=q;q=t;}while(q);}p->prev=last;last->next=p;cri_binder_unregister_bind_id(p);cri_binder_reset_node_fields(p);}}

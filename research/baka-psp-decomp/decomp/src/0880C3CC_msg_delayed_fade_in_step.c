@@ -1,0 +1,2 @@
+typedef struct{u8 pad[0x262];s8 timer;u8 pad2[0xC7A-0x263];u8 flag;} C3State;extern C3State dialogue_script_state;s32 msg_scaled_step(s32);s32 msg_step_alpha(s32,s32);
+u32 msg_delayed_fade_in_step(void){s32 one; s8 t;if(dialogue_script_state.flag==1){static const u32 yes=1;dialogue_script_state.timer=0;return yes;}t=--dialogue_script_state.timer;if(t>0)goto no;dialogue_script_state.timer=0;{s32 v=msg_scaled_step(16);one=1;if(msg_step_alpha(v,1))goto yes;}no:{static const s32 zero=0;return zero;}yes:return one;}

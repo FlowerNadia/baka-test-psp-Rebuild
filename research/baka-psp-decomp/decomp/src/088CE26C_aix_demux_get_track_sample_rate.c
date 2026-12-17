@@ -1,0 +1,1 @@
+s32 aix_demux_get_track_sample_rate(void *p,u32 i){s32 r=0;if(*((s8*)p+1)>=2)r=*(s32*)((u8*)p+(i<<4)+0xB4);return r;}

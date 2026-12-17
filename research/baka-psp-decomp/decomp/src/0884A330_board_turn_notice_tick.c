@@ -1,0 +1,3 @@
+extern u8 board_scene_state[],board_player_table[];
+extern u8* items_get_or_default(void*,u8);extern s32 board_player_has_any_flags(void*,s32),board_two_string_dialog_tick(s32,s32,s32,s32,s32);extern void board_player_set_visual_state(void*,s32);
+s32 board_turn_notice_tick(void){u8*p=items_get_or_default(board_player_table,board_scene_state[0x46]);s32 id=p[9];if(board_player_has_any_flags(p,2)){if(board_two_string_dialog_tick(0,1,1,(id+36)&65535,54))return 1;}else{if(board_two_string_dialog_tick(0,1,1,(id+36)&65535,50)){board_player_set_visual_state(p,0);return 1;}}return 0;}

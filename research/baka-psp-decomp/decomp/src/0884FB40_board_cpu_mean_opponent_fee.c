@@ -1,0 +1,2 @@
+extern s32 board_tile_count(void),board_tile_ownership_status(s32,s32),board_tile_fee(s32);
+s32 board_cpu_mean_opponent_fee(s32 arg0){s32 sum=0;u8 count=0;s32 i=0;for(;i<board_tile_count();i++){u8 index=i;if(board_tile_ownership_status(arg0,index)==0){sum+=board_tile_fee(index);count++;}}s32 result;switch(count){case 0:return 0;default:result=(s32)((f32)sum/(f32)count);break;}return result;}

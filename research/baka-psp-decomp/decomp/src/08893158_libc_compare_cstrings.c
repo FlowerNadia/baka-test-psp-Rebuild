@@ -1,0 +1,2 @@
+s8*libc_copy_cstring_padded(s8*d,const s8*s,u32 n){s8*p=d;if(n){do{n--;if((*p++=*s++)==0)break;}while(n);}while(n--)*p++=0;return d;}
+s32 libc_compare_cstrings(const s8*a,const s8*b){for(;;){if(!*a)break;if(*a!=*b)break;a++;b++;}return *(const u8*)a-*(const u8*)b;}

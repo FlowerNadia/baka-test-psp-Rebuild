@@ -1,0 +1,2 @@
+typedef struct {s8 active; char rest[39];} Entry;extern Entry crifs_stream_pool[40];extern void crifs_poll_sector_read(Entry*);
+void crifs_poll_all_sector_reads(void){s32 i=0;Entry*p=crifs_stream_pool;do{if(p[0].active==1)crifs_poll_sector_read(p);Entry*q1=p+1;if(q1->active==1)crifs_poll_sector_read(q1);Entry*q2=p+2;if(q2->active==1)crifs_poll_sector_read(q2);Entry*q3=p+3;if(q3->active==1)crifs_poll_sector_read(q3);Entry*q4=p+4;s32 again;if(q4->active==1){i+=5;crifs_poll_sector_read(q4);again=i<40;}else{i+=5;again=i<40;}p+=5;if(!again)break;}while(1);}

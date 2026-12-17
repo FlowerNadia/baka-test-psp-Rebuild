@@ -1,29 +1,28 @@
 [0000]
 Shouko Kirishima
 **********
-... I lost again.
-Yuuji and I fought together,
-but somehow it still wasn't enough.
+I lost again. Yuuji and I fought
+together, but it still wasn't enough.
 
 --------------------
 [0001]
 Akihisa Yoshii
 **********
-Hmmm...if you are going in pairs, I think
-it's better to obtain your partner trust
-There's no way I'll beat you that way. 
+Well, they say trust is key in any good
+relationship. If you learn to trust one
+another, I know you two could beat me!
 
 --------------------
 [0002]
 Yuuji Sakamoto
 **********
-Akihisa, stop talking.
+Akihisa, shut up!
 
 --------------------
 [0003]
 Shouko Kirishima
 **********
-... We must establish trust.
+I see... We must establish trust.
 Come, Yuuji.
 
 --------------------
@@ -31,40 +30,39 @@ Come, Yuuji.
 Yuuji Sakamoto
 **********
 H-Hey, where are you going?
-Isn't the infirmary in that direction?!
+Isn't this the way to the infirmary?!
 
 --------------------
 [0005]
 Shouko Kirishima
 **********
-... That is where you will give your 
-consent. We will make our mutual trust
-an established fact.
+That is where we will make our dreams
+of trust into a reality.
 
 --------------------
 [0006]
 Yuuji Sakamoto
 **********
-Just what are you--
+Just what are you-
 
 --------------------
 [0007]
 Yuuji Sakamoto
 **********
-Ahh! Sh-Shoko, stop! No!
-Stop iiiiiiiit!
+Ahh! Sh-Shouko, stop! No!
+Let me gooooooooooo!
 
 --------------------
 [0008]
 Shouko Kirishima
 **********
-... This is good.
+Very good.
 
 --------------------
 [0009]
 Minami Shimada
 **********
-I'm kind of jealous of how close 
+I'm kind of jealous of how close
 those two are.
 
 --------------------
@@ -77,15 +75,15 @@ Y-You don't say...
 [0011]
 Minami Shimada
 **********
-Anyways. Wasn't that your third 
-win in a row, Aki?
+By the way, wasn't that your third win
+in a row, Aki?
 
 --------------------
 [0012]
 Akihisa Yoshii
 **********
-Huh, you're right! 
-I guess it's time to claim my prize!
-I need to hurry to the principal's office
+Oh yeah, you're right! I guess it's time
+to claim my prize. I need to hurry to
+the principal's office!
 
 --------------------

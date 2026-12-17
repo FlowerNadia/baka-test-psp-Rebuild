@@ -1,0 +1,2 @@
+typedef struct{u8 i,n,pos,off,rev,value,a,b;s32 unused;f32 f;s16 x,y;}Rec4;
+void ui_fade_items_init(Rec4*arg0,s32 arg1,s32 arg2,s32 arg3,s32 arg4){s32 n=arg1&255; s32 step=arg2&255; arg1=0;arg3&=255;arg2=arg4&255;if(arg1<n){Rec4*p=arg0;do{s32 pos,off;s16 y;f32 f;p->i=arg1;p->n=n;pos=arg3==1?(n-arg1-1)*step:arg1*step;p->pos=pos;off=0;if(arg3==1)off=80;p->off=off;p->rev=arg3==1;p->value=arg2;p->a=0;p->b=0;if(arg3==1)f=1.0f;else f=0.0f;p->f=f;p->x=0;y=0;if(arg3==1)y=255;p->y=y;p++;arg1++;}while(arg1<n);}}

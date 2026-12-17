@@ -1,0 +1,8 @@
+typedef struct{u32 ptr;u8 pad[24];}Entry;
+typedef struct{u8 pad0[0x310];Entry entries[10];u8 pad1[0x85c];u32 c84,c88,c8c,c90,c94,c98,c9c,ca0,ca4,ca8,cac,cb0,cb4,cb8,cbc;}UI;
+extern UI dialogue_script_state;extern u32 scenario_file_buffer,scenario_work_buffer;extern void*(*game_heap_api[])(void*,s32);extern u8 D_002BE000[],D_00038000[],D_00048000[];
+extern u32 texture_ram_address(u32);extern void scenario_init_noise_overlay(void);
+void scenario_init_buffers(void){u32 a,b,c; s32 i;u32 v;Entry*p;a=(u32)game_heap_api[1](D_002BE000,1);scenario_work_buffer=a;dialogue_script_state.c90=a;a=scenario_file_buffer;b=a+128;dialogue_script_state.c84=a;dialogue_script_state.c88=b;dialogue_script_state.c8c=b+0x1f80;
+dialogue_script_state.c94=texture_ram_address(0x8000);dialogue_script_state.c98=texture_ram_address(0);dialogue_script_state.c9c=dialogue_script_state.c98+0x4800;dialogue_script_state.ca8=dialogue_script_state.c98+0x5a00;dialogue_script_state.cac=dialogue_script_state.c98+0x6c00;
+dialogue_script_state.ca0=texture_ram_address(0x10000);dialogue_script_state.ca4=dialogue_script_state.ca0+0x4800;dialogue_script_state.cb0=texture_ram_address(0x30000);dialogue_script_state.cb4=texture_ram_address((u32)D_00038000);dialogue_script_state.cb8=texture_ram_address(0x40000);dialogue_script_state.cbc=texture_ram_address((u32)D_00048000);
+dialogue_script_state.entries[0].ptr=dialogue_script_state.c9c;for(i=1;i<10;i++)dialogue_script_state.entries[i].ptr=dialogue_script_state.ca0+i*0x8000-0x3800;scenario_init_noise_overlay();}

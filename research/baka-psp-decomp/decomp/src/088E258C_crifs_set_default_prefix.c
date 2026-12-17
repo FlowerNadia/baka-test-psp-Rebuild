@@ -1,0 +1,2 @@
+extern char crifs_default_prefix[];extern u32 CountAsciiBeforeColon(const char*,u32);extern void libc_copy_bytes(void*,const void*,u32);extern void cri_zero_memory(char*);
+void crifs_set_default_prefix(char*p){char *dest=crifs_default_prefix;if(p){u32 n=CountAsciiBeforeColon(p,32);u32 max=31;if(max<n)n=max;char *source=p;char*end=dest+n;p=dest;libc_copy_bytes(p,source,n);*end=0;}else cri_zero_memory(dest);}

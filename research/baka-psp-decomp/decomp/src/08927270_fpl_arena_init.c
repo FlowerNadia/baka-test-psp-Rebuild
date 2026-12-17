@@ -1,0 +1,2 @@
+typedef struct {u32 signature,pad,size,used,pad10;void*start;void*last;}Heap;
+void fpl_arena_init(volatile Heap*a,u32 size){if(((a==0)|(size<49))==0){u32 n=(size-24)>>3;u32 units=n;u32 blocks=n-1;char*magic=(char*)a-1;char*start=(char*)a+24;char*end=start+units*8;char*last=end-8;a->signature=(u32)magic;a->size=size;a->start=start;a->used=0;a->last=last;*(u32*)(start+4)=blocks;*(void**)(end-8)=start;*(u32*)(last+4)=0;}}

@@ -1,0 +1,4 @@
+typedef struct {s32 used,value;} Slot;extern Slot pspm_buffer_slots[32];
+static __attribute__((always_inline)) inline Slot*allocSlots(Slot*base,Slot*r,s32 i,s32 one){Slot*p;Slot*q7=base+7,*q6=base+6,*q5=base+5,*q4=base+4,*q3=base+3,*q2=base+2,*q1=base+1;
+for(;i<32;i+=8){p=base+i;if(!p->used){r=p;r->used=one;break;}if(!p[1].used){r=q1;r->used=one;break;}if(!p[2].used){r=q2;r->used=one;break;}if(!p[3].used){r=q3;r->used=one;break;}if(!p[4].used){r=q4;r->used=one;break;}if(!p[5].used){r=q5;r->used=one;break;}if(!p[6].used){r=q6;r->used=one;break;}if(!p[7].used){r=q7;r->used=one;break;}q1+=8;q2+=8;q3+=8;q4+=8;q5+=8;q6+=8;q7+=8;}return r;}
+Slot*pspm_acquire_buffer_slot(void){return allocSlots(pspm_buffer_slots,0,0,1);}

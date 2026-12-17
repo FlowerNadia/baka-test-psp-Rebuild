@@ -1,0 +1,4 @@
+extern u8 dialogue_script_state[];
+extern void slot_reset_decode_state(void),slot_set_transition_override(u8,s32),slots_set_force_image_refresh(s32),slot_set_deferred_draw_mode(s32);
+typedef struct {u8 pad[0x250];u16 id;} Reset;
+void dialogue_reset_slots(void){s32 i=-1;u8*base=0;u16 empty=0;Reset*p;slot_reset_decode_state();i=0;base=dialogue_script_state;empty=65535;p=(Reset*)base;do{slot_set_transition_override((u8)i,0);{volatile u8 *q=(volatile u8*)(i+(u32)base); ((volatile Reset*)p)->id=empty;q[0x248]=0;}i++;p=(Reset*)((u8*)p+2);}while(i<7);base[0x260]=0;base[0x261]=0;slots_set_force_image_refresh(0);slot_set_deferred_draw_mode(0);}

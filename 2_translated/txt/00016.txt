@@ -15,8 +15,8 @@ been doing quite well.
 [0002]
 Mizuki Himeji
 **********
-Right. Here are my results. 
-Is it enough for a reward?
+Right. Here are my results.
+Are they enough for the prize?
 
 --------------------
 [0003]
@@ -30,58 +30,54 @@ arrangements right away.
 [0004]
 Mizuki Himeji
 **********
-Really?!
-Thank you so much!
+Really?! Thank you so much!
 
 --------------------
 [0005]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
-What should we do?!
-Himeji won!
+What should we do?! Himeji won!
 
 --------------------
 [0006]
 Yuuji Sakamoto
 **********
 With her kind of strength, it's not like
-we should've expected otherwise.
+we should've expected anything else.
 
 --------------------
 [0007]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
-How are you this calm?!
-Himeji won! She's going to
-cook something for us!
+How are you this calm?! Himeji won!
+She's going to cook something for us!
 
 --------------------
 [0008]
 Kouta Tsuchiya
 **********
-......It's simple. 
-We just need to sacrifice 1 person.
+It's simple, really.
+All we need is a sacrifice.
 
 --------------------
 [0009]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
-I see... As long as one person sacrifice
-the other three won't have to eat at all.
-We can save everyone.
+Yeah, if one person eats everything,
+the others won't have to eat any of it.
+The sacrifice of one can save the rest.
 
 --------------------
 [0010]
 Yuuji Sakamoto
 **********
-Even you can get it, 
-it's as you say.
+It's exactly as you say.
 
 --------------------
 [0011]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
-So who's it going to be sacrificed?
+So, who's it going to be?
 Yuuji? Kouta? Or Hideyoshi?
 
 --------------------
@@ -93,29 +89,29 @@ yourself in that, Akihisa?
 
 --------------------
 [0013]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
-Okay, let's decide it fairly.
-Let's use the same method 
-we've always used...
+Alright, let's decide this fair and
+square, then. We can just have
+another match, and the loser...
 
 --------------------
 [0014]
 Kouta Tsuchiya
 **********
-......There's no need for that.
+There's no need for that.
 
 --------------------
 [0015]
 Yuuji Sakamoto
 **********
-Right, the sacrifice has already 
-been decided. Akihisa, you don't 
-want Himeji to be sad, right?
+Yup, we've already decided on our
+sacrifice. Akihisa, you don't want
+Himeji to be sad, right?
 
 --------------------
 [0016]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
 Of course not! Obviously!
 
@@ -131,11 +127,11 @@ with eating her food, right?
 [0018]
 Kouta Tsuchiya
 **********
-... Alone, of course.
+Alone, of course.
 
 --------------------
 [0019]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
 Huh? W-Wait! You're not planning to
 sacrifice me, right?! Is it because
@@ -158,7 +154,7 @@ to you after the first battle?
 
 --------------------
 [0022]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
 Huh? Um...
 
@@ -178,7 +174,7 @@ That's why we only need one sacrifice.
 
 --------------------
 [0025]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
 Whaaaaaaaaaaaaaat?!
 You guys can't you just abandon
@@ -188,9 +184,9 @@ me like this!
 [0026]
 Yuuji Sakamoto
 **********
-No matter how you look at it, 
-she's the one who said it.
-There's no other way.
+Of course we can. No matter how
+you look at it, the only one you
+have to blame is Himeji.
 
 --------------------
 [0027]
@@ -203,23 +199,23 @@ after all. Good luck, Akihisa.
 [0028]
 Kouta Tsuchiya
 **********
-......I'll pick up your corpse.
+I'll get rid of your corpse.
 
 --------------------
 [0029]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
-How can you...?!
+Wait a minute!
 
 --------------------
 [0030]
 Mizuki Himeji
 **********
-Akihisaaa~!
+Akihisa~!
 
 --------------------
 [0031]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
 H-Himeji?!
 
@@ -233,7 +229,7 @@ to prepare everything!
 
 --------------------
 [0033]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
 Ahahaha... I-I see...
 So the food's ready...
@@ -248,7 +244,7 @@ but... Will you give it a try, Akihisa?
 
 --------------------
 [0035]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
 O-Of course! It's just, uh...
 I just drank an bucket of sugar
@@ -258,15 +254,14 @@ water for lunch, so I'm pretty full...
 [0036]
 Mizuki Himeji
 **********
-N-No way! That can't be!
-Isn't unhealthy not to eat properly?!
+Th-That's terrible!
+A diet like that will make you sick.
 
 --------------------
 [0037]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
-Oh, I know. I know that real well.
-Hahaha...
+Oh, believe me, I know. Hahaha...
 
 --------------------
 [0038]
@@ -278,7 +273,7 @@ digestion.
 
 --------------------
 [0039]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
 There's no escape!
 
@@ -290,10 +285,10 @@ Here, Akihisa. Try some.
 
 --------------------
 [0041]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
-Ooh... I-I get it. I'll have some.
-Thanks for the food, H-Himeji!
+Oooh... I-I gotcha. I'll have some.
+Th-Thanks, Himeji.
 
 --------------------
 [0042]
@@ -305,18 +300,19 @@ Mizuki Himeji
 [0043]
 Mizuki Himeji
 **********
-I made enough for everyone,
+I hope you guys didn't think I'd forgotten
+about you. I made enough for everyone,
 so don't be shy! Dig in!
 
 --------------------
 [0044]
-Group
+Everyone
 **********
 What?!
 
 --------------------
 [0045]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
 Thanks, Himeji! I'm sure you all
 are dying to try some of the food
@@ -326,30 +322,31 @@ she prepared especially for us!
 [0046]
 Yuuji Sakamoto
 **********
-Tch... Akihisa, you...!
+Tch... Akihisa...!
 
 --------------------
 [0047]
 Kouta Tsuchiya
 **********
-......This is unexpected.
+This is an unexpected development.
 
 --------------------
 [0048]
 Hideyoshi Kinoshita
 **********
-Is this the so-called fate......
+It's as they say, you can't cheat fate.
 
 --------------------
 [0049]
 Mizuki Himeji
 **********
-I made enough for all of you.
-So eat as much as you can! ♪
+I made enough for all of you to have
+seconds, so make sure you eat as
+much as you can! ♪
 
 --------------------
 [0050]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
 Alright, guys... Time to eat.
 
@@ -357,8 +354,7 @@ Alright, guys... Time to eat.
 [0051]
 Hideyoshi Kinoshita
 **********
-This time as well, 
-it's an undescribable smell......
+It's smell is incredible, just like before.
 
 --------------------
 [0052]
@@ -369,7 +365,7 @@ like you're on your way to heaven.
 
 --------------------
 [0053]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
 Alright, everyone. It's time to go.
 
@@ -377,75 +373,74 @@ Alright, everyone. It's time to go.
 [0054]
 Kouta Tsuchiya
 **********
-...Understood
-...let's gather over there.
+You're right... Let's meet back
+up other on the other side.
 
 --------------------
 [0055]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
-Then...
+Let's...
 
 --------------------
 [0056]
-GroupF
+Everyone
 **********
-Let's dig in!
+Dig in!
 
 --------------------
 [0057]
-GroupF
+Everyone
 **********
-Ugh?!
+Ugh!
 
 --------------------
 [0058]
 Mizuki Himeji
 **********
-How is the taste?
+So, how does it taste?
 
 --------------------
 [0059]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
-It's, it's too good!
-I'm ascending......
+It's... indescribable!
+I feel like I'm on my way to heaven...
 
 --------------------
 [0060]
 Yuuji Sakamoto
 **********
 I-I see that you've improved, Himeji.
-I'm afraid I might pass out at
-any second...
+My consciousness is fading...
+I'm entering the Great Beyond...
 
 --------------------
 [0061]
 Hideyoshi Kinoshita
 **********
-Ahh, It looks like it skipped my stomach 
+It looks like it skipped my stomach,
 and went right to my brain.
-Such a strong taste...
+The taste really leaves an impact...
 
 --------------------
 [0062]
 Yuuji Sakamoto
 **********
-But, I'm a little......tired......
-It's coming......
+I'm... a little tired. Here it is...
 
 --------------------
 [0063]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
-Ri......right......a little......
-Rest a little......is it fine......
+R-Right... Just a little rest...
+Then it'll all be fine...
 
 --------------------
 [0064]
 Kouta Tsuchiya
 **********
-..................Ugh!
+Urp!
 
 --------------------
 [0065]
@@ -466,8 +461,8 @@ made you all a special energy drink!
 [0067]
 Mizuki Himeji
 **********
-I know you all will love my masterpiece. 
-You can all try it once you've woken up.
+I know you all will love it. You can
+all try it once you've woken up.
 *giggle* I can't wait! ♪
 
 --------------------

@@ -1,0 +1,40 @@
+{
+  "rows": [
+    {"sprite":20,"original":"BGMボリューム","translation":"Background Music Volume"},
+    {"sprite":21,"original":"SEボリューム","translation":"Sound Effects Volume"},
+    {"sprite":22,"original":"ボイスボリューム","translation":"Voice Volume"},
+    {"sprite":33,"original":"システムSEボリューム","translation":"System Sound Effects Volume"},
+    {"sprite":29,"original":"ボイスアウト","translation":"Voice Playback"},
+    {"sprite":25,"original":"メッセージスピード","translation":"Message Speed"},
+    {"sprite":27,"original":"メッセージオートスピード","translation":"Auto-Advance Speed"},
+    {"sprite":34,"original":"メッセージスキップ","translation":"Message Skip"},
+    {"sprite":35,"original":"インストールデータ","translation":"Install Data"}
+  ],
+  "choices": [
+    {"sprite":44,"width":60,"original":"個別設定","translation":"Per Character"},
+    {"sprite":45,"width":28,"original":"なし","translation":"None"},
+    {"sprite":46,"width":52,"original":"既読のみ","translation":"Read Only"},
+    {"sprite":47,"width":66,"original":"既読／強制","translation":"Read / Forced"},
+    {"sprite":48,"width":32,"original":"遅い","translation":"Slow"},
+    {"sprite":49,"width":36,"original":"普通","translation":"Normal"},
+    {"sprite":50,"width":28,"original":"速い","translation":"Fast"},
+    {"sprite":51,"width":32,"original":"瞬時","translation":"Instant"}
+  ],
+  "toggles": [
+    {"sprite":42,"original":"オン","translation":"On"},
+    {"sprite":43,"original":"オフ","translation":"Off"}
+  ],
+  "characters": [
+    {"original":"吉井明久","translation":"Akihisa Yoshii"},
+    {"original":"姫路瑞希","translation":"Mizuki Himeji"},
+    {"original":"島田美波","translation":"Minami Shimada"},
+    {"original":"坂本雄二","translation":"Yuuji Sakamoto"},
+    {"original":"木下秀吉","translation":"Hideyoshi Kinoshita"},
+    {"original":"土屋康太","translation":"Kouta Tsuchiya"},
+    {"original":"霧島翔子","translation":"Shouko Kirishima"},
+    {"original":"木下優子","translation":"Yuuko Kinoshita"},
+    {"original":"清水美春","translation":"Miharu Shimizu"},
+    {"original":"藤堂カヲル","translation":"Kaoru Toudou"},
+    {"original":"西村宗一","translation":"Souichi Nishimura"}
+  ]
+}

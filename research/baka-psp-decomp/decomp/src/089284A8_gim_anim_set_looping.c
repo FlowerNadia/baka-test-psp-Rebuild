@@ -1,0 +1,1 @@
+void gim_anim_set_looping(u32*p,s32 a){if(p){u32 v=p[1];if(!a){v|=128;p[1]=v;return;}v=__builtin_allegrex_ins(v,0,7,1);p[1]=v;}}

@@ -1,0 +1,8 @@
+extern struct{void*p;void*(*alloc)(s32,s32);}game_heap_api;extern void* install_menu_aux_ptr;extern void memset(void*,s32,s32),install_menu_init_hook_noop(void);
+void install_menu_alloc_aux(void){void*p=game_heap_api.alloc(4,1);install_menu_aux_ptr=p;memset(p,0,4);install_menu_init_hook_noop();}
+extern s32 sceUtilityGamedataInstallGetStatus(void),sceUtilityGamedataInstallUpdate(s32),sceUtilityGamedataInstallShutdownStart(void),sceUtilityGamedataInstallInitStart(void*);
+extern s32 gamedata_install_callback_result,gamedata_install_busy_flag;extern u8 gamedata_install_params[];extern struct{u8 pad[0x24];void(*cb)(s32,void(*)(void));}game_runtime_api;
+void gamedata_install_update_callback(void){u32 state=sceUtilityGamedataInstallGetStatus();gamedata_install_callback_result=0;switch(state){case 1:gamedata_install_busy_flag=1;break;case 2:gamedata_install_callback_result=sceUtilityGamedataInstallUpdate(1);break;case 3:gamedata_install_callback_result=sceUtilityGamedataInstallShutdownStart();case 4:break;case 0:game_runtime_api.cb(0,0);gamedata_install_callback_result=0;gamedata_install_busy_flag=0;break;default:break;}}
+s32 gamedata_install_start(void){if(sceUtilityGamedataInstallInitStart(gamedata_install_params))return -1;gamedata_install_callback_result=0;game_runtime_api.cb(0,gamedata_install_update_callback);return 1;}
+extern void audio_unregister_stream_banks(void),audio_register_stream_banks(s32);extern s32 install_bind_manifest_entry(s32,s32);
+s32 install_bind_manifest(u8 a){s32 n,i;audio_unregister_stream_banks();n=0;i=0;do{if(install_bind_manifest_entry(i&255,a)==1)n++;i++;}while(i<1);audio_register_stream_banks(i&255);if(n==1)return 1;return -1;}

@@ -1,0 +1,1 @@
+extern u8 extras_reduce_index_by_step(s32,s8,u8);s32 extras_offset_index(u8 a,s8 b,u8 c){s8 n;s32 r;if((s8)a+b<0)n=a+b+c;else if(a+b>=c)n=a+b-c;else n=a+b;r=n;if(r>=c)r=extras_reduce_index_by_step(r,b,c);else r=(u8)n;return r;}

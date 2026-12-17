@@ -1,0 +1,2 @@
+extern s32 sjmem_refcount;extern char sjmem_handles[];extern void *memset(void*,s32,u32);extern void sj_acquire_runtime_ref(void),sj_lock(void),sj_unlock(void);
+void sjmem_init(void){sj_acquire_runtime_ref();sj_lock();if(!sjmem_refcount)memset(sjmem_handles,0,1152);sjmem_refcount++;sj_unlock();}

@@ -1,0 +1,6 @@
+typedef struct {u8 p[0x4c];s32 limit;u32 format,pos;s32 used;u8 q[0x14];u32 mem,size;u8 r[8];s32 mpeg,ring;} Movie;
+extern char D_089508A0[],D_08950A38[],D_08951000[];
+extern s32 sceMpegQueryMemSize(s32),movie_allocation_span(Movie*,s32,s32,char*),sceMpegCreate(void*,u32,u32,void*,s32,s32,s32);
+extern void movie_report_error(char*,...),sceMpegAvcDecodeMode(void*,void*);
+static inline void allocate(Movie*p,u32*out,s32 n,u32 align,char*name){u32 result;s32 used=p->used+n;p->used=used;if(used>p->limit){movie_report_error(D_08950A38,name);result=0;}else{u32 old=p->pos;result=((old+align-1)/align)*align;p->pos=old+n;}*out=result;}
+s32 movie_create_mpeg_decoder(Movie*p){s32 mode[4];s32 n,ret;u32 mem;p->size=sceMpegQueryMemSize(0);n=movie_allocation_span(p,p->size,8,D_089508A0);allocate(p,&p->mem,n,8,D_089508A0);ret=sceMpegCreate(&p->mpeg,p->mem,p->size,&p->ring,512,0,0);if(ret){movie_report_error(D_08951000,ret);return -1;}mode[0]=-1;mode[1]=0;mode[2]=0;mode[3]=0;switch(p->format){case 0:case 1:mode[1]=3;break;case 2:mode[1]=0;break;case 3:mode[1]=1;break;case 4:mode[1]=2;break;default:mode[1]=3;break;}sceMpegAvcDecodeMode(&p->mpeg,mode);return 0;}

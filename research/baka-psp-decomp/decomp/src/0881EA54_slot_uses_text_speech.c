@@ -1,0 +1,6 @@
+typedef struct {u8 p0[0x26];u16 code;u8 p1[7];u8 id;u8 p2[0x22];u8 slot[2];u8 p3[6];u8 action,active;u16 mask,ref;u64 times[4];} Rec;
+extern struct{Rec rec[7];u8 pad[0x4c];u8 enabled;}D_0896AC30;
+extern u32 D_08935164;
+#define D_08935160 (*(u64*)((u8*)&D_08935164-4))
+extern void slot_action_stop_se(u8);
+u8 slot_uses_text_speech(u8 id){if(D_0896AC30.rec[id].id==255)if(D_0896AC30.enabled!=0)return 1;return 0;}void slot_set_action(u8 id,u8 action){Rec*p=&D_0896AC30.rec[id];if(p->active==1)slot_action_stop_se(p->action);if(action>=9){p->action=255;p->mask=0;p->ref=65535;}else{p->action=action;p->mask=255;p->ref=p->code;}if(p->ref==65535){p->action=255;p->mask=0;}p->active=0;p->times[3]=D_08935160;}void slot_set_action_by_id(s32 arg0,s32 arg1){s32 action=arg1&255;s32 id=arg0&255;s32 found=0;s32 i=3;Rec*p=&D_0896AC30.rec[3];do{u8 x=p->id;if(x!=255&&x==id)found=i&255;i++;p++;}while(i<7);if(found)slot_set_action(found,action);}void slot_anim_copy_to_other_bank(s32 arg0,s32 arg1){s32 id=arg0&255;s32 slot=arg1&255;if(id<7){s32 off=id<<7;u8 other=slot^1;u8*base=(u8*)&D_0896AC30;*(base+off+other+0x52)=*(base+off+slot+0x52);*(u64*)(base+off+other*8+0x60)=D_08935160;}}

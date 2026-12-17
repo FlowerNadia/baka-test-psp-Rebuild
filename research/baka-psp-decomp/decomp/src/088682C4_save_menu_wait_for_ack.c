@@ -1,0 +1,6 @@
+extern u8 savedata_work[],system_save_live[];extern s32 sprite_dialog_poll(void);extern void system_save_apply_options(s32,u8),save_resume_scene(void);
+typedef struct{u8 pad[0x14];void(*f14)(s32);u8 pad18[0x2c];s32(*f44)(void);} T;extern T scene_api;
+void save_menu_wait_for_ack(void){if(sprite_dialog_poll()==1){savedata_work[0x875]=255;savedata_work[0x865]=savedata_work[0x866];}}
+void save_menu_prompt_resume_or_exit(void){switch(sprite_dialog_poll()){case 1:savedata_work[0x875]=255;savedata_work[0x865]=savedata_work[0x866];return;case 2:savedata_work[0x875]=255;savedata_work[0x865]=18;return;}}
+void save_menu_finish_transition(void){if(savedata_work[0x877]){system_save_apply_options(1,savedata_work[0x86c]);system_save_live[0x15fc]=savedata_work[0x86d];save_resume_scene();}else{scene_api.f14(scene_api.f44());}}
+void save_menu_retry_or_exit_tick(void){s32 r;if(savedata_work[0x875]!=21){savedata_work[0x875]=21;r=0;}else r=sprite_dialog_poll();if(r==1){savedata_work[0x875]=255;savedata_work[0x865]=18;}else if(r==2){savedata_work[0x875]=255;savedata_work[0x865]=1;}}

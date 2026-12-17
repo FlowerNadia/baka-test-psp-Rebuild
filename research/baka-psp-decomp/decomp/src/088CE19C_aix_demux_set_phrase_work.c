@@ -1,0 +1,2 @@
+typedef struct {u8 pad[0x2B4]; s32 n; void *buf; u8 internal_buf[128];} Obj;
+void aix_demux_set_phrase_work(Obj*p,void*work,s32 size){u32 aligned;if(work!=NULL||size<128){p->n=4;p->buf=p->internal_buf;}p->n=(size-64)/16;aligned=((u32)work+63)&~63u;p->buf=(void*)aligned;}

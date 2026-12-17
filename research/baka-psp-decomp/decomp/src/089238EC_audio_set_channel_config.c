@@ -1,0 +1,2 @@
+extern s32 audio_output_channel_ids[];extern s32 sceAudioChangeChannelConfig(s32,s32);
+s32 audio_set_channel_config(u32 a,s32 b){if(a>=4)return 0x80440010;return sceAudioChangeChannelConfig(audio_output_channel_ids[a],b);}

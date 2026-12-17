@@ -1,0 +1,1 @@
+s32 cri_io_call_slot_16(s32*p,s32 a,s32*out){s32 r=-1;s32(*cb)(s32,s32*);*out=0;cb=(s32(*)(s32,s32*))p[16];if(cb)r=cb(a,out);return r;}

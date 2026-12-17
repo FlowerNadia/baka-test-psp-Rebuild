@@ -1,0 +1,3 @@
+extern volatile s32 D_08AE5B40;extern void(*D_08AE5B48)(void*),(*D_08AE5B50)(void*),(*adx_psp_poll_reads_callback)(void);extern void *D_08AE5B4C,*D_08AE5B54;
+extern void adx_lock_type_1(void),adx_unlock_type_1(void),adxstmf_service_devices(void),adxstmf_service_all(void),adxstmf_service_noop(void);
+void adx_service_streams_internal(void){adx_lock_type_1();if(D_08AE5B40){adx_unlock_type_1();return;}D_08AE5B40=1;adx_unlock_type_1();if(D_08AE5B48)D_08AE5B48(D_08AE5B4C);D_08AE5B40=3;adxstmf_service_devices();D_08AE5B40=4;adxstmf_service_all();D_08AE5B40=5;if(adx_psp_poll_reads_callback)adx_psp_poll_reads_callback();D_08AE5B40=6;adxstmf_service_all();D_08AE5B40=7;adxstmf_service_devices();D_08AE5B40=9;adxstmf_service_noop();D_08AE5B40=0;if(D_08AE5B50)D_08AE5B50(D_08AE5B54);}

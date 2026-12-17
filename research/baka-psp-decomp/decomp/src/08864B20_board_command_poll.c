@@ -1,0 +1,24 @@
+typedef struct InputAPI {s32 pad[3];s32(*pressed)(s32);s32(*held)(s32);s32 pad14[3];f32(*axisX)(s32);f32(*axisY)(s32);}InputAPI;
+extern InputAPI pad_api;
+extern u8 board_scene_state[320],board_player_table[208];
+extern u8*board_get_turn_info(void);
+extern u8*items_get_or_default(void*,u8);
+extern void sound_play_rotating_effect(s32);
+extern s32 board_command_try_confirm(void),board_command_cpu_step(void);
+extern void cursor_step_wrap(u8*,s32,s32,s32);
+extern f32 math_abs_f32(f32);
+s32 board_command_poll(void){s32 press=pad_api.pressed(0),held=pad_api.held(0);u8 *info=board_get_turn_info();u8 *entry=items_get_or_default(board_player_table,info[2]);
+if(entry[8]==1)goto select;
+if(held&8)goto clear;
+if(!(press&64))goto more;
+sound_play_rotating_effect(2);cursor_step_wrap(board_scene_state+41,1,5,1);
+done:return 0;
+clear:board_scene_state[41]=0;return board_command_try_confirm();
+select:return board_command_cpu_step();
+more:if(!(press&16))goto analog;
+sound_play_rotating_effect(2);cursor_step_wrap(board_scene_state+41,-1,5,1);goto done;
+analog:if(held&8192)goto confirm;
+{f32 x=pad_api.axisX(0),y=pad_api.axisY(0);if(!(math_abs_f32(x)<0.2f))goto moved;goto checky;
+confirm:return board_command_try_confirm();
+checky:if(math_abs_f32(y)<0.2f)goto done;
+moved:board_scene_state[41]=2;return board_command_try_confirm();}}

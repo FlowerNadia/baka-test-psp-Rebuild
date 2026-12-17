@@ -1,0 +1,3 @@
+typedef struct {s32 (*fn)(s32);s32 arg; s32 unk;} CB;
+extern CB D_08AE57D8[][6];extern volatile s32 D_08B21EB0[];extern s32 D_08B21ED0[];
+s32 svm_exec_server_group(s32 a){s32 i=0,r=0,arg;volatile s32 *busy=&D_08B21EB0[a];CB*p=D_08AE57D8[a];for(;i<6;i++,i+=2,p+=3){arg=p[0].arg;if(p[0].fn){*busy=1;r|=p[0].fn(arg);*busy=0;}arg=p[1].arg;if(p[1].fn){*busy=1;r|=p[1].fn(arg);*busy=0;}arg=p[2].arg;if(p[2].fn){*busy=1;r|=p[2].fn(arg);*busy=0;}}D_08B21ED0[a]++;return r;}

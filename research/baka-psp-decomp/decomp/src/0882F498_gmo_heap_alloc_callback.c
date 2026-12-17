@@ -1,0 +1,1 @@
+typedef s32 (*Alloc)(s32,s32,void*);typedef struct{void*unused;Alloc alloc;}Ops;extern Ops game_heap_api;void gmo_heap_alloc_callback(s32 a){Alloc f=game_heap_api.alloc;f(a,0,(void*)f);}

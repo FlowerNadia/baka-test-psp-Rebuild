@@ -1,0 +1,3 @@
+extern s32 cpk_mount_align_up_32(s32),cpk_itoc_work_block_count(void),cpk_itoc_work_size(void*);extern s64 cpk_get_itoc_size(void*);
+typedef struct {u8 pre[40];u8 sub[360];s32 count;}Obj8;
+s32 cpk_mount_itoc_work_size(Obj8*p,s32 b,s32 c){s32 v;if(p){if(cpk_get_itoc_size(p->sub)==0)return 0;v=cpk_itoc_work_size(p->sub);c=p->count;}else v=b;v=cpk_mount_align_up_32(v)+c;return v+cpk_itoc_work_block_count()*52+52;}

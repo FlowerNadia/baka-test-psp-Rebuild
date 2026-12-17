@@ -1,0 +1,2 @@
+extern void adxstmf_enter_noop(void);extern void adxstmf_leave_noop(void);extern s32 cvfs_get_file_size(s32);
+s64 adxstmf_get_path_size64(s32 a){s64 r;adxstmf_enter_noop();r=cvfs_get_file_size(a);adxstmf_leave_noop();return r;}

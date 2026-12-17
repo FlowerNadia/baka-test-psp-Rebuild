@@ -1,0 +1,1 @@
+char* criFormatIdDecimal(s32 a,s32 b,char*c){s32 n=a,seen=0;char*p=c+3;c[0]='I';c[1]='D';c[2]='=';while(b>=2){if(n<b){if(seen)*p++='0';}else{s32 d=n/b;seen=d;*p++=d+'0';n-=d*b;}b/=10;}if(n<10)*p++=n+'0';*p=0;return c[3]?c:NULL;}

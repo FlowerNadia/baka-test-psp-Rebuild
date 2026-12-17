@@ -1,0 +1,4 @@
+typedef struct {s32 a,pad,b,c,d,tail[3];} Record;
+typedef struct {u8 pad0; s8 flag;u8 pad2,mode;u8 pad4[28];s32 index,count,active;u8 pad2c[16];Record records[16];} Ring;
+extern void lsc_notify_queue_empty(void),lsc_enqueue_file_range(Ring*,s32,s32,s32,s32);
+void lsc_advance_queue(Ring*p){s32 a=0,b=0,c=0,d=0;if(p->active){if((s8)p->mode==1){Ring*r=(Ring*)((u8*)p+p->index*32);a=r->records[0].a;b=r->records[0].b;c=r->records[0].c;d=r->records[0].d;}{s32 n=p->index+1;s32 bias=(u32)(n>>31)>>28;s32 q=n+bias; q=__builtin_allegrex_ins(q,0,0,4);p->index=n-q;}p->count--;if(p->count<=0){lsc_notify_queue_empty();p->flag=1;}if((s8)p->mode==1)lsc_enqueue_file_range(p,a,b,c,d);}}

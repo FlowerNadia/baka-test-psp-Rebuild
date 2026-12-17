@@ -1,0 +1,2 @@
+typedef struct{u8 pad[0x78];s16 c;u8 pad2[0x2e];u8 timer[4];s16 state;} UIState;extern UIState title_scene_state;extern s32 ui_step_slide_tween(void*),toggle_state_flip(void*),title_update_white_fade(void);
+s32 title_slide_closed_tick(void){void*p=title_scene_state.timer;if(ui_step_slide_tween(p)){title_scene_state.state=0;title_scene_state.c=0x4c;toggle_state_flip(p);return 1;}title_update_white_fade();return 0;}

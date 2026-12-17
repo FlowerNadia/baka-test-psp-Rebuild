@@ -1,0 +1,1 @@
+static inline s32 side6(s32 b){s32 v=2;if(b<=0)v=3;return v;}s32 board_direction_from_delta(s16 a,s16 b){if(a>0)return b>0;return side6(b);}

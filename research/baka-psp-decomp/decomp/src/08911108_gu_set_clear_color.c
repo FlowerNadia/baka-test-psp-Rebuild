@@ -1,0 +1,1 @@
+extern u32 *D_08AE9C88;void gu_set_clear_color(u32 x){x=__builtin_allegrex_ins(x,0,24,8);D_08AE9C88[0x33]=x;}

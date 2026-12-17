@@ -1,0 +1,2 @@
+extern u64 asset_checksum_seed; static inline u64 read64(u64*p){return *p;}
+s32 asset_verify_dual_checksum(u64*a,s32 n){u64*p=a;u64 x=asset_checksum_seed,y=x;u64 ex=read64((u64*)(n+(s32)a)-2),ey=read64((u64*)(n+(s32)a)-1);s32 rem=n-16;if(rem>0)do{x+=*p;p++;y+=*p;rem-=16;p++;}while(rem>0);do{if(ex==x){}else break;if(ey==y){}else break;return 1;}while(0);return 0;}

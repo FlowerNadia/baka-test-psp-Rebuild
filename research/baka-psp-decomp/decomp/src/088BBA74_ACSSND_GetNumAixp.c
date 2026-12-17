@@ -1,0 +1,2 @@
+extern char D_0894D208[]; extern void acs_report_error(char*);
+s32 ACSSND_GetNumAixp(s32*p){s32 r;switch(p[22]!=0){case 0:acs_report_error(D_0894D208);r=0;break;default:r=0;if(p[39])r=p[42];break;}return r;}

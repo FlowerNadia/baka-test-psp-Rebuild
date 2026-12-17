@@ -1,0 +1,4 @@
+typedef struct{s8 x,y;}Move;
+typedef struct{u8 pad[0x118];s16 x,y;u8 pad2[0x558-0x11c];s16 low,high;}View;
+extern Move extras_gallery_pan_vectors[4];extern View extras_menu_state;
+void extras_gallery_pan(u8 dir){extras_menu_state.x+=extras_gallery_pan_vectors[dir].x*8;extras_menu_state.y+=extras_gallery_pan_vectors[dir].y*8;switch(dir){case 0:case 1:if(extras_menu_state.x<extras_menu_state.low)extras_menu_state.x=extras_menu_state.low;else if(extras_menu_state.x>extras_menu_state.high)extras_menu_state.x=extras_menu_state.high;break;case 2:case 3:if(extras_menu_state.y<extras_menu_state.low)extras_menu_state.y=extras_menu_state.low;else if(extras_menu_state.y>extras_menu_state.high)extras_menu_state.y=extras_menu_state.high;break;}}

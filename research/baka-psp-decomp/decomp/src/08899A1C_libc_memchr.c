@@ -1,0 +1,1 @@
+u8 *libc_memchr(u8 *src,s32 ch,s32 n) { u8 *p=src; ch=(u8)ch; while(n--) { if(*p==ch) return p; p++; } return 0; }

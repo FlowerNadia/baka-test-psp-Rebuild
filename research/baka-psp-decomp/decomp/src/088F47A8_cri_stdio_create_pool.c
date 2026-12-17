@@ -1,0 +1,2 @@
+extern char D_08953EA8[];extern s32 cri_stdio_pool;extern void cri_report_error_code(s32,char*,s32);extern s32 cri_stdio_calc_work_size(s32,s32*);extern void *cri_memset(void*,s32,s32);extern s32 handle_manager_create(s32,s32,void*,s32);
+s32 cri_stdio_create_pool(s32 a,void *work,s32 size){s32 need,r;if(cri_stdio_calc_work_size(a,&need)||size<need){cri_report_error_code(0,D_08953EA8,-3);r=-1;goto done;}r=0;if(size){cri_memset(work,0,size);cri_stdio_pool=handle_manager_create(0x30,a,work,size);r=cri_stdio_pool?0:-1;}done:return r;}

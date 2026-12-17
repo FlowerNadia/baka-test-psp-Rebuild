@@ -1,0 +1,13 @@
+{
+  "asset": "union/01104.bin image 1",
+  "workbook": "scripts/Baka__Test_Portable_Eboot_text.xlsx",
+  "sheet": "UI additions",
+  "ids": ["startup_warning_heading", "startup_warning_body", "startup_warning_closing"],
+  "font": "tools/src/eboot/FOT-RodinWanpaku Pro M.otf",
+  "font_size": 13,
+  "maximum_width": 440,
+  "heading_top": 80,
+  "body_top": 103,
+  "row_step": 18,
+  "closing_gap": 24
+}

@@ -1,0 +1,1 @@
+typedef struct{s32 a,b,matrix;} MatrixRecord;extern s32 gum_current_mode;extern f32 *gum_current_matrix;extern MatrixRecord gum_matrix_stacks[4];extern void gu_set_matrix(s32,f32*);void gum_upload_current_matrix(void){s32 mode=gum_current_mode;f32*p=gum_current_matrix;gum_matrix_stacks[mode].matrix=(s32)p;if(__builtin_expect(p!=0,0))gu_set_matrix(mode,p);}

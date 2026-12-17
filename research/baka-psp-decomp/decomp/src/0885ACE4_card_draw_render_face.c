@@ -1,0 +1,4 @@
+typedef struct {char *data;u32 b,c,d;} Table;extern Table sprite_resource_table[];
+typedef struct {u8 a,b,id;u8 pad[0x56b];s16 y;} Obj;
+extern void sprite_set_active_resource(u16);extern void sprite_draw_id_at(u16,s16,s16,u16,u32);extern void sprite_draw_tile_at(u16,u32,s16,s16,u16,s32);extern void texture_bind_with_offsets(void*,s32,s32);extern u8 *board_get_card_record(u8);
+void card_draw_render_face(Obj*p){s16 y=94-p->y;u32 color;s32 flags=-1;sprite_set_active_resource(72);texture_bind_with_offsets(sprite_resource_table[72].data+12,0,0);color=0;if(board_get_card_record(p->id)[2]==1)color=0x920000;sprite_draw_tile_at(320,color,y+86,38,65535,flags);sprite_set_active_resource(73);texture_bind_with_offsets(sprite_resource_table[73].data+12,0,0);sprite_draw_id_at(319,y+96,62,65535,flags);}

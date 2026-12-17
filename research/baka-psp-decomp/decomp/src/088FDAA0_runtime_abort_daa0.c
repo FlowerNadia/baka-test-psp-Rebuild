@@ -1,0 +1,1 @@
+extern s32 libc_abort();static inline void spin(s32 mode){if(mode!=1){loop:goto loop;}}void runtime_abort_daa0(void){libc_abort();spin(0);}

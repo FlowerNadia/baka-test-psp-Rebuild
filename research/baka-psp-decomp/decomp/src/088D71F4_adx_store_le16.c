@@ -1,0 +1,1 @@
+void adx_store_le16(volatile u8 *p,s16 v){s32 n=v;u32 hi=__builtin_allegrex_ext(n,8,8);p[1]=hi;p[0]=n;}

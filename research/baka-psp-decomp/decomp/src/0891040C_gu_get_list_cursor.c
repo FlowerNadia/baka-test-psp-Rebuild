@@ -1,0 +1,2 @@
+extern struct {char pad[0x48];s32*context;} D_08AE9C40;
+s32 gu_get_list_cursor(s32*p){if(p){s32*q=D_08AE9C40.context;s32 start=q[1],end=q[2],size=q[3];*p=size-(end-start);}return (D_08AE9C40.context)[2];}

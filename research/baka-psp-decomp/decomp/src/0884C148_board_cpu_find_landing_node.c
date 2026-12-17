@@ -1,0 +1,1 @@
+u8 board_cpu_find_landing_node(u8*p,u8 key) { s32 i=0; s32 count=p[0]; if(i<count) { u8*q=p+44; do { if(*q==key)return i; i++;q+=8; } while(i<count); } return 255; }

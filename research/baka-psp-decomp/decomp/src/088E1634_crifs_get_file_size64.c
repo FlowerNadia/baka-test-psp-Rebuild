@@ -1,0 +1,1 @@
+extern char D_089515C4[];s32 cri_report_error_code(void*,char*,s32);s64 crifs_get_file_size64(s64*p){if(p)return p[1];cri_report_error_code(p,D_089515C4,-2);return 0;}

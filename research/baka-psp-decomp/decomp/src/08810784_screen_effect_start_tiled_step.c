@@ -1,0 +1,8 @@
+typedef struct {u8 pad[0x18];void(*end)(void);void(*begin)(void);} Callbacks;
+typedef struct {u8 pad[12];void*a;u8 pad2[16];void*b;} Buffers;
+typedef struct {u8 pad[0x70];Buffers*buffers;} Config;
+typedef struct {u8 pad[0x13c];u16 a;u8 busy;} MainState;
+typedef struct {u8 pad[0x1f8],kind,pad2[7],data[0x14];} EffectState;
+extern Callbacks scene_api;extern Config sprite_resource_table;extern MainState scenario_session;extern EffectState dialogue_script_state;extern u8 D_08930AC8[];
+extern s32 screen_effect_change_tile_variant_step(u8,u16,s32);extern void*resource_get_slice_ptr(s32);extern void sceKernelDcacheWritebackRange(void*,u32);extern void screen_effect_set(u8,u8,u16);extern void*libc_copy_bytes(void*,const void*,u32);
+s32 screen_effect_start_tiled_step(u8 kind,u16 id){u8 k=kind;s32 result;EffectState*p;scene_api.begin();p=&dialogue_script_state;result=1;if(p->kind==0){scenario_session.busy=result;if(screen_effect_change_tile_variant_step(k,id,0)){scenario_session.busy=0;scene_api.end();return result;}}else{sprite_resource_table.buffers->a=resource_get_slice_ptr(5);sprite_resource_table.buffers->b=resource_get_slice_ptr(23);sceKernelDcacheWritebackRange(resource_get_slice_ptr(5),0x8000);sceKernelDcacheWritebackRange(resource_get_slice_ptr(23),0x400);{u16 alpha=255;if(k==2)alpha=128;screen_effect_set(0,k,alpha);}scenario_session.a=0;scenario_session.busy=0;libc_copy_bytes(p->data,D_08930AC8,20);switch(k){case 0:p->data[18]=2;break;case 1:p->data[18]=4;break;case 2:p->data[18]=6;break;}scene_api.end();return result;}return 0;}

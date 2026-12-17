@@ -1,0 +1,3 @@
+typedef struct {s32 a;u16*p;s32 b;u8 c,d,e,f;} Script;extern Script dialogue_script_state;
+extern s32 script_resolve_slot_selector(u16);extern void script_set_slot_rgb(s32,u8,u8,u8,u16);
+void script_highlight_slot(void){s32 selected,i;dialogue_script_state.c=1;dialogue_script_state.e=0;selected=script_resolve_slot_selector(dialogue_script_state.p[1]);for(i=1;i<7;i++){if(i!=selected){u16*p=dialogue_script_state.p;script_set_slot_rgb((u16)i,p[2]&255,p[3]&255,p[4]&255,p[5]);}}if(selected<7)script_set_slot_rgb(selected,255,255,255,dialogue_script_state.p[5]);dialogue_script_state.p+=6;}

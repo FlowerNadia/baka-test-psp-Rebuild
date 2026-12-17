@@ -1,0 +1,1 @@
+s32 *matrix4_copy(s32*a,s32*b){s32 *d=a,*s=b;do{s32 x=s[0],y=s[1],z=s[2],w=s[3];d[0]=x;s+=4;d+=4;d[-3]=y;d[-2]=z;d[-1]=w;}while(s!=b+16);return a;}

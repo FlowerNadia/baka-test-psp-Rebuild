@@ -1,0 +1,3 @@
+static inline u32 clear15(u32 v){v=__builtin_allegrex_ins(v,0,15,1);return v;}
+s32 gmo_count_children(void *p,s32 type){s32 count;void *end,*q;if(!p)return 0;count=0;end=(char*)p+*(s32*)((char*)p+4);q=end;if(*(s16*)p>=0)q=(char*)p+*(s32*)((char*)p+8);p=q;while((u32)p<(u32)end){if(!type||clear15(*(u16*)p)==type)count++;p=(char*)p+*(s32*)((char*)p+4);}return count;}
+void *gmo_find_nth_child(void *p,s32 type,s32 n){void *end,*q;if(!p)return 0;end=(char*)p+*(s32*)((char*)p+4);q=end;if(*(s16*)p>=0)q=(char*)p+*(s32*)((char*)p+8);p=q;while((u32)p<(u32)end){if(!type||clear15(*(u16*)p)==type){if(--n==-1)return p;}p=(char*)p+*(s32*)((char*)p+4);}return 0;}

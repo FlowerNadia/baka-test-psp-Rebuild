@@ -1,0 +1,1 @@
+s32 palette_step_channel(s32 a,s32 b,s32 step){s16 v=a; s16 dest=b;step&=255;if(dest<v){v-=step;if(v<dest)v=dest;}else if(v<dest){v+=step;if(dest<v)v=dest;}return (u8)v;}

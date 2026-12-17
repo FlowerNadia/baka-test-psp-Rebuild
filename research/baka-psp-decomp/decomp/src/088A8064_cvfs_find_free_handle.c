@@ -1,0 +1,3 @@
+typedef struct {s32 a,b;} Slot;
+extern Slot D_08ADAD3C[40];
+Slot *cvfs_find_free_handle(void){s32 i;Slot*r;Slot*base=D_08ADAD3C;for(i=0;i<40;){if(!base[i].b)break;i++;if(!base[i].b)break;i++;if(!base[i].b)break;i++;if(!base[i].b)break;i++;if(!base[i].b)break;i++;if(!base[i].b)break;i++;if(!base[i].b)break;i++;if(!base[i].b)break;i++;if(!base[i].b)break;i++;if(!base[i].b)break;i++;}r=NULL;if(i!=40)r=(Slot*)(i*8+(u32)base);return r;}

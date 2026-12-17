@@ -1,0 +1,2 @@
+typedef struct{u8 bytes[88];} ColorState;extern ColorState board_reaction_state;
+void scene_compute_side_colors(s32 a,s32*out1,s32*out2){s32 alpha,dim,v;if(out1!=NULL && out2!=NULL){u8 r=a&255,g=((u32)(a&0xff00)>>8),b=((u32)(a&0xff0000)>>16);alpha=((u32)(a&0xff000000)>>24)&255;dim=((r*7)/10)|(((g*7)/10)<<8)|(((b*7)/10)<<16);if(board_reaction_state.bytes[6]&1)v=a;else v=(alpha<<24)|dim;*out1=v;if(!(board_reaction_state.bytes[6]&2))a=(alpha<<24)|dim;*out2=a;}}

@@ -1,0 +1,1 @@
+typedef struct{u8 pad[0x48];s32(*fn)(void*,s32,s32);}Ops;extern Ops D_0893C00C;extern u8 title_scene_state[];s32 title_fade_selection_in(void){s32 a=D_0893C00C.fn(title_scene_state+0x74,16,255);s32 b=D_0893C00C.fn(title_scene_state+0x76,16,255);switch(((a+b)&255)<2){case 0:return 1;default:return 0;}}

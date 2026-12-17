@@ -1,0 +1,4 @@
+typedef struct {s32 a;u8 b,id,kind,c;s32 d,e,f;f32 x,y;s32 g,h,i;} InfoBD;
+typedef struct {s32 a;InfoBD info;} ObjBD;
+void board_cpu_landing_tree_reset(ObjBD*);s32 board_collect_neighbors(u8,u8,u8*);s32 board_tile_kind(u8);u8 board_warp_destination(u8);void board_cpu_expand_landing_tree(ObjBD*,u8,u8,s32);
+void board_cpu_build_landing_tree(ObjBD*out,InfoBD*in,u8 flag){u8 ids[4];u8 id;s32 n,i;board_cpu_landing_tree_reset(out);if(flag){out->info=*in;id=in->id;n=board_collect_neighbors(id,in->kind,ids);if(n>0){for(i=0;i<n;i++)board_cpu_expand_landing_tree(out,ids[i],id,flag);}else if(board_tile_kind(id)==2){u8 which=board_warp_destination(id);board_cpu_expand_landing_tree(out,which,in->id,flag);}}}

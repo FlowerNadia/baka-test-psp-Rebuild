@@ -1,0 +1,2 @@
+static inline s32 last_index(s64 h){return (s32)(h-1);}
+void copy_bgra32_rows_or_alpha(u8*dst,u8*src,s32 w,s32 h,s32 alpha){s32 pitch=w*4+15; s32 last=last_index(h);pitch=__builtin_allegrex_ins(pitch,0,0,4);u8*row=dst+pitch*last;if(h<0){row=dst;h=-h;pitch=-pitch;}if(h>0){s32 positive=w>0;do{u8*s=src;u8*d=row;if(positive){s32 n=w;do{n--;d[0]=s[2];d[1]=s[1];d[2]=s[0];u8 a=s[3];s+=4;d[3]=a|alpha;d+=4;}while(n);}h--;src+=w*4;row-=pitch;}while(h);}}

@@ -1,0 +1,3 @@
+typedef struct Ops {u8 pad[0x44];u32 old;u8 pad2[0x18];u32 newcb;}Ops;
+typedef struct Entry{Ops*ops;char text[12];}Entry;extern Entry D_08ADAE80[];
+extern s32 libc_cstring_length(void),libc_strncmp(const char*,const char*,s32),cvfs_query_path_prefix_mode(const char*);s32 cvfs_query_device_slot_44_or_cmd4(const char*name){s32 result=0,i; s32 len=libc_cstring_length(); Ops*p;u32 args[8];for(i=0;i<32;i++){if(libc_strncmp(name,(char*)D_08ADAE80+i*16,len)==0){p=*(Ops**)((char*)D_08ADAE80+i*16-4);if(cvfs_query_path_prefix_mode(name)){if(p&&p->newcb){args[1]=(s32)name;result=((s32(*)(void*,s32,s32,s32))p->newcb)(args,4,0,0);goto done;}}else if(p&&p->old){result=((s32(*)(void))p->old)();goto done;}}}done:return result;}

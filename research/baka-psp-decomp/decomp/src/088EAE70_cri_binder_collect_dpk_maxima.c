@@ -1,0 +1,2 @@
+typedef struct TreeAE TreeAE;struct TreeAE{TreeAE*prev,*next,*child;char pad[12];s32 kind;char pad2[32];void*data;};extern u32 cpk_get_codec(void*);extern u32 cpk_get_dpk_itoc(void*);
+void cri_binder_collect_dpk_maxima(TreeAE*p,u32*x,u32*y){if(p->child)cri_binder_collect_dpk_maxima(p->child,x,y);if(p->next)cri_binder_collect_dpk_maxima(p->next,x,y);if(p->kind==4){void*d=(char*)p->data+0x48;u32 a=cpk_get_codec(d);u32 b=cpk_get_dpk_itoc(d);if(a&&*y<a)*y=a;if(b&&*x<b)*x=b;}}

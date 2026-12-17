@@ -1,0 +1,4 @@
+typedef struct {u8 pad[5];u8 id;u8 pad6[4];u16 time;u8 kind;u8 padD[17];u8 state;} ObjB3;
+extern s32 board_tile_owner(u8),board_tile_kind(u8),board_cpu_should_challenge(u8,u8),board_cpu_should_buy_out_tile(u8,u8);
+extern ObjB3*items_get_or_default(void*,s32);extern u8 board_player_table[];
+s32 board_cpu_choose_opponent_tile_action(ObjB3*a){s32 n=board_tile_owner(a->id);u16 t;if(board_tile_kind(a->id)==0||(t=a->time,t-items_get_or_default(board_player_table,n)->time<5000)||a->kind==9){if(board_cpu_should_buy_out_tile(a->state,a->id)==0){if(board_cpu_should_challenge(a->state,a->id))return 1;}else return 0;}else return 1;return 2;}

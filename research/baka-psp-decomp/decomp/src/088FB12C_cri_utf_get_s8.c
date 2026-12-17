@@ -1,0 +1,1 @@
+extern u8 cri_utf_get_u8(void *, u32, s32) __attribute__((pure)); s8 cri_utf_get_s8(void *t, u32 r, s32 i) { return (s8)cri_utf_get_u8(t, r, i); }

@@ -1,0 +1,2 @@
+void sprite_tile_set_pos_color(s16,s16,u16,s32);void sprite_tile_draw_id(u16,u16,s32);
+void title_tile_horizontal(u16 a,u16 b,s16 x,s16 y,s16 step,s16 end,s32 z){s16 i;for(i=0;i<end;i+=step){sprite_tile_set_pos_color(x+i,y,65535,z);sprite_tile_draw_id(a,b,0);}}

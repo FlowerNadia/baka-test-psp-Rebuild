@@ -1,0 +1,7 @@
+#define F(p,t,o) (*(t*)((char*)(p)+(o)))
+extern char D_08949C9C[],D_08949CCC[],D_08949CE8[],D_08949D48[];
+void adx_enter_noop(void),adx_leave_noop(void),adx_lock_type_1(void),adx_unlock_type_1(void);
+void crw_strcpy_ignoring_capacity(s32,s32,char*);void lsc_stop(s32);s32 lsc_enqueue_file_range(s32,char*,s32,s32,s32);void lsc_set_seamless_loop(s32,s32);
+void adxt_stop_decoder_output(void*);void adxt_start_decoder_sj(void*,s32);void lsc_set_min_buffer_bytes(s32,s32);void lsc_start(s32);void adxt_set_zero_skip(void*,s32);void adx_report_error(char*,...);void adx_report_error_pair(char*,...);
+typedef void(*Cb)(void*);
+void adxt_StartFnameRangeLp(void*a,char*name,s32 start,s32 end){s32 h,v,r,h2;adx_enter_noop();if(!a||!name){adx_report_error(D_08949D48);}else{crw_strcpy_ignoring_capacity(F(a,s32,172),256,name);F(a,s32,176)=F(a,s32,172);h=F(a,s32,148);lsc_stop(h);v=F(a,s32,176);r=F(a,s32,148);if(!a){adx_report_error(D_08949C9C);}else if(lsc_enqueue_file_range(r,(char*)v,0,start,end)<0){adx_report_error_pair(D_08949CCC,v);}lsc_set_seamless_loop(h,1);h2=F(a,s32,148);if(!a){adx_report_error(D_08949CE8);}else{adxt_stop_decoder_output(a);adx_lock_type_1();F(a,s8,2)=4;adxt_start_decoder_sj(a,F(a,s32,16));{void*o=F(a,void*,20);F(F(o,void*,0),Cb,20)(o);}lsc_set_min_buffer_bytes(h2,F(a,s16,62)<<11);adx_unlock_type_1();lsc_start(h2);adxt_set_zero_skip(a,1);}}adx_leave_noop();}

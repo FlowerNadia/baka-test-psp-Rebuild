@@ -1,0 +1,4 @@
+extern s8 setup_wrap_stage_index(u8,s32,s32);extern s16 D_089408F6[],D_08940900[],D_08AD8E40[];
+extern struct {u8 p[0x91];u8 input;s8 enabled;u8 p2[7];s16 position;s8 active;u8 p3; s8 result,dir;u8 p4[12];s16 value;}setup_scene_state;
+static __inline void copy5(s32 a,s16 *p,s16 *q,s16 *o){s32 i;s16 n;i=0;do {if(a>0)n=*p;else n=*q;*o=n;i++;p++;q++;o++;}while(i<5);}
+void setup_begin_stage_scroll(s8 a){s32 d;s16 *p,*q,*o;s16 v,n;s32 i;setup_scene_state.active=1;setup_scene_state.enabled=1;setup_scene_state.value=255;setup_scene_state.dir=a;v=494;p=D_089408F6;q=D_08940900;o=D_08AD8E40;if(a>0)v=-125;setup_scene_state.position=v;d=3;if(a>0)d=-3;setup_scene_state.result=setup_wrap_stage_index(setup_scene_state.input,d,8);copy5(a,p,q,o);}

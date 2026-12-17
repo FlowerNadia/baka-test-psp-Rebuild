@@ -1,0 +1,117 @@
+{
+  "source_eboot_sha256": "f0b7116245c71d3cf40bcbc395146fc4dd786cf177cc0b2d66389bf0dd7be481",
+  "messages": [
+    {
+      "key": "psp_invalid_install_data",
+      "pointer_slot": 143913232,
+      "address": 143912736,
+      "source_bytes": 205,
+      "original_japanese": "データの値が不正のため、記録メディアからの読み込みに失敗しました。 \nゲームデータが読み込めなかったため、 \n読み込み先をUMD®に変更しました。",
+      "message_id": null
+    },
+    {
+      "key": "psp_install_read_failed",
+      "pointer_slot": 143913236,
+      "address": 143912944,
+      "source_bytes": 104,
+      "original_japanese": "ゲームデータが読み込めなかったため、 \n読み込み先をUMD®に変更しました。",
+      "message_id": null
+    },
+    {
+      "key": "psp_install_data_missing",
+      "pointer_slot": 143913240,
+      "address": 143913048,
+      "source_bytes": 183,
+      "original_japanese": "記録メディアにゲームデータが \n入っていませんでした。 \nゲームデータが読み込めなかったため、 \n読み込み先をUMD®に変更しました。",
+      "message_id": null
+    },
+    {
+      "key": "psp_save_space_additional",
+      "pointer_slot": 143914788,
+      "address": 143913756,
+      "source_bytes": 211,
+      "original_japanese": "空き容量が不足しています。 \nデータのセーブには記録メディアにあと\n%dKB以上の空き容量が必要です。 \nセーブデータ削除ユーティリティを起動しますか？",
+      "message_id": 100
+    },
+    {
+      "key": "psp_save_space_total",
+      "pointer_slot": 143914792,
+      "address": 143913968,
+      "source_bytes": 205,
+      "original_japanese": "空き容量が不足しています。 \nデータのセーブには記録メディアに\n%dKB以上の空き容量が必要です。 \nセーブデータ削除ユーティリティを起動しますか？",
+      "message_id": 101
+    },
+    {
+      "key": "psp_load_wrong_size",
+      "pointer_slot": 143914796,
+      "address": 143914176,
+      "source_bytes": 90,
+      "original_japanese": "データのファイルサイズが違うため、 \nロードできませんでした。",
+      "message_id": 102
+    },
+    {
+      "key": "psp_file_check_failed",
+      "pointer_slot": 143914800,
+      "address": 143914268,
+      "source_bytes": 52,
+      "original_japanese": "ファイルのチェックに失敗しました。",
+      "message_id": 103
+    },
+    {
+      "key": "psp_file_save_failed",
+      "pointer_slot": 143914804,
+      "address": 143914320,
+      "source_bytes": 49,
+      "original_japanese": "ファイルのセーブに失敗しました。",
+      "message_id": 104
+    },
+    {
+      "key": "psp_file_load_failed",
+      "pointer_slot": 143914808,
+      "address": 143914372,
+      "source_bytes": 49,
+      "original_japanese": "ファイルのロードに失敗しました。",
+      "message_id": 105
+    },
+    {
+      "key": "psp_file_delete_failed",
+      "pointer_slot": 143914812,
+      "address": 143914424,
+      "source_bytes": 46,
+      "original_japanese": "ファイルの削除に失敗しました。",
+      "message_id": 106
+    },
+    {
+      "key": "psp_install_failed",
+      "pointer_slot": 143914816,
+      "address": 143914472,
+      "source_bytes": 93,
+      "original_japanese": "インストールに失敗しました。 \nインストール作業を終了しますか？",
+      "message_id": 107
+    },
+    {
+      "key": "psp_install_interrupted",
+      "pointer_slot": 143914820,
+      "address": 143914568,
+      "source_bytes": 96,
+      "original_japanese": "インストールが中断されました。 \nインストール作業を終了しますか？",
+      "message_id": 108
+    },
+    {
+      "key": "psp_delete_utility_confirm",
+      "pointer_slot": 143914824,
+      "address": 143914664,
+      "source_bytes": 70,
+      "original_japanese": "セーブデータ削除ユーティリティを起動しますか？",
+      "message_id": 109
+    },
+    {
+      "key": "psp_operation_interrupted",
+      "pointer_slot": 143914828,
+      "address": 143914736,
+      "source_bytes": 52,
+      "original_japanese": "操作により、処理が中断されました。",
+      "message_id": 110
+    }
+  ]
+}

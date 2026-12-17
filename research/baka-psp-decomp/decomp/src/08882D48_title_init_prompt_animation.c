@@ -1,0 +1,8 @@
+typedef struct {u8 pad0[0x70];u8 flag;u8 pad71[3];s16 a,b,c;u8 pad7a[0x16];u8 anim0[12],anim1[12];u8 timer[4];s16 state;u8 rest[26];} UIState;
+extern UIState title_scene_state;
+typedef s32 (*LoadFn)(void*,s32,s32);extern struct {u8 pad[0x48];LoadFn load;u8 rest[32];}D_0893C00C;
+extern s32 ui_step_slide_tween(void*);extern s32 toggle_state_flip(void*);extern s32 title_update_white_fade(void);extern s32 choice_anim_set_amplitude(s32);extern s32 wave_items_step(void*,s32);extern s32 choice_items_init_wave(void*,s32,s32,s32,s32);extern s32 toggle_state_init(void*,s32,s32,s32,s32);
+s32 title_slide_open_tick(void){void*p=title_scene_state.timer;if(ui_step_slide_tween(p)){title_scene_state.state=0x4e;title_scene_state.c=0;toggle_state_flip(p);return 1;}title_update_white_fade();return 0;}
+s32 title_open_row_animation_tick(void){void*p;choice_anim_set_amplitude(0x88);p=title_scene_state.anim0;if(wave_items_step(p,0)){choice_items_init_wave(p,1,0,1,0);choice_items_init_wave(title_scene_state.anim1,1,0,1,0);return 1;}return 0;}
+s32 title_fade_selection_in(void){s32 r=D_0893C00C.load(&title_scene_state.a,0x10,255);if((u8)(r+D_0893C00C.load(&title_scene_state.b,0x10,255))>=2)return 1;return 0;}
+void title_init_prompt_animation(void){title_scene_state.flag=0;title_scene_state.a=0;title_scene_state.b=0;title_scene_state.c=0x4c;choice_anim_set_amplitude(0x88);choice_items_init_wave(title_scene_state.anim0,1,0,0,0);choice_items_init_wave(title_scene_state.anim1,1,0,1,0);toggle_state_init(title_scene_state.timer,0x4e,0x10,0,1);}

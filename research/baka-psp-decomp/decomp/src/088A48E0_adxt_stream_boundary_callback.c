@@ -1,0 +1,3 @@
+extern s32 adxsjd_get_loop_start_byte(void*),adxsjd_get_consumed_bytes(void*);extern void adxsjd_set_sample_limit(void*,s32),adxstmf_set_boundary_sector(s32,s32),adxstmf_set_sector_position(s32,s32);
+typedef struct {s8 a,b,kind,pad;void*stream;s32 channel;char gap[96];s8 flag;char gap2[83];s32 limit;} Audio;
+void adxt_stream_boundary_callback(Audio*p){s32 channel=p->channel;void *stream=p->stream;if((channel==0)|(stream==0))return;{s32 n=adxsjd_get_loop_start_byte(stream);if(p->kind!=4){if(p->flag==0){if(adxsjd_get_consumed_bytes(p->stream)>=p->limit)adxsjd_set_sample_limit(p->stream,-1);adxstmf_set_boundary_sector(p->channel,0x7fffffff);}else adxstmf_set_sector_position(channel,n/2048);}else adxstmf_set_boundary_sector(p->channel,0x7fffffff);}}

@@ -1,0 +1,2 @@
+extern char audio_manager[];extern s32 acs_get_sound_status(s32),acs_api_sound_get_active_adxt(s32),adxt_get_channel_amplitude(s32,s32);
+s32 audio_channel_get_amplitude(u8 a,u8 b){if(a<12){volatile s32 *p=(volatile s32 *)((u32)audio_manager+((a<<6)+(a<<2)));if(p[12] && b<2 && acs_get_sound_status(p[0])==2){return adxt_get_channel_amplitude(acs_api_sound_get_active_adxt(p[0]),b);}}return 0;}

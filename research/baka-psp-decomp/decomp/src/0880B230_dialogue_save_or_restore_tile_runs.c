@@ -1,0 +1,4 @@
+typedef struct{u8 pad[0x104];u8 left[8],right[8],flags[8];} In;
+typedef struct{u8 pad[0x2c4];volatile s16 lower[8],upper[8];u8 left[8],right[8],flags[8];} Out;
+extern In scenario_session;extern Out dialogue_script_state;
+void dialogue_save_or_restore_tile_runs(u8 restore){s32 i;Out*p=&dialogue_script_state;In*q=&scenario_session;if(restore){i=0;do{u8 x=p->left[i];In*d=(In*)&q->pad[i];u8 y=p->right[i],z;d->left[0]=x;z=p->flags[i];d->right[0]=y;d->flags[0]=z;i++;}while(i<8);}else{i=0;do{u8 x=q->left[i];Out*d=(Out*)&p->pad[i];u8 y=q->right[i],z;d->left[0]=x;z=q->flags[i];d->right[0]=y;d->flags[0]=z;q->left[i]=18;q->right[i]=18;q->flags[i]=0;i++;}while(i<8);}i=0;do{u8 x=q->left[i],y=q->right[i];p->lower[i]=x-2;p->upper[i]=y+2;i++;}while(i<8);}

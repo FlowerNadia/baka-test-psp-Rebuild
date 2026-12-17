@@ -1,0 +1,1 @@
+extern void*runtime_heap_alloc_lazy(u32);void*runtime_dispatch_adjusted_allocation(s32 a,s32 b,s32 c,void*(*fn)(u32),u32 off){u32 n=off+a;void*r;if(!fn)r=runtime_heap_alloc_lazy(n);else r=fn(n);if(r)r=(u8*)r+off;return r;}

@@ -1,0 +1,3 @@
+typedef struct {u8 pad[4];u8 a,b,c,pad2[2],state;} S8;extern S8 *install_menu_work_ptr;
+s32 savedata_message_tick(s32);s32 savedata_delete_utility_tick(void);s32 psp_msg_dialog_get_result(void);s32 psp_msg_dialog_get_button(void);
+void savedata_delete_prompt_tick(void){switch(install_menu_work_ptr->state){case 0:if(savedata_message_tick(0x6d)){if(!psp_msg_dialog_get_result()){s32 r=psp_msg_dialog_get_button();s32 n=99;if(r==1)n=(install_menu_work_ptr->state+1)&255;install_menu_work_ptr->state=n;}else{install_menu_work_ptr->state=99;}}break;case 1:if(savedata_delete_utility_tick()==1)install_menu_work_ptr->state=99;break;default:install_menu_work_ptr->a=2;install_menu_work_ptr->b=1;install_menu_work_ptr->c=6;install_menu_work_ptr->state=0;break;}}

@@ -1,45 +1,41 @@
 [0000]
 Shouko Kirishima
 **********
-...I lost.
+I lost.
 
 --------------------
 [0001]
 Mizuki Himeji
 **********
-Y-Yeah... but, not because of ability.
-I just had better luck, that's all.
+Y-Yeah... But, not for lack of ability.
+I just had better luck, is all.
 
 --------------------
 [0002]
 Shouko Kirishima
 **********
-...luck is also part of ability.
-I admit defeat this time, but next time, 
-I won't lose.
+Luck is a part of ability. I admit defeat
+for now, but next time, I won't lose.
 
 --------------------
 [0003]
 Mizuki Himeji
 **********
-Alright, let's both do our best 
-next time!
+Yeah! Let's both do our best next time!
 
 --------------------
 [0004]
 Yuuko Kinoshita
 **********
-Hey!
-You didn't follow through, Hideyoshi!
-She didn't lose!
+Hey! What's the big idea,
+Hideyoshi?! She didn't lose!
 
 --------------------
 [0005]
 Hideyoshi Kinoshita
 **********
-Don't be ridiculous.
-Besides, I never actually said I would
-help you win.
+Don't be ridiculous. It's not like
+I actually said I'd help you win.
 
 --------------------
 [0006]
@@ -61,7 +57,8 @@ she ended up beating you too, Sis.
 [0008]
 Yuuko Kinoshita
 **********
-Ugh! You have no right to say that to me!
+Ugh! You have no right to talk to me
+like that!
 
 --------------------
 [0009]
@@ -75,8 +72,8 @@ many are you...?! Gaaaaah!
 [0010]
 Shouko Kirishima
 **********
-I'm envious of this loving relationship.
-I think I'll try this method with Yuuji.
+I'm envious of their love. I think
+I will try this method with Yuuji.
 
 --------------------
 [0011]
@@ -90,15 +87,15 @@ way to find Sakamoto? How sweet...
 Mizuki Himeji
 **********
 I'm sure if I make a special meal for
-Akihisa, we'll be able to grow even 
+Akihisa, we'll be able to grow even
 closer... Then we'll... we'll...!
 
 --------------------
 [0013]
 Mizuki Himeji
 **********
-I'm sure if I make a special meal for 
-Akihisa, we'll be able to grow even 
-closer... Then we'll... we'll...!
+What am I doing? I'm getting a little
+ahead of myself, here! I'll use all this
+excitement to win the next match!
 
 --------------------

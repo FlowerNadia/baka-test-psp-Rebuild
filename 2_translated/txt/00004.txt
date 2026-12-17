@@ -1,40 +1,40 @@
 [0000]
 Shouko Kirishima
 **********
-... I will win.
+I will win.
 For Yuuji.
 
 --------------------
 [0001]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
-Huh? I'm up against Kirishima
-this time?!
+Huh? I'm up against Shouko this time?!
 
 --------------------
 [0002]
 Shouko Kirishima
 **********
-... I will absolutely win,
-and build a love nest with Yuuji 
-in the school.
+I will definitely win. When I do,
+I will build Yuuji and I a love nest
+within the school.
 
 --------------------
 [0003]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
 Th-That's... kind of amazing.
-But have you told Yuuji?
+Does Yuuji know about this?
 
 --------------------
 [0004]
 Shouko Kirishima
 **********
-... It ok. We're in love.
+He doesn't need to know.
+We are in love.
 
 --------------------
 [0005]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
 Hahaha...
 The power of love sure is crazy, huh?
@@ -43,59 +43,58 @@ The power of love sure is crazy, huh?
 [0006]
 Yuuko Kinoshita
 **********
-That's more along the lines of affection.
-If love is all you have, it's like saying
-it's okay to bash you over the head!
+No, what they have is "passion."
+If you think it's okay to only have love,
+someone should bash your head in!
 
 --------------------
 [0007]
 Hideyoshi Kinoshita
 **********
-Sis, that's taking it way too far. Isn't
-a bit weird for you to say that, anyway?
-You are always reading those boy's lo--
+Sis, that's taking it way too far. It's
+strange for you to say that, too, since
+you read a lot of those weird books--
 
 --------------------
 [0008]
 Yuuko Kinoshita
 **********
-Hideyoshi, come here a second.
+Hideyoshi, come here a sec.
 
 --------------------
 [0009]
 Hideyoshi Kinoshita
 **********
-What is-- S-Sis?! No, stop!
-My arm doesn't bend like thaaaaaaat....!
+What do you--
+S-Sis?! No, stop!
+My arm doesn't bend like thaaaaaaat...!
 
 --------------------
 [0010]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
-So the other 2 are the Kinoshita sisters.
-Hideyoshi is a formidable opponent, but
-Shouko and Yuuko come from class A.
+So it's Shouko and the Kinoshita sisters,
+huh? Hideyoshi's tough, but the other
+two are from Class A... That's not good.
 
 --------------------
 [0011]
 Hideyoshi Kinoshita
 **********
-A, Akihisa... W-We're not, sisters...
-I'm a guy you know...
+Uh, Akihisa? I'm a guy. Not her sister.
 
 --------------------
 [0012]
 Shouko Kirishima
 **********
-... No matter what, 
-the result will be the same:
-The winner shall be me.
+In any case, the outcome is already
+clear. I am going to win.
 
 --------------------
 [0013]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
-Well, it's time to begin.
-Anyways, let's try getting started!
+I guess we'll just have to see.
+Alright, let's get this party started!
 
 --------------------

@@ -1,0 +1,1 @@
+extern s32 cri_loader_retry_open_errors; s32 cri_loader_set_open_error_retry(s32 x){if(x==0) cri_loader_retry_open_errors=0; else if(x==-1) cri_loader_retry_open_errors=1;return 0;}

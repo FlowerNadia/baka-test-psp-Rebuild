@@ -1,13 +1,13 @@
 [0000]
 Shouko Kirishima
 **********
-......Who else?
+Who's next?
 
 --------------------
 [0001]
 Yuuko Kinoshita
 **********
-Class Rep, I'll be your opponent
+I'll be your opponent, Rep.
 
 --------------------
 [0002]
@@ -21,9 +21,9 @@ no other way to get it.
 [0003]
 Hideyoshi Kinoshita
 **********
-Is that thing so valuable?
-Isn't it just some book sold at an event?
-Although all of them are really handsome-
+You mean the book sold at that event?
+It's that rare? Isn't it just another one
+of those books with only boys in it--
 
 --------------------
 [0004]
@@ -43,8 +43,7 @@ you're always read--aaaauuuggghhh!
 [0006]
 Hideyoshi Kinoshita
 **********
-Muttsurini, help me!
-Stop my sis!
+Kouta, help me! Stop her!
 
 --------------------
 [0007]
@@ -57,28 +56,29 @@ I could... but I won't.
 Shouko Kirishima
 **********
 Tsuchiya and Kinoshita from Class F.
-Are you going to get in my way?
+Are you here to try to get in my way?
 
 --------------------
 [0009]
 Kouta Tsuchiya
 **********
-I promised Yuuji I'd help.
-But mostly,I want to win the prize myself
+Yuuji and I stand united.
+But, I mostly just want
+to win a prize for myself.
 
 --------------------
 [0010]
 Shouko Kirishima
 **********
-......For example, this?
+You mean something like this?
 
 --------------------
 [0011]
 Kouta Tsuchiya
 **********
-T-that...is that a high quality dirty 
-book!?
-Why do you have it?
+I-Is that the extended edition of
+'The Deluxe Photobook for Men''!?
+Why do you...
 
 --------------------
 [0012]
@@ -98,43 +98,42 @@ treasure like that!
 [0014]
 Kouta Tsuchiya
 **********
-I can't just let a treasure like that 
-burn.
+I can't just let a treasure like that burn.
 How about you just give it to me?
 
 --------------------
 [0015]
 Shouko Kirishima
 **********
-......Is this a trade?
-Your meaning is you're going to help me?
+How about a trade?
+You help me, you get the book.
 
 --------------------
 [0016]
 Kouta Tsuchiya
 **********
-...Yes, I'll help--
+......I-I'll do--
 
 --------------------
 [0017]
 Hideyoshi Kinoshita
 **********
-Muttsurini.......
-Are you giving in to temptations!?
+Kouta... Are you going
+to give in that easily?!
 
 --------------------
 [0018]
 Kouta Tsuchiya
 **********
-............No, the deal can't be made.
-I have no interest in such things.
+.........I-I'll do no such thing.
+I don't care about that stupid book.
 
 --------------------
 [0019]
 Hideyoshi Kinoshita
 **********
-Your nosebleed, makes it rather 
-unconvincing......
+Your nose appears to
+disagree with you.
 
 --------------------
 [0020]

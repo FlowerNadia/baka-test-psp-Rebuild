@@ -1,0 +1,1 @@
+s32 approach_float_eighth(f32*p,f32 target,f32 step){f32 old=*p;f32 delta=(target-old)*0.125f;if((!(step<=0.0f)&&delta<step)||((step<0.0f)&&!(delta<=step)))delta=step;*p+=delta;if((!(step<=0.0f)&&!(*p<target))||((step<0.0f)&&*p<=target)){*p=target;return 1;}return 0;}

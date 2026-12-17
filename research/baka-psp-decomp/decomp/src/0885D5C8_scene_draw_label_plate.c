@@ -1,0 +1,3 @@
+extern struct{u8 pad[0x1c];s16 a,b;}board_reaction_state;
+extern void scene_scale_color_alpha(s32*,s32,s16),sprite_tile_set_pos_color(s32,s32,s32,s32),sprite_tile_draw_id(s32,s32,s32),sprite_draw_x_advance_at(s32,s32,s32,s32,s32,s32);
+void scene_draw_label_plate(s32 arg0,s32 arg1){s32 local;s32 a,b,c,d;s32 kind=arg0&255;if(kind!=0 && kind!=5)return;{if(kind==0){a=380;b=412;c=136;d=0;scene_scale_color_alpha(&local,arg1,board_reaction_state.a);}else{a=68;b=0;c=240;d=1;scene_scale_color_alpha(&local,arg1,board_reaction_state.b);}sprite_tile_set_pos_color(a,c,65535,local);sprite_tile_draw_id(354,d,0);sprite_draw_x_advance_at(355,68,b,c,65535,local);}}

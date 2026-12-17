@@ -1,0 +1,2 @@
+extern void (*D_08957FD0[])(void);extern u8 D_0896ABFC[],scenario_session[],game_runtime_flags[];extern void (*scene_api[])(s32);extern void scene22_draw_results(void);
+void scene_22_tick(void){D_08957FD0[D_0896ABFC[0]]();if(D_0896ABFC[0]==5){if(scenario_session[0x2e]){scene_api[16](22);scene_api[5](21);}else{game_runtime_flags[0x69]=0;if(D_0896ABFC[11])game_runtime_flags[0x69]=1;scene_api[16](22);scene_api[5](17);}}scene22_draw_results();}

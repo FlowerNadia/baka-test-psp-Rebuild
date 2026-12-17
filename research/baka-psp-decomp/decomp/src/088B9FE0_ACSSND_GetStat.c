@@ -1,0 +1,5 @@
+typedef struct Sound Sound;typedef struct{void*pad[11];s32(*status)(Sound*);} SoundOps;struct Sound{SoundOps*ops;};
+typedef struct{u32 a,b;void*handle;} SoundEntry;
+typedef struct{Sound*sound[4];s32 index;u8 pad14[4];SoundEntry entries[4];u8 pad48[16];s32 initialized;u8 pad5c[0x4c];s32 count;} SoundState;
+typedef struct{s32 v[5];} StatusMap;extern StatusMap D_0894CBC8;extern char D_0894CBDC[],D_0894CC0C[];void acs_report_error(char*);s32 acsfdr_get_state(void*);
+s32 ACSSND_GetStat(SoundState*p){StatusMap map=D_0894CBC8;s32 result=0,highest=0,i,status;if(!p->initialized){acs_report_error(D_0894CC0C);return 4;}for(i=0;i<p->count;i++){status=p->sound[i]->ops->status(p->sound[i]);if(status>=5)acs_report_error(D_0894CBDC);highest=highest>map.v[status]?highest:map.v[status];}{i=0;if(highest==map.v[0])goto found;i=1;if(highest==map.v[1])goto found;i=2;if(highest==map.v[2])goto found;i=3;if(highest==map.v[3])goto found;i=4;if(highest==map.v[4])goto found;i=5;goto after;found:result=i;after:;}if(i==5)result=4;if(result==3){if(acsfdr_get_state(*(void**)((u32)p+((p->index*3)<<2)+0x20)))result=2;}return result;}

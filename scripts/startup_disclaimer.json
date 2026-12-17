@@ -1,0 +1,15 @@
+{
+  "asset": "union/01103.bin image 1",
+  "original": [
+    "この作品はフィクションであり、",
+    "実在の人物および団体とは一切関係ありません。"
+  ],
+  "translation": [
+    "This is a work of fiction.",
+    "It has no connection whatsoever to any real people or organizations."
+  ],
+  "font": "tools/src/eboot/FOT-RodinWanpaku Pro M.otf",
+  "font_size": 13,
+  "line_tops": [123, 142],
+  "maximum_width": 448
+}

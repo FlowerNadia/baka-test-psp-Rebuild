@@ -1,0 +1,3 @@
+typedef struct {u8 pad[0x868];u8 current;} State;extern State savedata_work;
+extern void sprite_dialog_open(s32,s32,s32,s32),sprite_dialog_draw(void),sprite_dialog_set_visible_alpha(s32),sprite_dialog_set_choice(s32);
+void save_menu_draw_prompt(u8 a){s32 n;if(a<0x25){if(savedata_work.current!=a)goto change;goto done;}else{savedata_work.current=255;return;}change:n=2;if(a==10||a==7*n)n++;sprite_dialog_open(a,n,255,14);if(a==12)sprite_dialog_set_choice(0);if(a==6||a==7||a==11||a==30||a==32)sprite_dialog_set_visible_alpha(255);done:savedata_work.current=a;sprite_dialog_draw();}

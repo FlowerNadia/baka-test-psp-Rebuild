@@ -1,0 +1,6 @@
+typedef struct R {union {s32 state;void *alias;};s32 x; s32 handle,xc;u64 offset;s32 pos,end;s32 size,x24,x28,job,reader,err;} R;
+typedef struct Inner {u8 pad[0x1E0];R*r;} Inner;typedef struct Outer {u8 pad[0x3C];Inner*in;} Outer;
+extern s32 cri_binder_poll_path_open(s32,void*,void*),cri_io_get_device_resolver(void);
+extern void cri_psp_io_set_handle_path(s32,s32),cpk_mount_init_checksum_loader(void*,s32,s32,u64);
+extern s32 cri_io_get_size(s32,s32,s32*);
+s32 cri_binder_poll_aux_open(Outer*p){struct {s32 a,b,c;} out;R*r=p->in->r;s32 n,result=0;if(r->state==1){n=cri_binder_poll_path_open(r->job,&r->handle,&out);if(n!=2){if(n==3){r->state=6;r->err=out.a;}}else{if(cri_io_get_device_resolver()==0){cri_psp_io_set_handle_path(r->handle,r->size);r->state=n;}else r->state=n;cpk_mount_init_checksum_loader((char*)p->in+0x20,r->size,r->handle,r->offset);cri_io_get_size(r->reader,r->handle,&out.c);{s32 v=out.c;r->end=v;r->pos=v;}}if(r->state==1){result=1;}else{r->job=0;result=0;}}return result;}

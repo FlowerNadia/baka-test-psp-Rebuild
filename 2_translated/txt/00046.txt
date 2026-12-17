@@ -1,8 +1,8 @@
 [0000]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
-Hey, Muttsurini!
-Over here, over here!
+Hey, Kouta!
+Over here! Over here!
 
 --------------------
 [0001]
@@ -13,28 +13,28 @@ You're my next opponents.
 
 --------------------
 [0002]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
-Right, so hurry up and come over. Don't
-worry about the centre of the corridor,
-There's no trap over there.
+Right, so hurry up.
+There's nothing suspicious about
+the center of the hallway, don't worry.
 
 --------------------
 [0003]
 Kouta Tsuchiya
 **********
-...You gave it away.
+You gave it away.
 
 --------------------
 [0004]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
 (Good, he fell for it.  We actually
 booby-trapped the sides of the hall.)
 
 --------------------
 [0005]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
 Eh? Wait!
 Kouta, why are you walking
@@ -44,19 +44,19 @@ through the middle of the hall?
 [0006]
 Kouta Tsuchiya
 **********
-...I saw your expression.
+I saw your expression.
 It told me the truth.
 
 --------------------
 [0007]
 Hideyoshi Kinoshita
 **********
-Akihisa, didn't I already tell you.
-Muttsurini can completely outsmart you.
+Akihissa, didn't I already tell you,
+Kouta can completely outsmart you.
 
 --------------------
 [0008]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
 Awww...my perfect plan!
 
@@ -69,7 +69,7 @@ Typical of Class F's biggest idiot.
 
 --------------------
 [0010]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
 What did you say!?
 Aren't you Hideyoshi's sister?
@@ -85,7 +85,7 @@ Just what I'd expect from an idiot.
 
 --------------------
 [0012]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
 Uhh...Hideyoshi, say something!
 
@@ -99,9 +99,9 @@ I'm sorry...it's undeniably true.
 [0014]
 Yuuko Kinoshita
 **********
-Aren't you also from Class F?
-You are an idiot too,
-Hurry up and surrender.
+Aren't you also in Class 2-F?
+You're an idiot too.
+Just give up already.
 
 --------------------
 [0015]
@@ -114,7 +114,7 @@ Why?
 Yuuko Kinoshita
 **********
 You're wasting your time.
-Unless you actually thought you can win?
+Unless you thought you can win?
 
 --------------------
 [0017]
@@ -127,8 +127,8 @@ I definitely want to win.
 [0018]
 Yuuko Kinoshita
 **********
-You dare to say it. I'll show you the gap
-between our strength.
-Repent now!
+Don't even dare say it.
+I'll show you the difference
+in our strength!
 
 --------------------

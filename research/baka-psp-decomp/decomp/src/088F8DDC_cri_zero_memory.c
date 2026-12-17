@@ -1,0 +1,1 @@
+extern void *sceKernelMemset(void*,s32,u32);void cri_zero_memory(void*a,u32 n){sceKernelMemset(a,0,n);}

@@ -1,0 +1,1 @@
+typedef struct {u8 pad[0x14];s32 flags;u8 pad18[0x78];s32 a[3],b[3],c[3];u8 padB4[0x18];s32 mode;} State;extern State gmo_command_context;void gmo_set_patch_division_layer(s32 i,s32 v){if(__builtin_expect(v != 0,1) || gmo_command_context.c[i+2]){gmo_command_context.c[i+2]=v;gmo_command_context.flags|=0x800;}}

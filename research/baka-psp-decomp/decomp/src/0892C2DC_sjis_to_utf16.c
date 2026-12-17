@@ -1,0 +1,3 @@
+extern u32 sjis_decode_jis_advance(const u8**);extern void utf16_encode_advance(u16**,u32);extern u32 utf16_replacement_codepoint;extern u16*jis_to_unicode_table;
+static inline u32 map_code(u32 code){u32 fallback=utf16_replacement_codepoint;u16 v=jis_to_unicode_table[code];return v?v:fallback;}
+s32 sjis_to_utf16(u16*dst,u32 size,const u8*src){u16 buf[8];u16*volatile out;s32 count=0;u32 code,bytes; s32 n;u32 v;u16*p;if(size<2)return 0;size-=2;for(;;){code=sjis_decode_jis_advance(&src);if(!code)break;v=map_code(code);out=buf;utf16_encode_advance((u16**)&out,v);n=out-buf;bytes=n*2;if(size<bytes)break;size-=bytes;p=buf;while(n--)*dst++=*p++;count++;}*dst=0;return count;}

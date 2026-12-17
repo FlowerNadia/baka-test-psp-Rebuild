@@ -1,0 +1,2 @@
+extern void *cri_stdio_pool;extern void handle_manager_destroy(void *);
+s32 cri_stdio_destroy_pool(void){union {u64 d;void*p;} h;h.p=cri_stdio_pool;if(h.p){handle_manager_destroy(h.p);cri_stdio_pool=0;}return 0;}

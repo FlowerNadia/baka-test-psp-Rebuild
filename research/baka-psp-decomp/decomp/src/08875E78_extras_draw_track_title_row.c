@@ -1,0 +1,2 @@
+extern void sprite_draw_tile_at(s32,s32,s16,s16,s32,s32,s16);
+void extras_draw_track_title_row(u8 a,s16 x,s16 y,s32 z){s32 t=a,v;switch(t<10){case 0:v=0;break;default:t++;v=t*0x120000;break;}sprite_draw_tile_at(3,v,x,y,65535,z,y);}

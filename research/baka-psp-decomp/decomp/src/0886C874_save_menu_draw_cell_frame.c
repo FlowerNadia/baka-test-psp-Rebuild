@@ -1,0 +1,3 @@
+extern u8 savedata_work[];extern struct {u8 pad[0x250];u8* object;} sprite_resource_table;
+extern void sprite_set_active_resource(s32),texture_bind_with_offsets(void*,s32,s32),save_menu_draw_nine_slice(s32,s16,s16,s32,s32,s32);
+void save_menu_draw_cell_frame(s16 a,s16 b,u8 c,s32 d){s32 v=c?(savedata_work[0x864]==0?82:91):100;sprite_set_active_resource(37);texture_bind_with_offsets(sprite_resource_table.object+12,0,0);save_menu_draw_nine_slice(v,a,b,60,56,d);}

@@ -1,0 +1,2 @@
+extern void *cri_io_handle_pool;extern void handle_manager_get_stats(void*,s32*,s32*,s32*);
+void cri_io_get_handle_pool_stats(s32 *a,s32 *b,s32 *c){if(cri_io_handle_pool)handle_manager_get_stats(cri_io_handle_pool,a,b,c);else{if(a)*a=0;if(b)*b=0;if(c)*c=0;}}

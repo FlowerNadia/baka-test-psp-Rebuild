@@ -1,0 +1,3 @@
+typedef struct{void *a,*b;s8 flags[4];s32 c;void*d;s32 e[10];void *sentinel;s32 tail[2];} AhxObj;
+void ahx_bitreader_bind(void*,void*);void ahx_decoder_bind_reader(void*,void*);
+void ahx_stream_start(AhxObj *p){p->e[8]=0x7fffffff;p->sentinel=(void*)-1;p->c=0;p->e[2]=0;p->e[3]=0;p->e[4]=0;p->e[5]=0;p->e[6]=0;p->e[7]=0;p->tail[0]=0;p->tail[1]=0;ahx_bitreader_bind(p->b,p->d);ahx_decoder_bind_reader(p->a,p->b);p->flags[1]=1;}

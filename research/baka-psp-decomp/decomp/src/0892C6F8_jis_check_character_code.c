@@ -1,0 +1,1 @@
+s32 jis_check_character_code(u16 a){u32 c=a;u32 h,l,flag;if((c<0x80)|((u32)(c-0xa0)<0x40))return 1;h=__builtin_allegrex_ext(c,8,7);flag=c>>15;l=c&0x7f;if(((u32)(h-0x21)>=0x5e)|(l<0x21))goto no;if(l>=0x7f)goto no;if(!flag)goto yes;if((h==0x22)|(h==0x26))goto no;if(h==0x27)goto no;if((u32)(h-0x29)<3)goto no;if((u32)(h-0x30)>=0x3e)goto yes;no:return 0;yes:return 1;}

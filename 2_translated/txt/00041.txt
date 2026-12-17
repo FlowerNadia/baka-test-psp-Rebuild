@@ -1,5 +1,5 @@
 [0000]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
 So, what prizes would you all want?
 
@@ -15,35 +15,33 @@ How about you, Himeji?
 Mizuki Himeji
 **********
 I haven't given it much thought either.
-There are so many things, I just can't
-choose...
+There are so many things, I just can't choose...
 
 --------------------
 [0003]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
-Right.
-What about you, Muttsurini?
+What about you, Kouta?
 Have you made up your mind yet?
 
 --------------------
 [0004]
 Kouta Tsuchiya
 **********
-...Of course.
+Of course.
 
 --------------------
 [0005]
 Hideyoshi Kinoshita
 **********
 That was quick.
-What do you want?
+So, what would you want?
 
 --------------------
 [0006]
 Kouta Tsuchiya
 **********
-...A mini satellite.
+...A mini-satellite.
 
 --------------------
 [0007]
@@ -55,16 +53,15 @@ Huh?
 [0008]
 Yuuji Sakamoto
 **********
-Are you seriously going to use a 
-mini-satellite to take creep shots?
+Are you seriously going to use a mini-satellite to take creep shots?
 
 --------------------
 [0009]
 Kouta Tsuchiya
 **********
 ...What else would I use it for?
-I could find my targets at any time,
-and even take higher quality pictures.
+With it, I could find my targets at any time,
+and it'd be easier to get higher quality shots.
 
 --------------------
 [0010]
@@ -76,12 +73,12 @@ Whaaaat?!
 [0011]
 Hideyoshi Kinoshita
 **********
-What are you thinking!?
-You can't seriously mean that!
+What are you thinking?!
+That's absolutely horrible!
 
 --------------------
 [0012]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
 He's right!
 That's an invasion of privacy!
@@ -90,196 +87,186 @@ That's an invasion of privacy!
 [0013]
 Kouta Tsuchiya
 **********
-...With this, I'll be able to release
-some new albums.
-What do you think now?
+But if I got it, I'd be able to start selling
+all kinds of new photos.
 
 --------------------
 [0014]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
-Uhuh!? That, that......! 
-What a devil's temptation......
-Privacy or new products, I choose......
+W-Well...!
+It's an impossible choice...
+Privacy or new product... What to choose...?
 
 --------------------
 [0015]
 Hideyoshi Kinoshita
 **********
-What is there to hesitate.
-Privacy is more important regardless of
-how you think.
+Akihisa, do you hear yourself?
+Privacy is more important than his pictures.
 
 --------------------
 [0016]
 Kouta Tsuchiya
 **********
-...The satellite would be very helpful.
-I'd even be able to take pictures in
-places I can't go now.
+The satellite would be very helpful.
+It'd let me take pictures in places I can't go now.
 
 --------------------
 [0017]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
-But... But... Even so!
-I can't... I can't give up my honor
-just for candid photos!
+But...
+I can't just give up my honor for a bunch of photos!
 
 --------------------
 [0018]
-Devil Akihisa
+Devil(Akihisa Yoshii)
 **********
-『Don't bother about such trivial issues.
-How could privacy possibly be important
-with so much at stake?』
+\"Don't get caught up on the small stuff.
+It's not like anyone actually has any
+privacy in this day and age, right?"
 
 --------------------
 [0019]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
-You're the devil within me!
-You're trying to bring me over to
-evilness!
+My inner devil!
+You're trying to bring me to the dark side!
 
 --------------------
 [0020]
-Devil Akihisa
+Devil(Akihisa Yoshii)
 **********
-『A satellite functions 24\7 all 365 days,
-It can take photos of anyone, anytime, 
-they won't know...you could see them all』
+\"A satellite functions 24\7\365.
+It can take photos of anyone, anytime,
+and you could see them all!"
 
 --------------------
 [0021]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
-I don't want to give up my privacy too!
-And I'm trying to do the right thing,
-so why did you come out!?
+But I don't want to give up my privacy too!
+And besides, I'm trying to do the right thing here!
+Why did you even come out?!
 
 --------------------
 [0022]
-Angel Akihisa
+Angel(Akihisa Yoshii)
 **********
-『Ignore the devil's lies! That said, you
-gotta put yourself first sometimes. You
-are not taking the picture, so it's okay』
+\"Yeah! Don't listen to that devil.
+That said, you gotta put yourself first sometimes.
+Besides, you wouldn't be taking the pictures, so it'd be okay!"
 
 --------------------
 [0023]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
-You're supposed to be my angel.
-Why are you agreeing with him so easily?
+You're supposed to be my good side!
+Why are you agreeing with him?!
 
 --------------------
 [0024]
-Angel Akihisa
+Angel(Akihisa Yoshii)
 **********
-『Who do you want to see the most?
+\"Who do you want to see the most?
 Minami? Hideyoshi? Shouko?
-Or maybe Himeji?』
+Or maybe even... Himeji?"
 
 --------------------
 [0025]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
-Hideyoshi, of course--I mean, it's wrong!
+Hideyoshi, of course――I-I mean, nobody!
 
 --------------------
 [0026]
 Yuuji Sakamoto
 **********
-Calm down, idiot.
+Get ahold of yourself, you idiot.
 
 --------------------
 [0027]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
-Eh!?
+Wha?!
 
 --------------------
 [0028]
 Yuuji Sakamoto
 **********
-Muttsurini, give up on this prize.
-I don't care about others, but I don't 
-want any photos of me taken secretly.
+Kouta, forget about the mini-satellite.
+I don't care what you do to anyone else, but I don't want you taking any creep shots of me.
 
 --------------------
 [0029]
 Kouta Tsuchiya
 **********
-.......You'll have to stop me then.
-Of course I won't go easy on you.
+You'll have to try and stop me then.
+Of course, I'm not going to hold back.
 
 --------------------
 [0030]
 Yuuji Sakamoto
 **********
-I guess you really are serious about this
-I'll have to go all out then.
-Sorry about this, Muttsurini!
+I guess you really are serious about this.
+I'll have to go all out, then.
+Sorry about this, Kouta!
 
 --------------------
 [0031]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
-Eh!? 
-Even Yuuji is actually making an effort.
+Wow, Yuuji's actually going to put in some effort.
 I didn't see that coming.
 
 --------------------
 [0032]
 Yuuji Sakamoto
 **********
-Of course!
-If Muttsurini takes pictures of me...
-He'd sell them to Shouko, for sure.
+Of course I'm gonna make an effort!
+If I don't do something... He'll just
+just take a bunch of creep shots of me and sell them to Shouko!
 
 --------------------
 [0033]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
-Hahaha! No way, man!
-You wouldn't do something like that,
-right Muttsurini?
+No way, that's crazy!
+You wouldn't do something like that, right, Kouta?
 
 --------------------
 [0034]
 Kouta Tsuchiya
 **********
-………………
+..................
 
 --------------------
 [0035]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
-……right Muttsurini?
+U-Um, Kouta?
 
 --------------------
 [0036]
 Kouta Tsuchiya
 **********
-...As long as she's willing to pay, I'll
-take the pictures.
-That's the motto of Kouta Trading & Co.
+"If they'll sell, I'll produce them."
+That's my motto.
 
 --------------------
 [0037]
 Yuuji Sakamoto
 **********
-Anyway, you better not expect me to go
-easy on you. I'll take you down no matter
-what I have to do!
+Anyway, you better not expect me to go easy on you.
+I'll do whatever it takes to bring you down!
 
 --------------------
 [0038]
 Kouta Tsuchiya
 **********
-......Just as I thought. I won't hold back.
-For the future of my company......
-I have to win!
+Have it your way. Things are about to get serious.
+The future of Kouta Trading & Co. is on the line...
+I'll seize victory!
 
 --------------------

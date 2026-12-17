@@ -1,0 +1,6 @@
+extern char D_0895CF38[],D_08949F24[];extern char *D_08ADA7F4;
+void adx_forward_cvfs_error(void);void pspci_init_paths(void);void adxf_poll_all_reads(void);void adxf_close_all(void);
+extern void (*adx_psp_poll_reads_callback)(void),(*adx_psp_close_all_callback)(void);
+void adx_register_mfs_device(s32);void cvfs_set_error_callback(void (*)(void),s32);void cvfs_add_device(char*,void(*)(void),s32);void cvfs_set_default_device(char*);
+void pspci_set_directory(s32);void pspci_set_device_prefix(s32);void pspci_set_ms_open_hook(s32);void pspci_set_extension_open_hook(s32);void pspci_set_hook_extension(s32);void pspci_set_umd_wait_abort(s32);
+void adx_init_psp_cvfs(s32 *p){D_08ADA7F4=D_0895CF38;adx_register_mfs_device(0);cvfs_set_error_callback(adx_forward_cvfs_error,0);cvfs_add_device(D_08949F24,pspci_init_paths,0);cvfs_set_default_device(D_08949F24);if(p){pspci_set_directory(p[0]);pspci_set_device_prefix(p[1]);pspci_set_ms_open_hook(p[3]);pspci_set_extension_open_hook(p[4]);pspci_set_hook_extension(p[5]);}else{pspci_set_directory(0);pspci_set_device_prefix(0);pspci_set_ms_open_hook(0);pspci_set_extension_open_hook(0);pspci_set_hook_extension(0);}adx_psp_poll_reads_callback=adxf_poll_all_reads;adx_psp_close_all_callback=adxf_close_all;pspci_set_umd_wait_abort(0);}

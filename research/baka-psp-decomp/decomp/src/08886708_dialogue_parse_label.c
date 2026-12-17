@@ -1,0 +1,2 @@
+s32 label_copy_glyphs(u16*,void*,s32,u8);void label_rasterize_glyphs(void*,s32,void*);
+s32 dialogue_parse_label(u16*a,s32 b,void*c){u16 buf[10];s32 n;a++;b&=255;if(*a==65535){label_rasterize_glyphs(0,b,c);return 0;}a++;if(*a==65535){label_rasterize_glyphs(0,b,c);return 1;}n=label_copy_glyphs(a,buf,6,((u8*)c)[26]);label_rasterize_glyphs(buf,b,c);return (n+1)&65535;}

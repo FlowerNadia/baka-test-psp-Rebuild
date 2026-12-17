@@ -1,0 +1,5 @@
+typedef struct {s32 a;u32 b;s16 x,y,z,pad;} State;
+typedef struct {u32 a,b;} Pair;typedef struct {void*a;Pair*entries;u32*indices;u32 count;} Table;
+extern Table sprite_resource_table[];extern s32 sprite_active_resource;extern Pair sprite_stretch_descriptor;extern State sprite_draw_state;
+extern void draw_textured_tile(State*,Pair*,s32,s32);extern void sprite_set_pos_color(s16,s16,s32,s32);
+void sprite_draw_resized_uv_at(u16 a,s32 b,u16 c,u16 d,s16 x,u16 y,s32 z){Table*t=&sprite_resource_table[sprite_active_resource];if(a<t->count){*(u64*)&sprite_stretch_descriptor=*(u64*)&t->entries[a];((u16*)&sprite_stretch_descriptor)[2]=c;((u16*)&sprite_stretch_descriptor)[3]=d;sprite_draw_state.a=b;sprite_set_pos_color(x,(s16)y,65535,z);draw_textured_tile(&sprite_draw_state,&sprite_stretch_descriptor,0,0);}}

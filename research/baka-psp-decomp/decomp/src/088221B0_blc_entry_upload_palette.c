@@ -1,0 +1,4 @@
+typedef struct {u8 p[32];s32 addr;u8 tail[12];} A;typedef struct {u8 p[20];s32 value;u8 tail[12];} B;typedef struct {s32 value;u8 tail[20];} C;typedef struct{u16 index;u8 p[14];} Index;
+extern A D_089723D0[];extern B D_08972610[];extern union {C c[9];struct{u8 pad[216];Index i[12];}x;}blc_cache;
+extern s32 blc_entry_busy(s32);extern s32 texture_vram_address(s32);extern void texture_upload_palette(A*,s32);
+void blc_entry_upload_palette(u16 n,s32 a,s32 b){A *p;if(blc_entry_busy(n)==0){p=&D_089723D0[n];if(b==0){s32 v=n*1024+32768;p->addr=v;D_08972610[n].value=texture_vram_address(v);}else if(b!=-1){p->addr=b;D_08972610[n].value=texture_vram_address(b);}if(a==0){u16 k=blc_cache.x.i[n].index;texture_upload_palette(p,blc_cache.c[k].value);}else texture_upload_palette(p,a);}}

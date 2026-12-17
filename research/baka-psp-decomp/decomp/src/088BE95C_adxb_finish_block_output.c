@@ -1,0 +1,5 @@
+typedef struct {u8 p0[8];void *stream;u8 pC[0x34];s32 capacity,stride;u8 p48[8];s32 channels,bytes,unit;u16 *buf;u8 p60[8];s32 pos;u8 p6C[4];s32 length;u8 p74[0x1C];s32 count,used;} Audio;
+extern s32 adx_decode_job_get_block_count(void*);
+void adxb_finish_block_output(Audio*p){s32 unit=p->unit,length=p->length,bytes=p->bytes; s32 end=length+unit-1; s32 rounds=end/unit; s32 padding=unit-end%unit-1; s32 pos=p->pos,cap=p->capacity;u16 *buf=p->buf;s32 stride=p->stride; s32 read=adx_decode_job_get_block_count(p->stream);s32 channels=p->channels;s32 n=read*unit/channels;s32 amount;
+if(read<rounds*channels)amount=n;else amount=n-padding;pos+=amount;p->count=amount;p->used=read*bytes;
+if(pos>=cap){pos-=cap;if(channels==2){{u16 *src=buf+cap;u16 *dst=buf;s32 n=pos;while(n>0){*dst++=*src++;--n;}}{u16 *dst=buf+stride;u16 *src=buf+(stride+cap);s32 n=pos;while(n>0){*dst++=*src++;--n;}}}else{u16 *dst=buf;u16 *src=buf+cap;s32 n=pos;while(n>0){*dst++=*src++;--n;}}}}

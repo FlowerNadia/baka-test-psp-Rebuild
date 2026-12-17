@@ -1,0 +1,5 @@
+typedef struct {u8 pad[8];s32 value;u8 pad2[8];s32 len;} Obj;
+u32 libc_cstring_length(const void*);s32 crw_sprintf_ignoring_capacity(void*,s32,const char*,const void*,s32);void mfci_parse_hex_digits(const void*,char**,s32);s32 libc_strtoul(const char*,char**,s32);
+extern char mfci_error_buffer[],D_0894F7A4[];extern void (*mfci_error_callback)(s32,void*,s32);extern s32 mfci_error_context;
+static void parse_hex(const char *p,s32 *out){char *end;if(libc_cstring_length(p)>=18){crw_sprintf_ignoring_capacity(mfci_error_buffer,300,D_0894F7A4,p,18);if(mfci_error_callback)mfci_error_callback(mfci_error_context,mfci_error_buffer,0);}{char **cursor=&end;end=(char*)p;mfci_parse_hex_digits(p,cursor,16);if(*end)end++;if(out)*out=libc_strtoul(end,cursor,16);}}
+s32 mfci_query_property(Obj *p,s32 type){s32 result=0;if(!p)return 0;switch(type){case 200:break;case 201:result=p->len;break;case 202:break;case 203:{s32 v;parse_hex((char*)p,&v);result=v;break;}case 204:break;case 205:{s32 v;parse_hex((char*)p,&v);result=v;break;}case 299:case 301:case 400:break;case 300:case 302:result=p->value;break;case 600:result=1;break;default:result=-1;break;}return result;}

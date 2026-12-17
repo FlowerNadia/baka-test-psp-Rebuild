@@ -1,0 +1,3 @@
+extern u8 D_005000F8[];extern void sprite_draw_tile_at(s32,void*,s32,s32,u32,s32);extern void ui_split_tens_ones(u32,u16*,u16*);
+static inline void digit(s16 *x,s16 y,s32 c,u8 id){sprite_draw_tile_at(17,D_005000F8+id*10,*x,y,65535,c);}
+void dialog_draw_number(s16*x,s16 y,s32 c,u32 arg3){u32 n=arg3;u16 a,b;u32 q;if(n>=1000){q=(u16)(n/100);n-=q*100;ui_split_tens_ones(q,&a,&b);digit(x,y,c,a); *x += 10;digit(x,y,c,b); *x += 10;ui_split_tens_ones(n,&a,&b);digit(x,y,c,a); *x += 10;digit(x,y,c,b); *x += 10;}else if(n>=100){a=n/100;digit(x,y,c,a); *x += 10;ui_split_tens_ones(n-a*100,&a,&b);digit(x,y,c,a); *x += 10;digit(x,y,c,b); *x += 10;}else if(n>=10){ui_split_tens_ones(n,&a,&b);digit(x,y,c,a); *x += 10;digit(x,y,c,b); *x += 10;}else{digit(x,y,c,n);*x+=10;}*x+=2;}

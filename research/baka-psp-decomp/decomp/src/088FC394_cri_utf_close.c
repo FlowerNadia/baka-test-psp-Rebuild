@@ -1,0 +1,2 @@
+extern void cri_utf_free(void*,s32),cri_utf_free_row_index(void*,s32);
+void cri_utf_close(void*obj){u8*p=obj;void*handle=*(void**)p;s32*q;if((*(s32*)(p+0x34)!=0)&(handle!=0))cri_utf_free(handle,*(s32*)(p+0x5c));q=(s32*)(p+0x3c);while(*q){cri_utf_free_row_index(obj,0);break;}q+=2;if(*q){cri_utf_free_row_index(obj,1);q=q+2;}else{q=q+2;}if(*q)cri_utf_free_row_index(obj,2);if(q[2])cri_utf_free_row_index(obj,3);cri_utf_free(handle,*(s32*)(p+0x58));}

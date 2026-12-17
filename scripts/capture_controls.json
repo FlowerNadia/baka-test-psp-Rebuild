@@ -1,0 +1,8 @@
+{
+  "font_width": 10,
+  "font_height": 14,
+  "entries": [
+    {"original": "撮影", "translation": "Capture", "rect": [66, 16, 34, 20]},
+    {"original": "終了", "translation": "Exit", "rect": [102, 36, 34, 20]}
+  ]
+}

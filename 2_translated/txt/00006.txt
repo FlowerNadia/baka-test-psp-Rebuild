@@ -1,32 +1,28 @@
 [0000]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
-This is it!
-One more... 
-If I win just once more...!
+This is it! The last one!
+If I can just win one more time...!
 
 --------------------
 [0001]
 Yuuji Sakamoto
 **********
-Sorry, Akihisa, 
-but that won't be happening.
-... I'll make sure of it.
-
+Sorry, Akihisa, but that won't be
+happening. Let's just say I have a
+hunch.
 
 --------------------
 [0002]
 Shouko Kirishima
 **********
-... That's right.
-We can sense it with the depth
-of our love.
+That's right. Our love will conquer all.
 
 --------------------
 [0003]
 Yuuji Sakamoto
 **********
-Shouko, stand back a little.
+Shouko, could you back off a bit?
 We're supposed to be opponents
 right now, remember?
 
@@ -34,74 +30,71 @@ right now, remember?
 [0004]
 Shouko Kirishima
 **********
-...But Yuuji, we are allies.
-Or do you intend to go against me?
+No, Yuuji. You and I are allies.
+Or are you going to stand in my way?
 
 --------------------
 [0005]
 Yuuji Sakamoto
 **********
-Of course I do.
-I've still got something that 
-I want for that prize...
+Obviously I'm going to try to win.
+There's something I need to get...
 
 --------------------
 [0006]
 Shouko Kirishima
 **********
-... I understand. Whenever is good.
-Since this is for our love nest, 
-after all.
+Since it's for our love nest, I
+understand. Any time is good.
 
 --------------------
 [0007]
 Yuuji Sakamoto
 **********
-No way! I'm not doing that--
+No way! That's not what I'm-
 
 --------------------
 [0008]
 Yuuji Sakamoto
 **********
-Gah!?
-My... My eyes!?
+Gah! M-My eyes!
 
 --------------------
 [0009]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
-I think she got all the way to 
-the second knuckle there...
+I think she's all the way up to the
+second knuckle there...
 
 --------------------
 [0010]
 Minami Shimada
 **********
-Aki, since I'll be competing this time,
- let's have a good match, ok?
+I'll be competing too, so let's
+have a good match, Aki.
 
 --------------------
 [0011]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
-Minami is here too?
+You're in this round, too?
 Then let's work together!
 
 --------------------
 [0012]
 Minami Shimada
 **********
-It's not that I don't get why you feel
-like that... But, if we were to work 
-together, what would I gain from losing?
+I understand how you feel, but what's
+in it for me? If we work together,
+I'll just end up losing, anyway.
 
 --------------------
 [0013]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
-You do have a point...
-There may not be anything in it for you,
-but aren't experiences their own reward?
+You do have a point... There may not
+be anything in it for you, but aren't
+experiences their own reward?
 
 --------------------
 [0014]
@@ -111,25 +104,25 @@ Not really...
 
 --------------------
 [0015]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
-But they're supposed to be good 
-for the heart! Don't you wanna 
-fill your chest with memories?
+But they're supposed to be good for
+the heart! Don't you wanna fill your
+chest with memories?
 
 --------------------
 [0016]
 Minami Shimada
 **********
-That... what kind of opinion is that!?
-I am absolutely not cooperating with you.
-Prepare yourself, Aki!
+What the hell is that supposed to
+mean?! Now there's really no chance
+of me helping you. Prepare to die, Aki!
 
 --------------------
 [0017]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
-E..Eh!? Why wouldn't you!?
-What did I say wrong?
+Wait, what?
+Was it something I said?!
 
 --------------------

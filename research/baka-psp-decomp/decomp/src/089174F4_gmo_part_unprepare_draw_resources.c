@@ -1,0 +1,3 @@
+typedef struct RelocObject {char pad[16];s32 data,a14,a18,old;s32*children; s32*fixups;s32 count,nfix;} RelocObject;
+void gmo_free_pool2(void*);void gmo_mesh_unprepare_draw_list(s32,s32);
+void gmo_part_unprepare_draw_resources(RelocObject*p,s32 flags){s32*i;s32 n,delta,j;if(p){if(flags&4){s32 base=p->data; s32 old=p->old;if((base!=0)&(old!=0)){n=p->nfix;delta=base-old;if(n>0){i=p->fixups;base=n;do{base--;*i+=delta;i++;}while(base);}flags|=1;gmo_free_pool2((void*)old);p->old=0;}}if(flags&1){j=0;if(p->count>0)do{s32 x=p->children[j];j++;gmo_mesh_unprepare_draw_list(x,flags);}while(j<p->count);}}}

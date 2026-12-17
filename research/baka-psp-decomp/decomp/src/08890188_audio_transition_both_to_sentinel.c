@@ -1,0 +1,1 @@
+extern s32 audio_channel1_transition_step(s32,s32),audio_channel0_transition_step_default(s32,s32,s32); s32 audio_transition_both_to_sentinel(s32 a){s32 one=1,t;a&=255;t=audio_channel1_transition_step(65535,1);switch(((t+audio_channel0_transition_step_default(65535,a,255))&255)<2){case 0:return one;default:return 0;}}

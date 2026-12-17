@@ -1,0 +1,15 @@
+{
+  "headers": [
+    {"id": 86, "key": "ui_sale_area", "japanese": "エリア", "left": 24, "right": 102},
+    {"id": 84, "key": "ui_sale_equipment", "japanese": "所持備品", "left": 102, "right": 244},
+    {"id": 85, "key": "ui_sale_price", "japanese": "売却額", "left": 294, "right": 352},
+    {"id": 130, "key": "ui_sale_money", "japanese": "所持金", "left": 24, "right": 76},
+    {"id": 131, "key": "ui_sale_total_gp", "japanese": "GP総数", "left": 24, "right": 76}
+  ],
+  "dividers": [102, 244, 294],
+  "item_x": 110,
+  "row_text_y": 82,
+  "gp_center": 269,
+  "stars_per_row": 5,
+  "original_gp_caps": [5, 2, 0, 3]
+}

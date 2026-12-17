@@ -1,0 +1,341 @@
+{
+  "source_pmf_sha256": "92c733ad47e8c34e5d863bae2e9379f37f6bfe68a17803bd104d3f0a82840dea",
+  "frames": 1530,
+  "fps": "30000/1001",
+  "roll_end_frame": 1230,
+  "role_size": 12,
+  "name_size": 14,
+  "line_step": 20,
+  "row_gap": 6,
+  "role_right": 230,
+  "name_left": 244,
+  "name_width": 228,
+  "heading_size": 16,
+  "events": [
+    {
+      "role_key": "ed_role_original",
+      "name_key": "ed_name_inoue",
+      "gap_before": 0
+    },
+    {
+      "role_key": "ed_role_characters",
+      "name_key": "ed_name_haga",
+      "gap_before": 36
+    },
+    {
+      "heading_key": "ed_heading_cast",
+      "gap_before": 96
+    },
+    {
+      "role_key": "ed_role_cast_akihisa",
+      "name_key": "ed_name_shimono",
+      "gap_before": 24
+    },
+    {
+      "role_key": "ed_role_cast_mizuki",
+      "name_key": "ed_name_harada",
+      "gap_before": 24
+    },
+    {
+      "role_key": "ed_role_cast_minami",
+      "name_key": "ed_name_mizuhashi",
+      "gap_before": 24
+    },
+    {
+      "role_key": "ed_role_cast_yuuji",
+      "name_key": "ed_name_suzuki",
+      "gap_before": 24
+    },
+    {
+      "role_key": "ed_role_cast_kinoshita",
+      "name_key": "ed_name_kato",
+      "gap_before": 24
+    },
+    {
+      "role_key": "ed_role_cast_kouta",
+      "name_key": "ed_name_miyata",
+      "gap_before": 24
+    },
+    {
+      "role_key": "ed_role_cast_shouko",
+      "name_key": "ed_name_isomura",
+      "gap_before": 24
+    },
+    {
+      "role_key": "ed_role_cast_miharu",
+      "name_key": "ed_name_taketatsu",
+      "gap_before": 24
+    },
+    {
+      "role_key": "ed_role_cast_kaoru",
+      "name_key": "ed_name_nakamura",
+      "gap_before": 24
+    },
+    {
+      "role_key": "ed_role_cast_nishimura",
+      "name_key": "ed_name_otsuka",
+      "gap_before": 24
+    },
+    {
+      "role_key": "ed_role_cast_student",
+      "name_key": "ed_name_zaimitsu",
+      "gap_before": 24
+    },
+    {
+      "heading_key": "ed_heading_staff",
+      "gap_before": 96
+    },
+    {
+      "role_key": "ed_role_supervision",
+      "name_key": "ed_name_mori",
+      "gap_before": 24
+    },
+    {
+      "role_key": null,
+      "name_key": "ed_name_kasai",
+      "gap_before": 0
+    },
+    {
+      "role_key": null,
+      "name_key": "ed_name_kawasaki",
+      "gap_before": 0
+    },
+    {
+      "role_key": null,
+      "name_key": "ed_name_takayama",
+      "gap_before": 0
+    },
+    {
+      "role_key": null,
+      "name_key": "ed_name_minagawa",
+      "gap_before": 0
+    },
+    {
+      "role_key": null,
+      "name_key": "ed_name_masaki",
+      "gap_before": 0
+    },
+    {
+      "role_key": null,
+      "name_key": "ed_name_eda",
+      "gap_before": 0
+    },
+    {
+      "role_key": null,
+      "name_key": "ed_name_committee",
+      "gap_before": 0
+    },
+    {
+      "role_key": "ed_role_development",
+      "name_key": "ed_name_bridge",
+      "gap_before": 24
+    },
+    {
+      "role_key": "ed_role_programming",
+      "name_key": "ed_name_ota",
+      "gap_before": 24
+    },
+    {
+      "role_key": null,
+      "name_key": "ed_name_inada",
+      "gap_before": 0
+    },
+    {
+      "role_key": null,
+      "name_key": "ed_name_yoshida",
+      "gap_before": 0
+    },
+    {
+      "role_key": "ed_role_design",
+      "name_key": "ed_name_kobayashi_shino",
+      "gap_before": 24
+    },
+    {
+      "role_key": null,
+      "name_key": "ed_name_narita",
+      "gap_before": 0
+    },
+    {
+      "role_key": "ed_role_cg",
+      "name_key": "ed_name_kobayashi_shino",
+      "gap_before": 24
+    },
+    {
+      "role_key": "ed_role_scenario",
+      "name_key": "ed_name_toruya",
+      "gap_before": 24
+    },
+    {
+      "role_key": null,
+      "name_key": "ed_name_kannazuki",
+      "gap_before": 0
+    },
+    {
+      "role_key": "ed_role_direction",
+      "name_key": "ed_name_kawamura",
+      "gap_before": 24
+    },
+    {
+      "role_key": null,
+      "name_key": "ed_name_ikeuchi",
+      "gap_before": 0
+    },
+    {
+      "role_key": "ed_role_support",
+      "name_key": "ed_name_watanabe",
+      "gap_before": 24
+    },
+    {
+      "role_key": null,
+      "name_key": "ed_name_takabayashi",
+      "gap_before": 0
+    },
+    {
+      "role_key": null,
+      "name_key": "ed_name_tsuchida",
+      "gap_before": 0
+    },
+    {
+      "role_key": null,
+      "name_key": "ed_name_kato_asami",
+      "gap_before": 0
+    },
+    {
+      "role_key": null,
+      "name_key": "ed_name_ito",
+      "gap_before": 0
+    },
+    {
+      "role_key": null,
+      "name_key": "ed_name_kurahashi",
+      "gap_before": 0
+    },
+    {
+      "role_key": null,
+      "name_key": "ed_name_masumoto",
+      "gap_before": 0
+    },
+    {
+      "role_key": null,
+      "name_key": "ed_name_kobayashi_yui",
+      "gap_before": 0
+    },
+    {
+      "role_key": "ed_role_website",
+      "name_key": "ed_name_takano",
+      "gap_before": 24
+    },
+    {
+      "role_key": "ed_role_sound",
+      "name_key": "ed_name_asano",
+      "gap_before": 24
+    },
+    {
+      "role_key": "ed_role_recording_production",
+      "name_key": "ed_name_groove",
+      "gap_before": 24
+    },
+    {
+      "role_key": "ed_role_voice_direction",
+      "name_key": "ed_name_kameyama",
+      "gap_before": 24
+    },
+    {
+      "role_key": "ed_role_recording",
+      "name_key": "ed_name_kumakura",
+      "gap_before": 24
+    },
+    {
+      "role_key": "ed_role_voice_assistant",
+      "name_key": "ed_name_go",
+      "gap_before": 24
+    },
+    {
+      "role_key": "ed_role_studio",
+      "name_key": "ed_name_bcworld",
+      "gap_before": 24
+    },
+    {
+      "role_key": null,
+      "name_key": "ed_name_aqua",
+      "gap_before": 0
+    },
+    {
+      "role_key": "ed_role_debug",
+      "name_key": "ed_name_digitalhearts",
+      "gap_before": 24
+    },
+    {
+      "role_key": "ed_role_package",
+      "name_key": "ed_name_berise",
+      "gap_before": 24
+    },
+    {
+      "role_key": "ed_role_thanks",
+      "name_key": "ed_name_enterbrain",
+      "gap_before": 24
+    },
+    {
+      "role_key": null,
+      "name_key": "ed_name_bookwalker",
+      "gap_before": 0
+    },
+    {
+      "role_key": null,
+      "name_key": "ed_name_mediafactory",
+      "gap_before": 0
+    },
+    {
+      "role_key": null,
+      "name_key": "ed_name_fontworks",
+      "gap_before": 0
+    },
+    {
+      "role_key": null,
+      "name_key": "ed_name_onishi",
+      "gap_before": 0
+    },
+    {
+      "role_key": null,
+      "name_key": "ed_name_shibata",
+      "gap_before": 0
+    },
+    {
+      "role_key": "ed_role_publisher",
+      "name_key": "ed_name_kadokawagames",
+      "gap_before": 24
+    },
+    {
+      "role_key": "ed_role_planning",
+      "name_key": "ed_name_kadokawashoten",
+      "gap_before": 24
+    },
+    {
+      "role_key": "ed_role_pr",
+      "name_key": "ed_name_rinta",
+      "gap_before": 24
+    },
+    {
+      "role_key": "ed_role_producers",
+      "name_key": "ed_name_fujioka",
+      "gap_before": 24
+    },
+    {
+      "role_key": null,
+      "name_key": "ed_name_yamashita",
+      "gap_before": 0
+    },
+    {
+      "role_key": "ed_role_executive",
+      "name_key": "ed_name_yasuda",
+      "gap_before": 24
+    },
+    {
+      "role_key": "ed_role_production_head",
+      "name_key": "ed_name_inoue_shinichiro",
+      "gap_before": 24
+    }
+  ],
+  "copyright_key": "ed_copyright",
+  "unverified_names": "preserve exact original credit; no invented reading"
+}

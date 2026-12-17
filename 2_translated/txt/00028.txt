@@ -8,17 +8,16 @@ Great, just enough for four.
 [0001]
 Minami Shimada
 **********
-Damn it! How many times do I have to 
-repeat myself? I'm not into girls! 
-I don't swing that way!
+Damn it! How many times do I have to repeat myself?
+I'm not into girls! I don't swing that way!
 
 --------------------
 [0002]
 Miharu Shimizu
 **********
 That can't be true!
-Onee-Sama likes Miharu!
-I know! You don't have to be shy about it!
+I like you, and you like me!
+It's okay! That's how things are supposed to be!
 
 --------------------
 [0003]
@@ -31,7 +30,7 @@ The person I like is... I like--
 [0004]
 Miharu Shimizu
 **********
-Me! Don't worry Onee-Sama, I understand!
+Me! Don't worry Darling, I understand!
 You don't have to say a word!
 Let's find somewhere for us to be alone!
 
@@ -44,11 +43,10 @@ I don't want to be alone with you!
 
 --------------------
 [0006]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
-Minami and Shimizu sure have a great
-relationship. But the battle should be 
-starting soon, right?
+Minami and Miharu sure have a great relationship.
+But the battle should be starting soon, right?
 
 --------------------
 [0007]
@@ -64,15 +62,14 @@ Miharu Shimizu
 **********
 You're completely and utterly wrong!
 I won't lose to the likes of you!
-My victory should finally sway Onee-Sama!
+My victory should finally sway my love's heart!
 
 --------------------
 [0009]
 Minami Shimada
 **********
 Stop imagining the impossible!
-My heart will never sway in 
-your direction!
+My heart will never sway in your direction!
 
 --------------------
 [0010]
@@ -84,30 +81,29 @@ against me?
 
 --------------------
 [0011]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
-I-I don't know what to say, 
-but I'm not your enemy.
+I-I don't know what to say, but I'm not your enemy.
 I could never win against you.
 
 --------------------
 [0012]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
 ...A little white lie should trick him.
-Shouko asked for my help,but he'll pay
-in blood for the things he's done to me!
+Shouko's the one who asked for my help, but
+he'll pay in blood for the things he's done to me!
 
 --------------------
 [0013]
 Yuuji Sakamoto
 **********
-Akihisa, you're not just some idiot.
+Akihisa, you're not just some run of the mill idiot.
 You're a fool who thinks out loud.
 
 --------------------
 [0014]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
 Say what?!
 

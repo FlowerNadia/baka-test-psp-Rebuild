@@ -1,0 +1,1 @@
+extern void gmo_pack_rgba8(void*,const f32*);void gmo_color_pack_rgba(void*p,f32 a,f32 b,f32 c,f32 d){f32 v[4];v[3]=d;v[0]=a;v[1]=b;v[2]=c;gmo_pack_rgba8(p,v);}

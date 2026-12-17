@@ -1,0 +1,3 @@
+typedef struct{s32 w[10];}Settings;typedef struct{u8 bits[0x15f0];u8 a,b,c,d;Settings settings;}Save;
+static inline void merge_save(Save*out,Save*in,s32 copy,s32 full){s32 flag=full;for(full=0;full<0x15f0;full++)out->bits[full]|=in->bits[full];if(copy){out->settings=in->settings;out->a=in->a;out->b|=in->b;if(flag){out->c=in->c;out->d=in->d;}}}
+void save_merge_system_data(Save*out,Save*in,u8 copy,u8 full){merge_save(out,in,copy,full);}

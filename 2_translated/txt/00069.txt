@@ -1,22 +1,22 @@
 [0000]
 Shouko Kirishima
 **********
-......I've lost.
+...I've lost.
 But I won't give up on my love nest.
 
 --------------------
 [0001]
 Miharu Shimizu
 **********
-That's right. Love needs to fought for
-with one's own strength.
+That's right.
+You have to fight for your love.
 Giving up is not allowed!
 
 --------------------
 [0002]
 Shouko Kirishima
 **********
-......Agreed.
+Agreed.
 Do your best as well.
 
 --------------------
@@ -59,14 +59,14 @@ Girl that complements you!
 [0008]
 Mizuki Himeji
 **********
-Eh, that......
+Umm, that...
 
 --------------------
 [0009]
 Kouta Tsuchiya
 **********
 An unexpected defeat.
-But I think something special will happen
-I guess I'll do some investigation.
+But I think something special will happen.
+I guess I'll have to do some investigation.
 
 --------------------

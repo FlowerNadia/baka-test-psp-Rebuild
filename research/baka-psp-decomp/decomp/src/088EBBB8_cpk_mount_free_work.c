@@ -1,0 +1,2 @@
+extern s32 cri_heap_pointer_if_in_bounds(s32);extern void cri_allocator_free(s32,s32),cri_heap_free_last(s32,s32),cri_report_error(s32,char*);extern char D_08952748[];
+void cpk_mount_free_work(void*p,s32 a){s32 x;if(cri_heap_pointer_if_in_bounds(*(s32*)((char*)p+0x160))){cri_heap_free_last(*(s32*)((char*)p+0x160),a);return;}x=*(s32*)((char*)p+0x188);if(x){cri_allocator_free(x,a);return;}cri_report_error(0,D_08952748);}

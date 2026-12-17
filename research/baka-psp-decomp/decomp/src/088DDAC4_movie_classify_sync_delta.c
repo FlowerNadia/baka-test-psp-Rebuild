@@ -1,0 +1,2 @@
+extern f32 D_08957054,D_08957058;
+s32 movie_classify_sync_delta(void*p,f32 a,f32 b){f32 d=a-b;s32 r;if(d>=D_08957054&&d<=D_08957058){s32 t=*(s32*)((u8*)p+0x314);if(t==2||t==4)r=t;else if(d<0.0f)r=2;else r=4;}else {if(d<D_08957054)r=1;else r=5;}return r;}

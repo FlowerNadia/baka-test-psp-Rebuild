@@ -1,0 +1,3 @@
+typedef struct {s32 unk;u16 *p;u8 pad[0xe8];s16 n;} G;
+extern G dialogue_script_state;extern void choice_anim_set_amplitude(s32);extern s32 wave_items_step(void*,s32);
+s32 choice_step_selected_animation(void){s32 n,r;choice_anim_set_amplitude(0x88);n=dialogue_script_state.n;r=wave_items_step((void*)(n*12+((s32)&dialogue_script_state+0x118)),0);n=dialogue_script_state.n;*(u16*)(n*20+(s32)&dialogue_script_state+0x5e)=*(u16*)(n*12+(s32)&dialogue_script_state+0x122);return r!=0;}

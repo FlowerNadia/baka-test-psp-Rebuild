@@ -1,7 +1,7 @@
 [0000]
 Mizuki Himeji
 **********
-Yay~! I won~!
+Alright~! I really won!
 
 --------------------
 [0001]
@@ -14,12 +14,12 @@ We should have seen this coming.
 [0002]
 Kouta Tsuchiya
 **********
-All we can do is hope that someone else
-takes her down, for our sakes.
+All we can do is hope that someone
+else takes her down, for our sakes.
 
 --------------------
 [0003]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
 Can't we ask Shouko and Yuuko?
 They are from Class A, after all.
@@ -28,44 +28,45 @@ They are from Class A, after all.
 [0004]
 Yuuji Sakamoto
 **********
-No way.
-I'm not about to owe Shouko any favors.
-I may as well throw my life away now.
+No way. I'm not going to owe Shouko
+any favors. If I did that, I'd just be
+throwing my life away.
 
 --------------------
 [0005]
 Mizuki Himeji
 **********
-Um... What are you guys
-whispering about?
+Hey, um...
+What are you guys whispering about
+over there?
 
 --------------------
 [0006]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
-Huh?! W-What... Nothing!
-So, uh, good luck on the next test.
-We're behind you 100%, Himeji!
+Hm?! Nuh-Nothing at all! So, uh, good
+luck on the next test and all that! We're
+behind you, one-hundred percent!
 
 --------------------
 [0007]
 Mizuki Himeji
 **********
 I really appreciate it!
-I'll do my best, Akihisa!
+I'll do my very best, Akihisa!
 
 --------------------
 [0008]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
-Just... don't overdo it, ok?
+But, you know... don't overdo it, ok?
 I'm worried about your health.
 
 --------------------
 [0009]
 Mizuki Himeji
 **********
-... Akihisa, are you really worried
+You're... Akihisa, are you really worried
 about me? ...*giggle*
 
 --------------------
@@ -77,7 +78,7 @@ to win this just for you, Akihisa!
 
 --------------------
 [0011]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
 Whoa whaaaaaat!? Himeji, you, uh,
 really don't need to go that far...
@@ -92,7 +93,7 @@ everyone!
 
 --------------------
 [0013]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
 Himeji, wait a minute! D... Don't... go?
 
@@ -106,7 +107,7 @@ What the hell is wrong with you?!
 
 --------------------
 [0015]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
 Huh? How the hell is this my fault?!
 W-Wait, Kouta! Quit tying me up!
@@ -116,8 +117,8 @@ Please just let me go!
 [0016]
 Kouta Tsuchiya
 **********
-... Desperate times call for
-desperate measures.
+Desperate times call for desperate
+measures.
 
 --------------------
 [0017]
@@ -129,10 +130,9 @@ her, and we'll hightail it out of there.
 
 --------------------
 [0018]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
-Yuuji, wait!
-How can you be so cruel?!
+Yuuji, wait! How can you be so cruel?!
 Don't leave me like thiiiiiiis!
 
 --------------------

@@ -1,0 +1,1 @@
+void pspmout_set_callback(s32 *p,s32 a,s32 b){if(p){p[9]=a;p[10]=b;}}

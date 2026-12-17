@@ -1,0 +1,4 @@
+typedef struct {u8 p[88];s32 init;u8 p2[24];u8 *buf;u8 p3[36];s32 kind,ahx,unk,count;} Sound;
+void *ACSSND_GetAdxt(Sound*,s32);void *ACSSND_GetAixp(Sound*,s32);void *aixp_get_track_handle(void*,s32);void adxt_attach_ahx(void*,void*,s32);void acs_report_error(char*);
+extern char D_0894CC70[],D_0894CCA0[];
+void ACSSND_AttachAhx(Sound*a){s32 i;u8 *b;if(!a->init){acs_report_error(D_0894CCA0);return;}if(!a->ahx){acs_report_error(D_0894CC70);return;}for(i=0;i<a->count;i++){void*p;if(a->kind==1)p=aixp_get_track_handle(ACSSND_GetAixp(a,i),0);else p=ACSSND_GetAdxt(a,i);adxt_attach_ahx(p,a->buf+i*0x1800,0x1800);}}

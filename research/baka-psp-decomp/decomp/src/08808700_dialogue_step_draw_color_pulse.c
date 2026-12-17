@@ -1,0 +1,5 @@
+typedef struct {u8 pad[0x1ec],step,pad1;u16 index;s8 phase;u8 delay,active,force;u16 value;u8 pad2[0x237];u8 counter;} Fade;
+typedef struct {u32 strength,color;} Color;
+extern Fade dialogue_script_state;extern Color D_089309D4[];
+extern void solid_rect_begin(u32,u32);extern void solid_rect_draw_xywh(s16,s16,s32,s32,s32);
+void dialogue_step_draw_color_pulse(s16 x,s16 y,s32 mode){Fade*p=&dialogue_script_state;s32 t;if(p->force)p->counter=p->delay;t=p->counter+1;if(p->phase==0){p->counter=t;if((u8)t>=p->delay){s32 v=p->value+p->step;p->counter=p->delay;p->value=v;if((v&65535)>=255){p->phase=1;p->value=255;p->counter=0;}}}else{p->counter=t;if((t&255)>=p->delay){s32 v=p->value-p->step;p->counter=p->delay;p->value=v;if((v&65535)>=255){p->phase=0;p->value=0;p->counter=0;if(p->force)p->active=0;}}}if(p->active&&p->value){Color*c=&D_089309D4[p->index];u32 alpha=c->strength*p->value/255U;solid_rect_begin((alpha<<24)|c->color,65535);solid_rect_draw_xywh(x,y,480,272,mode);}}

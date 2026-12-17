@@ -1,0 +1,1 @@
+extern void gmo_bone_apply_channel(void *,s32,s32,void *,s32,f32); extern f32 D_08956948; void gmo_bone_set_translation(void *p,void *v){if(p)gmo_bone_apply_channel(p,0x48,0,v,3,D_08956948);}

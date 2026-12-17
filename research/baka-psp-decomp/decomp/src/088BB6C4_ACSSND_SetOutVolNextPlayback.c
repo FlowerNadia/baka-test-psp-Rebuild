@@ -1,0 +1,3 @@
+typedef struct{u8 pad[0x58];s32 initialized;u8 pad2[0xD4-0x5C];s32 volume,pending;} OutSound;
+extern void acs_report_error(char*),acssnd_lock(void),acssnd_unlock(void);extern char D_0894D098[];
+void ACSSND_SetOutVolNextPlayback(u32 address,s32 b){OutSound*p=(OutSound*)address;switch(__builtin_expect(p->initialized,0)){case 0:acs_report_error(D_0894D098);break;default:acssnd_lock();p->pending=1;p->volume=b;acssnd_unlock();break;}}

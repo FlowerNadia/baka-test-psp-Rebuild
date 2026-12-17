@@ -1,0 +1,1 @@
+typedef struct{u8 pad[0x90];void*handle;} O;extern char D_08953C04[];extern void cri_report_error_code(s32,const char*,s32),cri_read_job_set_open_mode(void*,u8);s32 cri_loader_set_open_mode(O*p,u8 b){switch(p!=0){case 0:cri_report_error_code(0,D_08953C04,-2);return -2;default:break;}cri_read_job_set_open_mode(p->handle,b);return 0;}

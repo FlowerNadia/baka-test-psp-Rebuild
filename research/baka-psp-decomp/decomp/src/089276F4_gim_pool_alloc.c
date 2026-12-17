@@ -1,0 +1,3 @@
+/* identical to gmo_pool_alloc (matched), with its names changed by decompdecomp */
+typedef struct PoolBlock {struct PoolBlock *next;u16 refs,mask;u8 *end,*cursor;} PoolBlock;extern PoolBlock *D_08AEBA28[3];extern void *(*D_08963050[3])(u32);
+void *gim_pool_alloc(s32 pool,u32 size){void *result=0;if(!size)return result;{PoolBlock*n=D_08AEBA28[pool];if(n){size=(size+n->mask)&~n->mask;result=n->cursor;if(n->cursor+size<=n->end){n->cursor+=size;n->refs++;return result;}}result=D_08963050[pool](size);}return result;}

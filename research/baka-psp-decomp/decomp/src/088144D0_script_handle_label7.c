@@ -1,0 +1,8 @@
+#define F(p,t,o) (*(t*)((u8*)(p)+(o)))
+typedef struct {s32 unk;u16*pc;s32 u8;s8 active,pad,flag,pad2;u8 more[0x2a7];s8 result;} State;
+extern State dialogue_script_state;extern s32 scenario_session;
+extern void dialogue_reset_sliding_label(s32);extern s32 dialogue_render_label7(void*,s32),glyph_string_capped_length(void*,s32),script_valid_stat_index(s32);extern void*script_lookup_text_with_hook(u16);extern s32 msg_play_voice_if_enabled(s32);
+void script_handle_label7(void){s32 n,r;dialogue_script_state.active=0;dialogue_script_state.flag=0;if(dialogue_script_state.pc[1]==0 && dialogue_script_state.pc[2]==65535){dialogue_reset_sliding_label(0);dialogue_script_state.pc+=3;}else{n=dialogue_render_label7(dialogue_script_state.pc+1,3);r=glyph_string_capped_length(dialogue_script_state.pc+1,7);dialogue_script_state.pc+=n+2;dialogue_reset_sliding_label(1);dialogue_script_state.result=r;}}
+void script_branch_stat_at_least(void){s32 n;n=dialogue_script_state.pc[1]&0xfff;dialogue_script_state.active=1;dialogue_script_state.flag=0;if(!script_valid_stat_index(n)){dialogue_script_state.pc+=4;return;}if(F(n*2+(u8*)&scenario_session,s16,0x804)>=dialogue_script_state.pc[2]){dialogue_script_state.pc=script_lookup_text_with_hook(dialogue_script_state.pc[3]);}else{dialogue_script_state.pc+=4;}}
+s16 script_read_stat(s32 a){s32 n=a&65535&4095&255;if(script_valid_stat_index(n))return F((u8*)&scenario_session+n*2,s16,0x804);return 0;}
+s32 msg_play_voice_relative(s32 a){u16 n=a; s32 b=F(&dialogue_script_state,u16,0x18c);if(b>=0xac3)return 1;if(n<0xac3)n=(n+b)&65535;return msg_play_voice_if_enabled(n);}

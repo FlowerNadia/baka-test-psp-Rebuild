@@ -1,0 +1,1 @@
+extern char D_08951B10[]; extern int cri_loader_get_path_capacity(int,char*,int); extern void cri_report_error_code(void); int cri_fs_get_path_capacity(int a){if(a)return cri_loader_get_path_capacity(a,D_08951B10,-2);cri_report_error_code();return -2;}

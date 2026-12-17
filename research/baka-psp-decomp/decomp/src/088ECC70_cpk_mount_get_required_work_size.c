@@ -1,0 +1,2 @@
+extern void cpk_mount_get_work_sizes(s32*,s32*,s32*,s32*,s32*);
+s32 cpk_mount_get_required_work_size(s32*p){struct {s32 a,b,c,d;} x;s32 r,t;x.a=0;r=-1;x.b=0;x.d=0;x.c=0;if(__builtin_expect(*p==18,1)){cpk_mount_get_work_sizes(p,&x.a,&x.b,&x.c,&x.d);t=x.b+x.d+x.c;r=x.a>t?x.a:t;}return r;}

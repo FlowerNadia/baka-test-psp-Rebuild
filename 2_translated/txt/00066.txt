@@ -1,66 +1,65 @@
 [0000]
 Miharu Shimizu
 **********
-Who is the first opponent?
-Hurry up and report in.
+Okay, who's first?
+Hurry and speak up.
 
 --------------------
 [0001]
 Yuuji Sakamoto
 **********
-If so, let me be the first.
+Well, then, I'll be first.
 
 --------------------
 [0002]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
 Good, me too!
-Yuuji, we'll work together here......
+Yuuji, we can work together.
 
 --------------------
 [0003]
 Yuuji Sakamoto
 **********
-just do your best in being my meat shield
-If we win early, we'll break her spirit.
-I'm looking forward to it, Akihisa.
+You can just be my meat shield.
+If we win, we can stop Shimizu's plan.
+I'm counting on you, Akihisa.
 
 --------------------
 [0004]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
-......I see. If so I have to trouble 
-Hideyoshi to be my meat shield.
-It'll be fine if I win this time.
+...I see.
+Then I'll just have to make Hideyoshi
+my meat shield.
 
 --------------------
 [0005]
 Hideyoshi Kinoshita
 **********
-Why would I be that.
-It should be Akihisa who be my meat
-shield.
+Why would I do that?
+You should be my meat shield.
 
 --------------------
 [0006]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
-If so, won't it be just me who's at a 
-disadvantage! This is everyone's crisis.
-We need everyone to do their best to win!
+Then I'm the only one in danger!
+This is a crisis for all of us.
+We all need to do our best to get through it!
 
 --------------------
 [0007]
 Miharu Shimizu
 **********
-It's fine even you get more people.
-Onee-sama's love will let Miharu win!
+It's fine even if there are more pigs.
+My Sweetheart's love will help me win!
 
 --------------------
 [0008]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
-Miharu is full of positivity, huh?
+Miharu is really optimistic.
 Maybe you could learn a thing or two
 from her, Hideyoshi...
 
@@ -68,22 +67,22 @@ from her, Hideyoshi...
 [0009]
 Hideyoshi Kinoshita
 **********
-Don't try to put me in the same group as
-her!
+I'm a guy, don't just lump us together!
+
+
 
 --------------------
 [0010]
 Yuuji Sakamoto
 **********
 Hideyoshi, nothing you say will help.
-It's time we begin.
+It's time to begin.
 
 --------------------
 [0011]
 Miharu Shimizu
 **********
 Finally!
-Let me prove the love between Onee-Sama
-and Miharu!
+I'll show you my love for my darling!
 
 --------------------

@@ -8,7 +8,7 @@ Hurry up and give it to me!
 [0001]
 Kaoru Toudou
 **********
-You again.
+It's you again.
 First, what are your battle results?
 
 --------------------
@@ -31,8 +31,7 @@ So you do have some skills.
 Yuuji Sakamoto
 **********
 Hurry up and give me my prize!
-The marriage application of me and Shouko!
-Give it to me now!
+I need that marriage license, stat! Give it here!
 
 --------------------
 [0005]
@@ -60,16 +59,14 @@ My future will be--!
 Kaoru Toudou
 **********
 You're so troublesome.
-If there's nothing else, then get out of
-here.
+If there's nothing else, then get out of here.
 
 --------------------
 [0009]
 Yuuji Sakamoto
 **********
 You don't need to tell me twice.
-I don't wanna see your ancient face 
-either, old hag.
+I don't wanna see your ancient face either, old hag.
 
 --------------------
 [0010]
@@ -89,38 +86,36 @@ Now I just have to incinerate it...
 [0012]
 Kouta Tsuchiya
 **********
-...Don't even think about it.
+Don't even think about it.
 
 --------------------
 [0013]
-Yoshii Akihisa Yoshii
+Akihisa Yoshi
 **********
-Sorry, Yuuji... 
-but sacrifices have to be made.
+Sorry, Yuuji, but sacrifices have to be made.
 Namely, you.
 
 --------------------
 [0014]
 Yuuji Sakamoto
 **********
-Mu, Muttsurini!? And Akihisa too!
-You bastards, what do you think 
-you're doing?!
+K-Kouta?! And Akihisa too!
+You bastards, what do you think you're doing?!
 
 --------------------
 [0015]
 Kouta Tsuchiya
 **********
-...Hand over the marriage application.
-I don't want to get my hands dirty.
+Hand over the license.
+I dont want to have to get my hands dirty.
 
 --------------------
 [0016]
-Yoshii Akihisa Yoshii
+Akihisa Yoshi
 **********
 Just give us that marriage license and
-Me and Muttsurini will get what we want.
-So just hand it over quietly.
+Kouta and I will get what we want.
+So give it here.
 
 --------------------
 [0017]
@@ -133,19 +128,19 @@ You made a deal with the devil, right?!
 [0018]
 Kouta Tsuchiya
 **********
-...Wrong. It's just a truce.
+Wrong. It's just a truce.
 
 --------------------
 [0019]
 Yuuji Sakamoto
 **********
-Wrong, you both are just being used.
-I won't let you take this away from me.
+Nah, you're both just being used.
+Don't even think about getting your hands on this.
 Just come and get it, if you dare!
 
 --------------------
 [0020]
-？？？（Shouko)
+???(Shouko Kirishima)
 **********
 Understood.
 
@@ -158,11 +153,10 @@ My eyes?! My eyeeeeeeeees!
 
 --------------------
 [0022]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
 Whoa...
-What was that, 
-half of her finger was in his eye?
+What was that, half of her finger in the socket?
 
 --------------------
 [0023]
@@ -213,15 +207,14 @@ I'm going to register it.
 [0030]
 Yuuji Sakamoto
 **********
-Stop!? that doesn't make sense!?
+Hold on! That doesn't make any sense!
 
 --------------------
 [0031]
 Shouko Kirishima
 **********
 I understand what you mean, Yuuji.
-But proposing isn't necessary 
-to get married.
+But proposing isn't necessary to get married.
 
 --------------------
 [0032]
@@ -233,11 +226,10 @@ If that's how it's gonna be--*chomp*
 
 --------------------
 [0033]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
 Ah! He just devoured the license!
-But there's a better way to eat paper 
-than that...
+But there's a better way to eat paper than that...
 
 --------------------
 [0034]
@@ -251,7 +243,7 @@ You're out of plans now, Shouko.
 [0035]
 Shouko Kirishima
 **********
-...Nevermind.
+Nevermind.
 
 --------------------
 [0036]
@@ -263,7 +255,7 @@ W-What do you mean, nevermind?
 [0037]
 Shouko Kirishima
 **********
-...I'll just have to suck it out.
+I'll just have to suck it out.
 With the deepest of kisses.
 
 --------------------
@@ -285,30 +277,30 @@ I understand perfectly.
 Yuuji Sakamoto
 **********
 How'd you come to that conclusion?!
-wait, Shouko, don't come any closer!
-Akihisa, Muttsurini, get me out of here!
+Stand still, Shouko, don't come any closer!
+Akihisa, Kouta, get me out of here!
 
 --------------------
 [0041]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
-Why don't you just get married? That way
-you won't have your eyes gouged out all 
-the time. All's well that ends well!
+Why don't you just get married?
+That way you won't have your eyes gouged out all the time.
+All's well that ends well!
 
 --------------------
 [0042]
 Yuuji Sakamoto
 **********
-Impossible!Take it as if I'm begging you,
-I'll help you win next time so...!
-So just save me!
+That's impossible!
+Fine, I'm begging you! I'll help you win next time so...!
+Save me!
 
 --------------------
 [0043]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
-......Muttsurini, what do you think?
+Kouta, what do you think?
 
 --------------------
 [0044]
@@ -319,7 +311,7 @@ the result is obvious.
 
 --------------------
 [0045]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
 Thought so.
 Alright, I'll take the right hand.
@@ -328,7 +320,7 @@ Alright, I'll take the right hand.
 [0046]
 Kouta Tsuchiya
 **********
-...And I'll lock the left.
+And I'll lock up the left.
 
 --------------------
 [0047]
@@ -341,21 +333,19 @@ Stop it! Let go of me!
 [0048]
 Shouko Kirishima
 **********
-Everything will be fine once you go to
-sleep, Yuuji.
+Everything will be fine once you go to sleep, Yuuji.
 
 --------------------
 [0049]
 Yuuji Sakamoto
 **********
-W-What are you doing, Shouko? 
-That... can't be a stun--
+W-What are you doing, Shouko? That... can't be a stun--
 
 --------------------
 [0050]
 Yuuji Sakamoto
 **********
-St-St-Stop th-th-that n-n-nooooaaaaaaagh!
+St-St-Stop th-th-that n-n-nooooaaaaaaaagh!
 
 --------------------
 [0051]

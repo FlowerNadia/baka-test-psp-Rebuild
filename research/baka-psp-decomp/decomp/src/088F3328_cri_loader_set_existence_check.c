@@ -1,0 +1,2 @@
+extern char D_08953BBC[]; extern void cri_report_error_code(s32,char*,s32);
+s32 cri_loader_set_existence_check(s8*p,s32 a) { switch(p!=0){case 0:cri_report_error_code(0,D_08953BBC,-2);return -2;default:p[0xB6]=a;return 0;} }

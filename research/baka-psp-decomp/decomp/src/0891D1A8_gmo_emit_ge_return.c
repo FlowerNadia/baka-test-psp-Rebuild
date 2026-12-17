@@ -1,0 +1,2 @@
+extern u32 gmo_command_cursor; typedef struct{u32 unused[2],cursor,end;}CmdBuf;
+void gmo_emit_ge_return(void){CmdBuf*p=(CmdBuf*)((char*)&gmo_command_cursor-8);if(p->end<p->cursor+4){p->end=0;return;}u32 addr=gmo_command_cursor;*(u32*)addr=0x0b000000;addr+=4;gmo_command_cursor=addr;}

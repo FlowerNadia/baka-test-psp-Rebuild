@@ -1,0 +1,4 @@
+extern s32 cri_binder_estimate_cpk_work_size(s32,s32,s32,s32*);extern void cri_binder_add_aux_path_work(s32,s32*);
+s32 cri_binder_estimate_cpk_aux_work_size(s32 a,s32 b,s32 c,s32*d){s32 r=cri_binder_estimate_cpk_work_size(a,b,c,d);if(r)return r;cri_binder_add_aux_path_work(0,d);return 0;}
+extern char D_08952568[];extern void cri_report_error_code(s32,char*,s32);extern void cri_fs_get_mount_config(s32,void*);extern s32 cpk_mount_estimate_work_size(void*,s32);
+s32 cri_binder_estimate_cpk_work_size(s32 a,s32 b,s32 c,s32*d){struct {s32 b,a,c;} in; s32 out[8];s32 r;if(d){in.c=c;in.a=a;in.b=b;cri_fs_get_mount_config(0,out);*d=cpk_mount_estimate_work_size(&in,out[6])+0x328;r=0;}else{cri_report_error_code(0,D_08952568,-2);r=-2;}return r;}

@@ -1,0 +1,2 @@
+extern f32 D_08956EA4;
+u32*gmo_pack_rgba8(u32*out,const f32*p){u32 r,g,b,a;r=(u32)(p[0]*D_08956EA4);g=(u32)(p[1]*D_08956EA4);b=(u32)(p[2]*D_08956EA4);a=(u32)(p[3]*D_08956EA4);*out=(a<<24)|(b<<16)|(g<<8)|r;return out;}

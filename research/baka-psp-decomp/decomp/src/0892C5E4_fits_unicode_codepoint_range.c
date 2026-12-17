@@ -1,0 +1,1 @@
+s32 fits_unicode_codepoint_range(u32 a){u32 r=a>0x10ffffU;return r<1;}

@@ -1,0 +1,1 @@
+f32*matrix4_get_fourth_column(f32*a,f32*b){f32 x=b[12],y=b[13],z=b[14],w=b[15];a[0]=x;a[1]=y;a[2]=z;a[3]=w;return a;}

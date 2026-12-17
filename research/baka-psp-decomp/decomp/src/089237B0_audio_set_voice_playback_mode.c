@@ -1,0 +1,1 @@
+typedef struct{u32 pad[6];u32 flags;u32 rest[9];} Channel;extern Channel audio_mixer_voices[];s32 audio_set_voice_playback_mode(u32 a,s32 b){u32 valid=(u32)(b-1)<2;s32 v=0x80440005;if(a<8){v=0x80440008;if(valid){Channel*p=&audio_mixer_voices[a];u32 word=p->flags;v=0;word=__builtin_allegrex_ins(word,0,0,8);p->flags=word|b;}}return v;}

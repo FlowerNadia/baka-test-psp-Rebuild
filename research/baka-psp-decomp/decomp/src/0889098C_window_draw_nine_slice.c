@@ -1,0 +1,5 @@
+typedef struct{ s32 a,b,c,d;} Quad;
+typedef struct{u8 pad[4];s32 index;u8 pad8[0x1c];s32 handle,value;u8 pad2c[2];u8 style,variant;} DrawObj;
+extern s32 window_uv_bank_offsets[];extern Quad window_cell_uvs[5][9];extern s8 window_cell_masks[][9];extern Quad window_quad_points;extern u8 window_vertex_scratch[];
+void window_gather_quad_points(s32,s32);void window_build_quad_vertices(void*,void*,Quad*,s32,s32);void render_draw_2d_triangle_strip(void*,s32);
+void window_draw_nine_slice(void*p,s32 arg){Quad q;s32 h=(*(s32*)((u8*)p+0x24)); s32 i=0;do{if(window_cell_masks[(*((u8*)p+0x2e))][i]!=-1){q=window_cell_uvs[(*((u8*)p+0x2f))][i];q.a+=window_uv_bank_offsets[(*(s32*)((u8*)p+4))];q.b+=window_uv_bank_offsets[(*(s32*)((u8*)p+4))];q.c+=window_uv_bank_offsets[(*(s32*)((u8*)p+4))];q.d+=window_uv_bank_offsets[(*(s32*)((u8*)p+4))];window_gather_quad_points(h,i);window_build_quad_vertices(window_vertex_scratch,&window_quad_points,&q,(*(s32*)((u8*)p+0x28)),arg);render_draw_2d_triangle_strip(window_vertex_scratch,4);}i++;}while(i<9);}

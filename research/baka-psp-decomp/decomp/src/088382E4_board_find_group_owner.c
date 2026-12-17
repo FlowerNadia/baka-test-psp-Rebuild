@@ -1,0 +1,2 @@
+extern s32 board_group_tile_count(u8),board_count_owned_group_tiles(u8,u8);extern struct{u8 pad[0x44];u8 count;}board_scene_state;
+u8 board_find_group_owner(u8 a){s32 i;if(a){if(board_group_tile_count(a)){for(i=0;i<board_scene_state.count;i++){if(board_count_owned_group_tiles((u8)i,a)==board_group_tile_count(a))return i;}return 255;}return 255;}return 255;}

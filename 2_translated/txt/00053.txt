@@ -8,8 +8,7 @@ It's not much further to the goal.
 [0001]
 Yuuko Kinoshita
 **********
-It's the class rep as expected......
-I've lost.
+As expected, I lost to our Rep.
 
 --------------------
 [0002]
@@ -45,35 +44,34 @@ My joint doesn't bend that way!  Ahhh!
 [0006]
 Kouta Tsuchiya
 **********
-...Kirishima.
+Shouko.
 
 --------------------
 [0007]
 Shouko Kirishima
 **********
-...What is it?
+Yes?
 
 --------------------
 [0008]
 Kouta Tsuchiya
 **********
-...I want to form an alliance
+I want to form an alliance
 in exchange for the book.
 
 --------------------
 [0009]
 Shouko Kirishima
 **********
-...I understand.
+Okay.
 I'll contact you when I need help.
 
 --------------------
 [0010]
 Kouta Tsuchiya
 **********
-......Noted.
-I'll wait.
-
+Okay.
+I'll wait to hear from you.
 
 --------------------
 [0011]

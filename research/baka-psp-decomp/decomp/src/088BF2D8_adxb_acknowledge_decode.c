@@ -1,0 +1,2 @@
+extern void adx_decode_job_acknowledge(void *);
+void adxb_acknowledge_decode(void *p) { if(*(s32*)((u8*)p+4)==3) { adx_decode_job_acknowledge(*(void**)((u8*)p+8)); *(s32*)((u8*)p+0x8C)=0; *(s32*)((u8*)p+4)=0; } }

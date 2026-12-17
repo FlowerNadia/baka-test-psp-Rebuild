@@ -1,0 +1,1 @@
+extern s32 gzip_parse_header(s32,s32,s32,s32,s32,s32*);s32 gzip_get_payload(s32 a){s32 n;return gzip_parse_header(a,0,0,0,0,&n)<0?0:n;}

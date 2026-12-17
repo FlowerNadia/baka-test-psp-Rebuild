@@ -1,0 +1,2 @@
+typedef struct {s32 handle; char pad[64];} SoundSlot; extern SoundSlot audio_manager[]; void acs_pause_sound(s32,s32);
+void audio_pause_channel(u8 a,s32 b){s32 valid=a<12;SoundSlot*p=(SoundSlot *)((char*)&audio_manager+(a*68));do{if(!valid){}else break;{s32 i=0;do{acs_pause_sound(p->handle,0);i++;}while(i<12);}return;}while(0);acs_pause_sound(p->handle,b);}

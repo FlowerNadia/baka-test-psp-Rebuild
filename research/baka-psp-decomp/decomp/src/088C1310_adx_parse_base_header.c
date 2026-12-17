@@ -1,0 +1,1 @@
+s32 adx_parse_base_header(u8*p,s32 size,s16*length,s8*a,s8*b,s8*c,s8*d,u32*e,u32*f,s32*g){if(size<16)return -1;if(((p[0]<<8)|p[1])!=0x8000)return -2;*length=((p[2]<<8)|p[3])+4;*a=p[4];*c=p[5];*b=p[6];*d=p[7];*e=(p[8]<<24)|(p[9]<<16)|(p[10]<<8)|p[11];*f=(p[12]<<24)|(p[13]<<16)|(p[14]<<8)|p[15];if(__builtin_expect(*b,0))*g=((*c<<3)-16)/ *b;else *g=0;return 0;}

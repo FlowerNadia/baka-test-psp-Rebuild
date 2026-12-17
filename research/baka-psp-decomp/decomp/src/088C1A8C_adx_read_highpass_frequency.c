@@ -1,0 +1,1 @@
+s32 adx_read_highpass_frequency(void*p,s32 n,s16*out){s32 r=-1;u16 a,b;s16 c;if(__builtin_expect(n>=18,1)){a=*(u16*)p;r=-2;if(__builtin_expect((u16)((a>>8)|(a<<8))==0x8000,1)){c=*(s16*)((u8*)p+2);r=-1;if(__builtin_expect((s16)(__builtin_allegrex_ext(c,8,8)|(c<<8))>=14,1)){b=*(u16*)((u8*)p+16);r=0;*out=(b>>8)|(b<<8);}}}return r;}

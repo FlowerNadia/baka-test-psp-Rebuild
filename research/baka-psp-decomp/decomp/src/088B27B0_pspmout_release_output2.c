@@ -1,0 +1,2 @@
+extern s32 D_08AE5788;extern s32 sceAudioOutput2Release(void),sceKernelDelayThread(s32);
+void pspmout_release_output2(void){if(D_08AE5788){for(;;){if(sceAudioOutput2Release()==0){D_08AE5788=0;break;}sceKernelDelayThread(10);}}}

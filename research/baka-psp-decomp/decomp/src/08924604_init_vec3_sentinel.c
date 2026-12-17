@@ -1,0 +1,1 @@
+int*init_vec3_sentinel(int*p){p[0]=0x80000000;p[1]=0x80000000;p[2]=0x80000000;return p;}

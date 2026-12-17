@@ -1,0 +1,1 @@
+extern u16 sprite_turn_phases[]; u16 sprite_turn_get_phase(s32 a){s32 i=a&255;do {if(i<2)break;return 0U;}while(0);return sprite_turn_phases[i];}

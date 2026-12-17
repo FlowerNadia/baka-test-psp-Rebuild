@@ -1,0 +1,39 @@
+The system's operational trials will take place on eight stages: the new building's courtyard, the old building's courtyard, the rooftop, the hallway, the athletic field, the pool, the server room, and the area outside the school gate.
+
+Previous Summoner Test Wars were team battles between classes. Under this system, however, participants will form groups of four and compete individually for first place within their group.
+
+Having fewer or more than four participants could place an enormous load on the system as it handles the irregular situation. Please adjust the number of participants accordingly. Discuss it among yourselves and work something out.
+
+Once four participants have assembled, the operational trial can begin. On each stage, the system places spaces containing school equipment. Participating students will take turns moving between these spaces.
+
+To reduce the load on the system, the distance you can move in a single turn is limited. A roulette wheel determines that distance fairly.
+
+Participants will also receive virtual currency along the way. If you are lucky enough to land on a space containing equipment, please use that currency to purchase it.
+
+Each piece of equipment is assigned points called "GP," indicated by its number of stars. Participants compete using the total GP of the equipment they acquire. The winner is the first student to reach the stage's target GP, or the student with the highest total GP when the time limit expires.
+
+The GP assigned to each piece of equipment generally does not change. However, you may receive bonus GP for owning every piece of equipment in an area, or for collecting equipment of the same type. Be careful: if another player takes even one piece from you, the bonus disappears as well.
+
+If you land on an equipment space that another player has already purchased, you must pay a fee to use that equipment. If you do not have enough money, you will have to give up equipment you own, so always keep track of your funds.
+
+When you land on another player's equipment space, you can also force a buyout by paying the specified price. If you can afford it, buying aggressively can help you win. However, be careful: the equipment's price rises with every successive buyout. (Its GP does not change even when its price rises.)
+
+You can also forcibly take another player's equipment by using an avatar summoned through the Summoner Test System and defeating that player in battle.
+
+However, if you lose a battle, you must take a recovery test as usual, and you will be unable to act on your next turn.
+
+If neither side wins within the allotted time, the battle ends in a draw. This measure keeps the system's operational trials running efficiently. In a draw, no equipment changes hands; both sides will simply have spent their test points.
+
+Since these are also operational trials of the system, summoning fields can be deployed experimentally on the stage outside the school gate, in addition to locations within the school grounds.
+
+Avatar battles use your test scores as usual. If battle depletes your points, you can increase them by taking a recovery test. However, the new score overwrites the old one, so a poor result can actually leave you with fewer points. Recovery tests are available at four checkpoints on each stage. The subject changes whenever someone takes a test, so it is most efficient to wait for a subject you are good at.
+
+Complete a lap after passing all four checkpoints to receive a lap bonus that adds to your funds. Early on, it is a good idea to complete laps efficiently, build up your money, and buy out equipment.
+
+Some spaces also let you draw one card. Some cards can be kept and used whenever you like, while others activate automatically the moment you draw them. Their effects vary widely. With some luck and the right timing, you can turn the tables.
+
+Other spaces make you miss a turn or warp you to a particular location, so choosing your route and getting lucky with the roulette wheel are important.
+
+During these operational trials, any student who wins three stages in a row will receive a prize from the principal. The winner may freely choose their prize, provided it is within the bounds of common sense.
+
+It can be something that benefits your class, or simply something that satisfies your own personal desires. Put everything you have learned in your daily studies to good use, and claim the prize you want.

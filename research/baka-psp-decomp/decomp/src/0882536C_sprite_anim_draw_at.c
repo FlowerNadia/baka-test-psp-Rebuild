@@ -1,0 +1,5 @@
+typedef struct{u32 unk;u8*data;s32*handles;u32 count;} Bank8;
+typedef struct{u16 index;u8 pad[26];} Entry8;
+extern Bank8 sprite_resource_table[];extern Entry8 sprite_anim_slots[];extern s32 sprite_active_resource;extern s32 sprite_draw_state[];
+extern void sprite_set_pos_color(s16,s16,s32,s32);extern void sprite_anim_apply(s32,s32*);extern void draw_textured_tile(s32*,u8*,s32,s32);
+void sprite_anim_draw_at(u8 id,s16 x,s16 y,s32 a,s32 b){if(id<20){Entry8*e=&sprite_anim_slots[id];u16 index=e->index;Bank8*bank=&sprite_resource_table[sprite_active_resource];if(index<bank->count){sprite_draw_state[0]=bank->handles[index];sprite_set_pos_color(x,y,a,b);sprite_anim_apply(id,sprite_draw_state);draw_textured_tile(sprite_draw_state,sprite_resource_table[sprite_active_resource].data+e->index*8,0,0);}}}

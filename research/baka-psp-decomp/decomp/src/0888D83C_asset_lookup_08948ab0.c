@@ -1,0 +1,1 @@
+extern s32 D_08948AB0;s32 asset_lookup_08948ab0(s32 arg0){s32 temp_4;temp_4=arg0&0xFFFF;if(temp_4<0x28){return *(s32*)(temp_4*4+(s32)&D_08948AB0);}return 0;}

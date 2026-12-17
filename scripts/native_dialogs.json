@@ -1,0 +1,1007 @@
+{
+  "recipe_sha256": "bfdbe5def35fedb0d5fcbf6808ff6afd5070699aee35854305a8ed0664122026",
+  "recipes": [
+    {
+      "id": 0,
+      "keys": [
+        "ui_return_title",
+        "ui_unsaved_data"
+      ],
+      "effect": 11,
+      "answers": true,
+      "original_frame": [
+        128,
+        83,
+        224,
+        106
+      ],
+      "original_fragments": [
+        0,
+        2,
+        8
+      ],
+      "original_japanese": "タイトルに戻りますか？\nセーブされていないデータは\n失われます"
+    },
+    {
+      "id": 1,
+      "keys": [
+        "ui_return_title"
+      ],
+      "effect": 1,
+      "answers": true,
+      "original_frame": [
+        148,
+        102,
+        184,
+        68
+      ],
+      "original_fragments": [
+        0,
+        2,
+        8
+      ],
+      "original_japanese": "タイトルに戻りますか？"
+    },
+    {
+      "id": 2,
+      "keys": [
+        "ui_return_extras"
+      ],
+      "effect": 1,
+      "answers": true,
+      "original_frame": [
+        148,
+        102,
+        184,
+        68
+      ],
+      "original_fragments": [
+        1,
+        2,
+        8
+      ],
+      "original_japanese": "おまけに戻りますか？"
+    },
+    {
+      "id": 3,
+      "keys": [
+        "ui_enter_name"
+      ],
+      "effect": 0,
+      "answers": false,
+      "original_frame": [
+        144,
+        116,
+        192,
+        40
+      ],
+      "original_fragments": [
+        6
+      ],
+      "original_japanese": "名前を入力してください"
+    },
+    {
+      "id": 4,
+      "keys": [
+        "ui_confirm_name"
+      ],
+      "effect": 1,
+      "answers": true,
+      "original_frame": [
+        130,
+        102,
+        220,
+        68
+      ],
+      "original_fragments": [
+        5,
+        4,
+        8
+      ],
+      "original_japanese": "この名前でよろしいですか？"
+    },
+    {
+      "id": 5,
+      "keys": [
+        "ui_confirm_selection"
+      ],
+      "effect": 1,
+      "answers": true,
+      "original_frame": [
+        146,
+        102,
+        188,
+        68
+      ],
+      "original_fragments": [
+        9,
+        4,
+        8
+      ],
+      "original_japanese": "これでよろしいですか？"
+    },
+    {
+      "id": 6,
+      "keys": [
+        "ui_storage_check"
+      ],
+      "effect": 2,
+      "answers": false,
+      "original_frame": [
+        108,
+        97,
+        264,
+        78
+      ],
+      "original_fragments": [
+        16,
+        20,
+        21
+      ],
+      "original_japanese": "記録メディアをチェックしています\n記録メディアの抜き差しを行ったり\n電源を切ったりしないでください"
+    },
+    {
+      "id": 7,
+      "keys": [
+        "ui_storage_saving",
+        "@storage_warning"
+      ],
+      "effect": 2,
+      "answers": false,
+      "original_frame": [
+        108,
+        97,
+        264,
+        78
+      ],
+      "original_fragments": [
+        23,
+        21
+      ],
+      "original_japanese": "セーブしています\n記録メディアの抜き差しを行ったり\n電源を切ったりしないでください"
+    },
+    {
+      "id": 8,
+      "keys": [
+        "ui_save_confirm"
+      ],
+      "effect": 1,
+      "answers": true,
+      "original_frame": [
+        148,
+        102,
+        184,
+        68
+      ],
+      "original_fragments": [
+        23,
+        22
+      ],
+      "original_japanese": "セーブしますか？"
+    },
+    {
+      "id": 9,
+      "keys": [
+        "ui_overwrite_confirm"
+      ],
+      "effect": 1,
+      "answers": true,
+      "original_frame": [
+        77,
+        102,
+        326,
+        68
+      ],
+      "original_fragments": [
+        25
+      ],
+      "original_japanese": "既にデータが存在します　上書きしますか？"
+    },
+    {
+      "id": 10,
+      "keys": [
+        "ui_save_complete"
+      ],
+      "effect": 0,
+      "answers": false,
+      "original_frame": [
+        148,
+        116,
+        184,
+        40
+      ],
+      "original_fragments": [
+        23,
+        40
+      ],
+      "original_japanese": "セーブが完了しました"
+    },
+    {
+      "id": 11,
+      "keys": [
+        "ui_storage_loading",
+        "@storage_warning"
+      ],
+      "effect": 2,
+      "answers": false,
+      "original_frame": [
+        108,
+        97,
+        264,
+        78
+      ],
+      "original_fragments": [
+        24,
+        21
+      ],
+      "original_japanese": "ロードしています\n記録メディアの抜き差しを行ったり\n電源を切ったりしないでください"
+    },
+    {
+      "id": 12,
+      "keys": [
+        "ui_load_selected_confirm"
+      ],
+      "effect": 1,
+      "answers": true,
+      "original_frame": [
+        116,
+        102,
+        248,
+        68
+      ],
+      "original_fragments": [
+        26,
+        24,
+        22
+      ],
+      "original_japanese": "指定のデータをロードしますか？"
+    },
+    {
+      "id": 13,
+      "keys": [
+        "ui_load_data_confirm"
+      ],
+      "effect": 1,
+      "answers": true,
+      "original_frame": [
+        139,
+        102,
+        202,
+        68
+      ],
+      "original_fragments": [
+        60,
+        69,
+        24,
+        22
+      ],
+      "original_japanese": "データをロードしますか？"
+    },
+    {
+      "id": 14,
+      "keys": [
+        "ui_load_complete"
+      ],
+      "effect": 0,
+      "answers": false,
+      "original_frame": [
+        148,
+        116,
+        184,
+        40
+      ],
+      "original_fragments": [
+        24,
+        40
+      ],
+      "original_japanese": "ロードが完了しました"
+    },
+    {
+      "id": 15,
+      "keys": [
+        "ui_no_load_data"
+      ],
+      "effect": 0,
+      "answers": false,
+      "original_frame": [
+        116,
+        116,
+        248,
+        40
+      ],
+      "original_fragments": [
+        27
+      ],
+      "original_japanese": "ロードできるデータがありません"
+    },
+    {
+      "id": 16,
+      "keys": [
+        "ui_load_corrupt"
+      ],
+      "effect": 0,
+      "answers": false,
+      "original_frame": [
+        62,
+        116,
+        356,
+        40
+      ],
+      "original_fragments": [
+        29
+      ],
+      "original_japanese": "データが壊れているためロードできませんでした"
+    },
+    {
+      "id": 17,
+      "keys": [
+        "ui_insufficient_space",
+        "ui_save_space_required"
+      ],
+      "effect": 3,
+      "answers": false,
+      "original_frame": [
+        98,
+        97,
+        284,
+        78
+      ],
+      "original_fragments": [
+        28
+      ],
+      "original_japanese": "空き容量が不足しています\nデータのセーブには記録メディアに\n800KB以上の空き容量が必要です"
+    },
+    {
+      "id": 18,
+      "keys": [
+        "ui_insufficient_space",
+        "ui_save_space_required",
+        "ui_start_game_confirm"
+      ],
+      "effect": 5,
+      "answers": true,
+      "original_frame": [
+        98,
+        72,
+        284,
+        128
+      ],
+      "original_fragments": [
+        28
+      ],
+      "original_japanese": "空き容量が不足しています\nデータのセーブには記録メディアに\n800KB以上の空き容量が必要です\nこのままゲームを始めますか？"
+    },
+    {
+      "id": 19,
+      "keys": [
+        "ui_start_game_confirm",
+        "ui_save_space_required"
+      ],
+      "effect": 4,
+      "answers": true,
+      "original_frame": [
+        98,
+        83,
+        284,
+        106
+      ],
+      "original_fragments": [
+        30
+      ],
+      "original_japanese": "このままゲームを始めますか？\nデータのセーブには記録メディアに\n800KB以上の空き容量が必要です"
+    },
+    {
+      "id": 20,
+      "keys": [
+        "ui_start_game_confirm"
+      ],
+      "effect": 1,
+      "answers": true,
+      "original_frame": [
+        124,
+        102,
+        232,
+        68
+      ],
+      "original_fragments": [
+        30
+      ],
+      "original_japanese": "このままゲームを始めますか？"
+    },
+    {
+      "id": 21,
+      "keys": [
+        "ui_cancel_data_check"
+      ],
+      "effect": 1,
+      "answers": true,
+      "original_frame": [
+        108,
+        102,
+        264,
+        68
+      ],
+      "original_fragments": [
+        47,
+        48,
+        49,
+        22
+      ],
+      "original_japanese": "データのチェックを中止しますか？"
+    },
+    {
+      "id": 22,
+      "keys": [
+        "ui_cancel_data_check",
+        "ui_save_space_required"
+      ],
+      "effect": 4,
+      "answers": true,
+      "original_frame": [
+        98,
+        83,
+        284,
+        106
+      ],
+      "original_fragments": [
+        47,
+        48,
+        49,
+        22
+      ],
+      "original_japanese": "データのチェックを中止しますか？\nデータのセーブには記録メディアに\n800KB以上の空き容量が必要です"
+    },
+    {
+      "id": 23,
+      "keys": [
+        "ui_insufficient_space",
+        "ui_save_space_required",
+        "ui_cancel_data_check"
+      ],
+      "effect": 6,
+      "answers": true,
+      "original_frame": [
+        98,
+        72,
+        284,
+        128
+      ],
+      "original_fragments": [
+        28
+      ],
+      "original_japanese": "空き容量が不足しています\nデータのセーブには記録メディアに\n800KB以上の空き容量が必要です\nデータのチェックを中止しますか？"
+    },
+    {
+      "id": 24,
+      "keys": [
+        "ui_save_progress"
+      ],
+      "effect": 1,
+      "answers": true,
+      "original_frame": [
+        103,
+        102,
+        274,
+        68
+      ],
+      "original_fragments": [
+        32,
+        33,
+        69,
+        23,
+        22
+      ],
+      "original_japanese": "ここまでのプレイをセーブしますか？"
+    },
+    {
+      "id": 25,
+      "keys": [
+        "ui_save_play_results"
+      ],
+      "effect": 1,
+      "answers": true,
+      "original_frame": [
+        123,
+        102,
+        234,
+        68
+      ],
+      "original_fragments": [
+        33,
+        34,
+        69,
+        23,
+        22
+      ],
+      "original_japanese": "プレイ結果をセーブしますか？"
+    },
+    {
+      "id": 26,
+      "keys": [
+        "ui_return_title",
+        "ui_unsaved_data"
+      ],
+      "effect": 11,
+      "answers": true,
+      "original_frame": [
+        128,
+        83,
+        224,
+        106
+      ],
+      "original_fragments": [
+        0,
+        2,
+        8
+      ],
+      "original_japanese": "タイトルに戻りますか？\nセーブされていないデータは\n失われます"
+    },
+    {
+      "id": 27,
+      "keys": [
+        "ui_create_data"
+      ],
+      "effect": 1,
+      "answers": true,
+      "original_frame": [
+        128,
+        102,
+        224,
+        68
+      ],
+      "original_fragments": [
+        53,
+        60,
+        69,
+        54
+      ],
+      "original_japanese": "新規データを作成しますか？"
+    },
+    {
+      "id": 28,
+      "keys": [
+        "ui_create_data",
+        "ui_existing_overwrite_warning"
+      ],
+      "effect": 12,
+      "answers": true,
+      "original_frame": [
+        126,
+        83,
+        228,
+        106
+      ],
+      "original_fragments": [
+        53,
+        60,
+        69,
+        54
+      ],
+      "original_japanese": "新規データを作成しますか？\n既にデータが存在する場合は\n上書きされます"
+    },
+    {
+      "id": 29,
+      "keys": [
+        "ui_replace_data"
+      ],
+      "effect": 1,
+      "answers": true,
+      "original_frame": [
+        71,
+        102,
+        338,
+        68
+      ],
+      "original_fragments": [
+        66,
+        60,
+        67,
+        53,
+        41,
+        54
+      ],
+      "original_japanese": "現在のデータを削除し新規に作成しますか？"
+    },
+    {
+      "id": 30,
+      "keys": [
+        "ui_restarting_data_check",
+        "@storage_warning"
+      ],
+      "effect": 2,
+      "answers": false,
+      "original_frame": [
+        69,
+        97,
+        342,
+        78
+      ],
+      "original_fragments": [
+        59,
+        60,
+        20,
+        21
+      ],
+      "original_japanese": "ゲームをやりなおしデータをチェックしています\n記録メディアの抜き差しを行ったり\n電源を切ったりしないでください"
+    },
+    {
+      "id": 31,
+      "keys": [
+        "ui_install_confirm",
+        "ui_install_space_required"
+      ],
+      "effect": 7,
+      "answers": true,
+      "original_frame": [
+        95,
+        75,
+        290,
+        122
+      ],
+      "original_fragments": [
+        61,
+        69,
+        62,
+        22
+      ],
+      "original_japanese": "ゲームデータをインストールしますか？\nゲームデータのインストールには\n記録メディアに73MB以上の\n空き容量が必要です"
+    },
+    {
+      "id": 32,
+      "keys": [
+        "ui_installing",
+        "@storage_warning"
+      ],
+      "effect": 10,
+      "answers": false,
+      "original_frame": [
+        108,
+        97,
+        264,
+        78
+      ],
+      "original_fragments": [
+        62,
+        21
+      ],
+      "original_japanese": "インストールしています\n記録メディアの抜き差しを行ったり\n電源を切ったりしないでください"
+    },
+    {
+      "id": 33,
+      "keys": [
+        "ui_install_complete"
+      ],
+      "effect": 0,
+      "answers": false,
+      "original_frame": [
+        131,
+        116,
+        218,
+        40
+      ],
+      "original_fragments": [
+        62,
+        40
+      ],
+      "original_japanese": "インストールが完了しました"
+    },
+    {
+      "id": 34,
+      "keys": [
+        "ui_insufficient_space",
+        "ui_install_space_required"
+      ],
+      "effect": 8,
+      "answers": false,
+      "original_frame": [
+        113,
+        89,
+        254,
+        94
+      ],
+      "original_fragments": [
+        28
+      ],
+      "original_japanese": "空き容量が不足しています\nゲームデータのインストールには\n記録メディアに73MB以上の\n空き容量が必要です"
+    },
+    {
+      "id": 35,
+      "keys": [
+        "ui_reinstall_confirm"
+      ],
+      "effect": 9,
+      "answers": true,
+      "original_frame": [
+        125,
+        83,
+        230,
+        106
+      ],
+      "original_fragments": [
+        64,
+        62,
+        65
+      ],
+      "original_japanese": "既にインストール済みです\n現在のゲームデータを削除し再度\nインストールしますか？"
+    },
+    {
+      "id": 36,
+      "keys": [
+        "ui_cancel_install"
+      ],
+      "effect": 1,
+      "answers": true,
+      "original_frame": [
+        124,
+        102,
+        232,
+        68
+      ],
+      "original_fragments": [
+        62,
+        69,
+        49,
+        22
+      ],
+      "original_japanese": "インストールを中止しますか？"
+    },
+    {
+      "id": 37,
+      "keys": [
+        "ui_quicksave_done"
+      ],
+      "effect": 0,
+      "answers": false,
+      "original_frame": [
+        148,
+        116,
+        184,
+        40
+      ],
+      "original_fragments": [
+        10,
+        23,
+        11
+      ],
+      "original_japanese": "クイックセーブしました"
+    },
+    {
+      "id": 38,
+      "keys": [
+        "ui_quickload_confirm"
+      ],
+      "effect": 1,
+      "answers": true,
+      "original_frame": [
+        124,
+        102,
+        232,
+        68
+      ],
+      "original_fragments": [
+        10,
+        24,
+        12,
+        8
+      ],
+      "original_japanese": "クイックロードを行いますか？"
+    },
+    {
+      "id": 39,
+      "keys": [
+        "ui_skip_prologue"
+      ],
+      "effect": 1,
+      "answers": true,
+      "original_frame": [
+        114,
+        102,
+        252,
+        68
+      ],
+      "original_fragments": [
+        70,
+        71
+      ],
+      "original_japanese": "プロローグをスキップしますか？"
+    },
+    {
+      "id": 40,
+      "keys": [
+        "ui_character_unlocked"
+      ],
+      "effect": 0,
+      "answers": false,
+      "original_frame": [
+        112,
+        116,
+        256,
+        40
+      ],
+      "original_fragments": [
+        72,
+        81
+      ],
+      "character": 0,
+      "original_japanese": "吉井明久が使用可能になりました"
+    },
+    {
+      "id": 41,
+      "keys": [
+        "ui_character_unlocked"
+      ],
+      "effect": 0,
+      "answers": false,
+      "original_frame": [
+        112,
+        116,
+        256,
+        40
+      ],
+      "original_fragments": [
+        73,
+        81
+      ],
+      "character": 1,
+      "original_japanese": "姫路瑞希が使用可能になりました"
+    },
+    {
+      "id": 42,
+      "keys": [
+        "ui_character_unlocked"
+      ],
+      "effect": 0,
+      "answers": false,
+      "original_frame": [
+        112,
+        116,
+        256,
+        40
+      ],
+      "original_fragments": [
+        74,
+        81
+      ],
+      "character": 2,
+      "original_japanese": "島田美波が使用可能になりました"
+    },
+    {
+      "id": 43,
+      "keys": [
+        "ui_character_unlocked"
+      ],
+      "effect": 0,
+      "answers": false,
+      "original_frame": [
+        112,
+        116,
+        256,
+        40
+      ],
+      "original_fragments": [
+        75,
+        81
+      ],
+      "character": 3,
+      "original_japanese": "坂本雄二が使用可能になりました"
+    },
+    {
+      "id": 44,
+      "keys": [
+        "ui_character_unlocked"
+      ],
+      "effect": 0,
+      "answers": false,
+      "original_frame": [
+        112,
+        116,
+        256,
+        40
+      ],
+      "original_fragments": [
+        76,
+        81
+      ],
+      "character": 4,
+      "original_japanese": "木下秀吉が使用可能になりました"
+    },
+    {
+      "id": 45,
+      "keys": [
+        "ui_character_unlocked"
+      ],
+      "effect": 0,
+      "answers": false,
+      "original_frame": [
+        112,
+        116,
+        256,
+        40
+      ],
+      "original_fragments": [
+        77,
+        81
+      ],
+      "character": 5,
+      "original_japanese": "土屋康太が使用可能になりました"
+    },
+    {
+      "id": 46,
+      "keys": [
+        "ui_character_unlocked"
+      ],
+      "effect": 0,
+      "answers": false,
+      "original_frame": [
+        112,
+        116,
+        256,
+        40
+      ],
+      "original_fragments": [
+        78,
+        81
+      ],
+      "character": 6,
+      "original_japanese": "霧島翔子が使用可能になりました"
+    },
+    {
+      "id": 47,
+      "keys": [
+        "ui_character_unlocked"
+      ],
+      "effect": 0,
+      "answers": false,
+      "original_frame": [
+        112,
+        116,
+        256,
+        40
+      ],
+      "original_fragments": [
+        79,
+        81
+      ],
+      "character": 7,
+      "original_japanese": "木下優子が使用可能になりました"
+    },
+    {
+      "id": 48,
+      "keys": [
+        "ui_character_unlocked"
+      ],
+      "effect": 0,
+      "answers": false,
+      "original_frame": [
+        112,
+        116,
+        256,
+        40
+      ],
+      "original_fragments": [
+        80,
+        81
+      ],
+      "character": 8,
+      "original_japanese": "清水美春が使用可能になりました"
+    },
+    {
+      "id": 49,
+      "keys": [
+        "ui_restart_confirm"
+      ],
+      "effect": 1,
+      "answers": true,
+      "original_frame": [
+        134,
+        102,
+        212,
+        68
+      ],
+      "original_fragments": [
+        82
+      ],
+      "original_japanese": "ゲームをやりなおしますか？"
+    }
+  ]
+}

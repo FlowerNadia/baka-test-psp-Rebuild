@@ -1,0 +1,1 @@
+s32 handle_manager_work_size(s32 a,s32 b){s32 x,y; x=a+7;x+=((u32)(x>>31)>>29);x=__builtin_allegrex_ins(x,0,0,3);y=b+7;y+=((u32)(y>>31)>>29);y=__builtin_allegrex_ins(y,0,0,3);return x*b+y+112;}

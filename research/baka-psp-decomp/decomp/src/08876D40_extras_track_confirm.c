@@ -1,0 +1,1 @@
+typedef struct {u8 pad[0x2e];u16 index;} Sub;extern u8 extras_menu_state[];extern u16 track_slot_values[];extern s32 sound_play_rotating_effect(s32);s32 extras_track_confirm(void){Sub *p=(Sub*)(extras_menu_state+0x154);if(track_slot_values[p->index]<10){sound_play_rotating_effect(0);return -1;}sound_play_rotating_effect(3);return 0;}

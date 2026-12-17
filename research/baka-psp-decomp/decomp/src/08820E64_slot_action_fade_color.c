@@ -1,0 +1,2 @@
+extern u8 D_00FFFFFF;
+u32 slot_action_fade_color(s32 a,s32 b,s32 scale,u32 color){s32 x=a&255;s32 y=b&255;scale&=65535;if(x>=y){scale=(((color&0xff000000U)>>24)*(255-scale*(x-y))/255U)&65535;if(scale>=256)scale=0;color=(scale<<24)|(color&(u32)&D_00FFFFFF);}return color;}

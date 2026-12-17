@@ -1,0 +1,6 @@
+typedef struct {f32 x,y,z,w;} V4;typedef struct {f32 m0,m1,m2,m3,m4,m5,m6,m7,m8,m9,m10,m11,m12,m13,m14,m15;} M4;extern f32 D_08956E88,D_08956EAC;
+M4 *gmo_mat4_from_quaternion(M4*a,const V4*q){f32 y=q->y,x=q->x,z=q->z;f32 y2=y+y,x2=x+x,z2=z+z;f32 yy=y2*y,w2=q->w+q->w,wx=w2*x,wy=w2*y,yz=y2*z,zx=z2*x;f32 one=D_08956E88,xx1=one-x2*x,zz=z2*z,xy=x2*y,wz=w2*z;f32 r0=(one-yy)-zz,r1=xy+wz,r2=zx-wy,r4=xy-wz,r5=xx1-zz,r6=yz+wx,r8=zx+wy,r9=yz-wx,r10=xx1-yy;a->m0=r0;a->m1=r1;a->m2=r2;a->m4=r4;a->m5=r5;a->m6=r6;a->m8=r8;a->m9=r9;a->m10=r10;a->m15=one;a->m3=0;a->m7=0;a->m11=0;a->m12=0;a->m13=0;a->m14=0;return a;}
+V4 *gmo_compose_uv_transforms(V4*a,const V4*b,const V4*c){f32 z=b->z,w=b->w;f32 x=z*c->x+b->x,y=w*c->y+b->y,zz=z*c->z,ww=w*c->w;a->x=x;a->y=y;a->z=zz;a->w=ww;return a;}
+u32 *gmo_modulate_rgba8(u32*a,const u32*b,const u32*c){u32 v=*c,u=*b;*a=(((u>>24)*(v>>24)/255)<<24)|(((((u>>16)&255)*((v>>16)&255))/255)<<16)|(((((u>>8)&255)*((v>>8)&255))/255)<<8)|((u&255)*(v&255)/255);return a;}
+extern void *libc_copy_bytes(void*,const void*,u32);
+f32 *gmo_lerp_float_array(f32*a,const f32*b,const f32*c,s32 n,f32 t){f32*d;if(t>=D_08956EAC)libc_copy_bytes(a,c,n*4);else if(t<=0.0f)libc_copy_bytes(a,b,n*4);else{d=a;if(n>0)do{f32 x=*b++;f32 y=*c++;*d++=(y-x)*t+x;}while(--n);}return a;}

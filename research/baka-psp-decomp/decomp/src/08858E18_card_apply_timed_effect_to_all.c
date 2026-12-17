@@ -1,0 +1,4 @@
+extern void *board_get_turn_info(void);
+extern s32 board_player_set_timed_effect(s32,s32,s32),items_get_or_default(void*,s32),board_players_count_active(void*),board_players_next_active(void*,s32);
+extern s32 board_player_table;
+void card_apply_timed_effect_to_all(s32 unused,s32 a,s32 b){s32 x=0; s32 y=b&255; x=a&255; {s32 k=255,i=0;while(i<board_players_count_active(&board_player_table)){k=board_players_next_active(&board_player_table,k);if(k==*((u8*)board_get_turn_info()+2)){board_player_set_timed_effect(items_get_or_default(&board_player_table,k),x,(y+1)&255);}else{board_player_set_timed_effect(items_get_or_default(&board_player_table,k),x,y);}i++;}}}

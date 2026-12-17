@@ -1,5 +1,5 @@
 [0000]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
 Hey, Principal!
 
@@ -7,60 +7,57 @@ Hey, Principal!
 [0001]
 Yuuji Sakamoto
 **********
-Yo old hag!, we're coming in.
+Yo, hope you don't mind us coming in.
 
 --------------------
 [0002]
 Kaoru Toudou
 **********
-These damn kids.
-Have I not told you to wait for 
-permission to enter my office?
+These damn kids...
+Is it really that hard to ask before
+barging into someone else's office?
 
 --------------------
 [0003]
 Kaoru Toudou
 **********
-Hm? Looks like it's not you and Yoshii.
-Why have you idiots come to in my office?
-I assume this is about the prize, right?
-
+Hm? Looks like it's not just Yoshii and
+Sakamoto today. I take it the lot of you
+idiots are here to talk about the prize?
 
 --------------------
 [0004]
 Yuuji Sakamoto
 **********
-You know it already. 
-Let's make this quick, then.
-Can you really give us anything we want?
-
+You got it. Let me just cut to the chase,
+then. Can you really give us anything
+we want?
 
 --------------------
 [0005]
 Kaoru Toudou
 **********
-As long as it's within the school's means.
+As long as it's within reason, yes.
 
 --------------------
 [0006]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
 Is there anything that's off limits?
 If I wanted to, say, remove my status
 as a probationary student...
 
-
 --------------------
 [0007]
 Kaoru Toudou
 **********
-That would be impossible. That is
-punishment for you being a colossal idiot
-I can't just revoke it at a given moment.
+Absolutely not. That's your punishment
+for being such a massive idiot. It's not
+something I can just go and change.
 
 --------------------
 [0008]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
 But...!
 
@@ -68,21 +65,19 @@ But...!
 [0009]
 Kaoru Toudou
 **********
-There's nothing you can say, impossible
-is impossible. Now, I'm a busy woman. 
-If that all, then leave quickly.
-
-
+No matter what you say, impossible is
+impossible. I'm a busy woman, so if
+that was all, you can see yourselves out.
 
 --------------------
 [0010]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
-Wa-Wait a second!
+H-Hold on!
 
 --------------------
 [0011]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
 Could I at least get something so that
 I won't get hurt when my avatar takes
@@ -92,35 +87,32 @@ damage? I'd be fine with just that!
 [0012]
 Kaoru Toudou
 **********
-Hmm... That's a good idea from you. That,
-I am willing to consider, but I doubt
-an idiot like you could actually win
-
+Hm... Now there's an idea. That, I
+could allow. Be that as it may, I doubt
+an idiot like you could actually win.
 
 --------------------
 [0013]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
-I may be an idiot, but there's strength
-in numbers!
-Isn't that right, guys?
-
+I may be an idiot, but it's not just me!
+You guys are with me, right?
 
 --------------------
 [0014]
 Yuuji Sakamoto
 **********
-we're out.
+Nah, we're out.
 
 --------------------
 [0015]
 Kouta Tsuchiya
 **********
-... Mmhm. (affirmation)
+Later.
 
 --------------------
 [0016]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
 Wait, where are you going?!
 
@@ -132,7 +124,7 @@ We don't have any reason to help you.
 
 --------------------
 [0018]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
 What? Why not?!
 
@@ -140,81 +132,76 @@ What? Why not?!
 [0019]
 Yuuji Sakamoto
 **********
-You're not the only one 
-who wants the reward.
+You're not the only one who wants the
+reward.
 
 --------------------
 [0020]
 Yuuji Sakamoto
 **********
-Besides, no matter what you change about 
-your avatar, it won't change the fact
-that you're an idiot.
-
+Besides, no matter what you do to your
+avatar, it won't make you any less
+useless in a Summoner Test War.
 
 --------------------
 [0021]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
-That's not true! If I didn't get hurt
-every time my avatar was damaged,I could
-totally do 10, No, even 100 times better!
-
+That's not true! If I didn't get hurt every
+time my avatar was damaged, I could
+totally do 10... no, 100 times better!
 
 --------------------
 [0022]
 Yuuji Sakamoto
 **********
-Does anyone here actually believe 
-what Akihisa's saying?
+Does anyone here actually believe that?
 
 --------------------
 [0023]
 Minami Shimada
 **********
-Imposible.
+No way.
 
 --------------------
 [0024]
 Kouta Tsuchiya
 **********
-...I am afraid not.
+Afraid not.
 
 --------------------
 [0025]
 Hideyoshi Kinoshita
 **********
-Same
+Ditto.
 
 --------------------
 [0026]
 Mizuki Himeji
 **********
-Akihisa... Sorry
+Sorry, Akihisa...
 
 --------------------
 [0027]
 Yuuji Sakamoto
 **********
 There you go. Your idea? Rejected.
-But don't worry, I am not heartless.
-You can have some advice as parting gift.
-
+But don't worry, I'm not heartless. I'll
+give this advice as your parting gift:
 
 --------------------
 [0028]
 Yuuji Sakamoto
 **********
-If you dare to get in my way,
-I'll pry off your fingernails 
-one by one.
+Get in my way, and maybe I'll
+remove your fingernails with a
+pair of wire cutters...
 
 --------------------
 [0029]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
-That's no parting gift! 
-That's a threat!
+That's not advice! That's a threat!
 
 --------------------
 [0030]
@@ -224,7 +211,6 @@ If you understand what's best
 for you, you'll drop out now.
 See ya.
 
-
 --------------------
 [0031]
 Mizuki Himeji
@@ -232,27 +218,26 @@ Mizuki Himeji
 I'm sorry, Akihisa, but there's
 something I really want...
 
-
 --------------------
 [0032]
 Minami Shimada
 **********
-Aki, the most you can do is just try your
-best. But if you get in my way... Werde 
-ich dich foltern. (i'll torture you) 
+Aki, the most you can do is to just try
+your best. But if you get in my way...
+Werde ich dich foltern.
 
 --------------------
 [0033]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
-What is that? German? 
-What's does it mean?
+What was that, German?
+What did she say?
 
 --------------------
 [0034]
 Kouta Tsuchiya
 **********
-... Torture.
+She's going to torture you.
 
 --------------------
 [0035]
@@ -262,30 +247,28 @@ That's right!
 
 --------------------
 [0036]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
-Kouta, how did you know that?
-
+How did you know that?
 
 --------------------
 [0037]
 Kouta Tsuchiya
 **********
-It's common knowledge. 
-Take that as my parting gift.
+It's common sense. Take that as my
+parting gift.
 
 --------------------
 [0038]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
-I don't need your common sense, or your
-gifts, I need help!This isn't funny, guys
-I don't want to go it aloooooooone!
-
+I don't need your common sense and
+parting gifts, I need help! This isn't
+funny, guys! Don't leave me all alone!
 
 --------------------
 [0039]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
 They're all gone...
 
@@ -293,13 +276,13 @@ They're all gone...
 [0040]
 Kaoru Toudou
 **********
-It's common for people's interests to 
-clash in situations like this.
-Just do the best you can for yourself.
+It's common for people's interests to
+clash in situations like this. Just do
+the best you can for yourself.
 
 --------------------
 [0041]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
 Oh well. I guess they would look after
 themselves when there's a prize on the
@@ -307,7 +290,7 @@ line. Besides, I'm sure I can win!
 
 --------------------
 [0042]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
 Alright, no point in losing hope now!
 No matter what happens, I'll definitely

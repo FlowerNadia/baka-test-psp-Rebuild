@@ -1,0 +1,1 @@
+s32 cri_io_start_write(s32*a,s32 b,s64 c,s64 d,s32 e,s64 f){s32(*cb)(s32,s64,s64,s32,s64)=(void*)a[10];s32 r=-1;if(cb)r=cb(b,c,d,e,f);return r;}

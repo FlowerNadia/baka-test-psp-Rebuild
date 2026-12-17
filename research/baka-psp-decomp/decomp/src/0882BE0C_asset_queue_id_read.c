@@ -1,0 +1,4 @@
+typedef struct {s32 sources[15];s32 requests[4];struct{s16 source,index;} entries[4];s32 count;u8 pad[12];} Queue;
+extern Queue asset_io_manager;extern s64 D_0893B738;
+extern s32 cri_binder_get_size_by_id(s32,s32,s64*),cri_loader_load_id(s32,s32,s32,s64,s64,s32,u64);
+s32 asset_queue_id_read(s32 a,s32 b,u32 c,s32 d){s64 length;s32 *p;s32 index;if(asset_io_manager.count<4){p=&asset_io_manager.sources[a];index=d&65535;if(cri_binder_get_size_by_id(*p,index,&length)==0&&length>=D_0893B738&&cri_loader_load_id(asset_io_manager.requests[asset_io_manager.count],*p,index,D_0893B738,length,b,(u64)c)==0){asset_io_manager.entries[asset_io_manager.count].source=a;asset_io_manager.entries[asset_io_manager.count].index=d;asset_io_manager.count++;return 1;}}return 0;}

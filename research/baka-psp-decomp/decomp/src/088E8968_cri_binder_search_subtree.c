@@ -1,0 +1,1 @@
+extern s32 cri_binder_lookup_in_node(void*,void*);extern s32 cri_binder_search_forest(void*,void*);s32 cri_binder_search_subtree(void*a,void*b){s32 r=cri_binder_lookup_in_node(a,b);if(r)return r;return cri_binder_search_forest(*(void**)((u8*)a+8),b);}

@@ -1,0 +1,1 @@
+extern const u8 board_tile_level_caps[];extern u8 *board_tile_at(u8);void board_set_tile_level(u8 a,u8 b,u8 c){if(b<4){const u8*p=&board_tile_level_caps[b];if(*p<c)board_tile_at(a)[b+12]=*p;else board_tile_at(a)[b+12]=c;}}

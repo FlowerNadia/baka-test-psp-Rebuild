@@ -1,0 +1,2 @@
+void sprite_set_active_resource(s32);void texture_bind_with_offsets(void*,s32,s32);void sprite_draw_tile_at(s32,s32,s16,s16,s32,s32);typedef struct{u8 pad[0x170];u8*p;} Globals;extern Globals sprite_resource_table;
+void extras_ending_draw_title_row(u8 a,u8 b,s16 x,s16 y,s32 z){s32 i,t;if(a<6&&b<11){sprite_set_active_resource(23);texture_bind_with_offsets(sprite_resource_table.p+12,0,0);x--;y--;t=a*0x120000;for(i=0;i<12;i++){sprite_draw_tile_at(0,t,x,y,65535,z);t+=18;x+=16;}}}

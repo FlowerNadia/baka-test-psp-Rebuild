@@ -1,0 +1,6 @@
+extern void aixp_enter_noop(void),aixp_leave_noop(void),aixp_lock(void),aixp_unlock(void),aixp_report_error(char*),aixp_stop_impl(void*),aix_demux_set_input_sj(void*,void*),aixp_destroy_impl(void*);
+extern void *sjmem_create(void*,s32);
+extern char D_0894E94C[],D_0894E974[],D_0894E9C4[],D_0894E9EC[];
+extern s8 aixp_players[];
+typedef struct{ s8 x;volatile s8 state;char p2[6];void*stream;char pc[0x88];void*data;char p98[0x11f];volatile s8 flag;char p1b8[0x2c];volatile s32 mode;char p1e8[0x90];volatile s32 a,b;char p280[12];volatile s32 c;} CObj;
+void aixp_start_sj(CObj*p,void*q){aixp_enter_noop();if((p==0)|(q==0))aixp_report_error(D_0894E94C);else{aixp_stop_impl(p);aixp_lock();p->data=q;aix_demux_set_input_sj(p->stream,q);p->state=1;p->mode=3;p->a=0;p->b=0;p->c=0;p->flag=0;aixp_unlock();}aixp_leave_noop();}void aixp_start_memory(CObj*p,void*q,s32 n){aixp_enter_noop();if((p==0)|(q==0))aixp_report_error(D_0894E974);else{void*r;aixp_stop_impl(p);aixp_lock();r=sjmem_create(q,n);p->data=r;aix_demux_set_input_sj(p->stream,r);p->state=1;p->mode=2;p->a=0;p->c=0;p->b=0;p->flag=0;aixp_unlock();}aixp_leave_noop();}static s32 track(s32*p,s32 n){s32 r=0;if(n>=32)aixp_report_error(D_0894E9EC);else r=p[n+4];return r;} s32 aixp_get_track_handle(s32*p,s32 n){s32 r=0;aixp_enter_noop();if(!p)aixp_report_error(D_0894E9C4);else r=track(p,n);aixp_leave_noop();return r;}

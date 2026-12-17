@@ -1,0 +1,3 @@
+typedef struct{u8 pad[12];s32 e;s16 b,c,d;} Params;extern Params D_08958B08;
+extern s32 blc_entry_busy(s32);extern void blc_entry_bind_texture(s32),draw_textured_tile(void*,void*,s32,s32);
+void blc_entry_draw_at(s32 a,s32 b,s32 c,s32 d,s32 e,s32 f,s32 g){s32 i=a&65535;s16 bb=b,cc=c;u8 x=f,y=g;if(!blc_entry_busy(i)){blc_entry_bind_texture(i);D_08958B08.b=bb;D_08958B08.c=cc;D_08958B08.d=d;D_08958B08.e=e;draw_textured_tile((u8*)&D_08958B08+8,&D_08958B08,x&255,y&255);}}

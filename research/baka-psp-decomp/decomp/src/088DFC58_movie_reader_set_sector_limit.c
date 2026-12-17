@@ -1,0 +1,1 @@
+extern void adxstmf_set_max_read_sectors(s32);s32 movie_reader_set_sector_limit(s32 a){if(__builtin_expect(a!=0,1))adxstmf_set_max_read_sectors(a);return 0;}

@@ -1,0 +1,1 @@
+typedef struct Node {struct Node*next;} Node; void cri_job_list_push_front(Node**head,Node*n){n->next=*head;*head=n;}

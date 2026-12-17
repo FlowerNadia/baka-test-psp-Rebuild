@@ -1,0 +1,4 @@
+typedef struct{s32 type,value;u8 has,flag;u16 pad;u32 other; s8 tag;u8 pad2[7];u64 data;} Rec;
+extern s32 cri_utf_read_string_ref(void*,u8*);extern void cri_utf_decode_value(void*,u8*,s32,void*);extern s32 cri_utf_type_size(s32);
+static inline u8 mask(s32 v){return v&1;}
+s32 cri_utf_parse_column(void*ctx,u8*src,Rec*out){u8*p=src+1;u8 bits=*src;u32 has=bits>>5;out->type=bits&15;out->has=mask(has);if(__builtin_allegrex_ext(bits,4,1)){out->value=cri_utf_read_string_ref(ctx,p);p+=cri_utf_type_size(10);}else out->value=0;if(has&1){cri_utf_decode_value(ctx,p,out->type,&out->tag);p+=cri_utf_type_size(out->type);}else{out->tag=-1;out->data=0;}if(__builtin_allegrex_ext(bits,6,1))out->flag=1;else out->flag=0;return p-src;}

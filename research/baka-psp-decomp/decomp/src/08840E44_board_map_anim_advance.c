@@ -1,0 +1,2 @@
+typedef struct {s8 active;u8 enabled,id;s8 flag;u8 frame,tick;} Anim;typedef struct{u32 value,time;}Frame;typedef struct{Frame f[8];u32 pad;u16 count,loop;}AnimDef;extern AnimDef*exam_subject_record(u8);
+void board_map_anim_advance(Anim*a){AnimDef*d=exam_subject_record(a->id);s32 f,t;if(d->count>=8)a->frame=0;t=a->tick+1;if((u32)(a->tick=t)>=d->f[f=a->frame].time){a->tick=0;if((a->frame=f+1)>=d->count)a->frame=d->loop;}}

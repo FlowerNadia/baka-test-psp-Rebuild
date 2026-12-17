@@ -1,0 +1,2 @@
+typedef struct{s32 x[16];}Slot;extern Slot audio_mixer_voices[];
+s32 audio_set_voice_volume_q12(u32 i,u32 a,u32 b){Slot*p;if(i>=8)return 0x80440005;if(a>=0x1001)return 0x8044000a;if(b>=0x1001)return 0x8044000a;p=&audio_mixer_voices[i];p->x[2]=a;p->x[3]=b;return 0;}

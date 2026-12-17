@@ -1,9 +1,7 @@
 [0000]
 Minami Shimada
 **********
-My first opponents are Kirishima 
-and the twins?
-
+My first opponents are Kirishima and the twins?
 
 --------------------
 [0001]
@@ -16,13 +14,13 @@ Victory will be mine.
 [0002]
 Minami Shimada
 **********
-What about the Kinoshita sisters?
+What about you and your sister, Yuuko?
 
 --------------------
 [0003]
 Hideyoshi Kinoshita
 **********
-I'm a boy, It's sister and brother..
+I'm a boy, dammit.
 I may be with her, but there's
 something I want for myself.
 
@@ -45,7 +43,7 @@ It's important to me.
 Hideyoshi Kinoshita
 **********
 Why are you so embarrassed?
-You can just tell them about your book
+You can just tell them about the book you want.
 I'm sure they'll understand.
 
 --------------------
@@ -58,30 +56,30 @@ A book?
 [0008]
 Hideyoshi Kinoshita
 **********
-The kinds of books that sis 
-is always reading, between men--
+It's one of those books she's always reading about
+with men who--
 
 --------------------
 [0009]
 Yuuko Kinoshita
 **********
-Stop!?
-Hideyoshi, youuuuuuuu,
-Are saying weird stuffs!?
+Stop?!
+Hideyoshi's aaaaaalways saying
+the stupidest things!
 
 --------------------
 [0010]
 Hideyoshi Kinoshita
 **********
 What's weird is how you're always--
-Stop, stop! If you twist my joint that
+Stop, stop, stop! If you twist my joint that
 way it's going to breaaaaaaaaaaaaaaaaak?!
 
 --------------------
 [0011]
 Minami Shimada
 **********
-I have no idea what's going on.
+I don't get what's going on.
 Let's just get this over with.
 
 --------------------

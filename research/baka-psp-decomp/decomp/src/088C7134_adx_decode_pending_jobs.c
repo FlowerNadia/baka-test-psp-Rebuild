@@ -1,0 +1,3 @@
+typedef struct {s32 state; char pad[56];} CSlot;
+extern CSlot adx_decode_jobs[16]; extern void adx_decode_job_execute(CSlot*);
+void adx_decode_pending_jobs(void){s32 i;CSlot*p;s32 one;i=0;p=adx_decode_jobs;one=1;again:{{CSlot*q=p+0;if(q->state==one)adx_decode_job_execute(q);}{CSlot*q=p+1;if(q->state==one)adx_decode_job_execute(q);}{CSlot*q=p+2;if(q->state==one)adx_decode_job_execute(q);}{CSlot*q=p+3;if(q->state==one)adx_decode_job_execute(q);}{CSlot*q=p+4;if(q->state==one)adx_decode_job_execute(q);}{CSlot*q=p+5;if(q->state==one)adx_decode_job_execute(q);}{CSlot*q=p+6;if(q->state==one)adx_decode_job_execute(q);}{CSlot*q=p+7;if(q->state==one)adx_decode_job_execute(q);}}i+=8;p+=8;if(i<16)goto again;}

@@ -1,0 +1,2 @@
+extern s32 board_cpu_mean_property_price(void);extern u8*board_get_turn_info(void);extern s32 board_player_sum_tile_levels(s32*);
+s32 board_cpu_use_landing_search(s32*p){s32 a=*p;if(a>=board_cpu_mean_property_price()*2){s32 b=*p;if(b<board_cpu_mean_property_price()*8){u8 c=board_get_turn_info()[4];if(c-board_player_sum_tile_levels(p)>=6){u8 d=board_get_turn_info()[5];if(d-board_get_turn_info()[3]<6)return 1;}else return 1;}else return 1;}return 0;}

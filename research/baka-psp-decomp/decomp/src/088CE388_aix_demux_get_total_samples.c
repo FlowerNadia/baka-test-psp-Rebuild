@@ -1,0 +1,2 @@
+typedef struct{u8 pad[0x210];s32 n;u32 unk;s32*p;}Sub;
+s32 aix_demux_get_total_samples(void *a){s32 sum=0,i=0; s32 outer=*(s32*)((u8*)a+0x2B0);Sub*s=(Sub*)((u8*)a+0xA0);if(outer>0){do{sum+=s->p[i*4+2];i++;}while(i<s->n);}return sum;}

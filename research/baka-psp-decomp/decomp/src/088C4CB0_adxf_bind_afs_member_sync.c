@@ -1,0 +1,4 @@
+typedef struct{u8 p[4];void*handle;s32 pad,n,pos;u8 pad2[24];s32 y,x;} AD;
+extern s32 adxf_resolve_member_info(s32,s32,s32,s32*,s32*,s32*,s32*),adxf_partition_path_ptr(s32),adxstmf_get_state(void*);
+extern void adxstmf_open_range_sync(void*,s32,s32,s32,s64),adxstmf_close_sync(void*);
+s32 adxf_bind_afs_member_sync(AD*p,s32 a,s32 b){s32 v[4],r;if(adxf_resolve_member_info(a,b,0,&v[0],&v[1],&v[2],&v[3])>=0){s32 y=v[1],x=v[0],t;p->pos=0;p->y=y;p->x=x;t=adxf_partition_path_ptr(a);p->n=v[2];adxstmf_open_range_sync(p->handle,t,x,y,(s64)v[3]);if(adxstmf_get_state(p->handle)==4){adxstmf_close_sync(p->handle);r=-1;}else r=0;}else r=-3;return r;}

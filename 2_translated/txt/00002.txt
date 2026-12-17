@@ -1,95 +1,93 @@
 [0000]
 Miharu Shimizu
 **********
-I did it! I got matched up against
-the idiots in class F!
-It'll be a breeze to win this!
+Nice! I'm playing against those Class F
+idiots! This'll be a breeze!
 
 --------------------
 [0001]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
-Damn. That's Miharu from D Class
-Fighting her directly is not a 
-good idea for me...
+Damn... That's Miharu from Class D.
+This doesn't look good for me...
 
 --------------------
 [0002]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
-But Kouta and Himeji 
-are here too.
-We might actually win!
+But Kouta and Himeji are here, too.
+I might actually have a shot!
 
 --------------------
 [0003]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
-I know what you guys said back 
-there,buuut... We'll be working
-together out here, right?!
+I know what you guys said back there,
+but... We'll be working together out
+there, right? Right?!
 
 --------------------
 [0004]
 Kouta Tsuchiya
 **********
-……………………
+......
 
 --------------------
 [0005]
 Mizuki Himeji
 **********
-U-Um... I-I'm sorry.
-Let's fight fair and square.
+S-Sorry, Akihisa...
+Let's have a fair fight!
 
 --------------------
 [0006]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
-Let's not say that, we should cooperate!
+Making an alliance should be obvious.
 I guess I can't count on their help...
-Why is the world of this game so cruel?!
+Gah, why is this game so unfair?!
 
 --------------------
 [0007]
 Kouta Tsuchiya
 **********
 Because when you're single and lonely,
-like 45yo Ms. Funakoshi, life is unfair.
+like Ms. Funakoshi, life is unfair.
 Maybe you two can comfort each other.
 
 --------------------
 [0008]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
-Huh?! Where's a locker?!
-I need to hide myself!
+Are you crazy?! Where's the nearest
+locker? I need to hide!
 
 --------------------
 [0009]
 Miharu Shimizu
 **********
-What? 
-But Funakoshi sensei isn't here?
+What are you talking about?
+Ms. Funakoshi isn't even here.
 
 --------------------
 [0010]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
-You tricked me! 
-Damn you, Kouta! You coward!
+You tricked me! Damn you, Kouta!
+You coward!
 
 --------------------
 [0011]
 Kouta Tsuchiya
 **********
-... The world of this game is ruthless.
+All's fair in love and war.
 
 --------------------
 [0012]
 Miharu Shimizu
 **********
-You got that right!
-No way am I going down without a fight!
+You've got that right!
+No way am I going down without a
+fight!
 
 --------------------

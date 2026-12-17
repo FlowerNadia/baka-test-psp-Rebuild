@@ -1,0 +1,4 @@
+typedef struct {s32 x[9];s32 max,min; s32 p[2];s32 rate,other;} AudioCfg;
+extern s32 rcv_default_sample_rate;extern char D_0894F1C4[];
+extern void rcv_set_input_rate(AudioCfg*,s32),rcv_set_output_rate(AudioCfg*,s32),rcv_set_max_output_samples(AudioCfg*,s32),rcv_set_min_output_samples(AudioCfg*,s32),rcv_report_error(char*);
+void rcv_apply_config_defaults(AudioCfg*p){if(p->rate>0){if(p->other<=0)rcv_set_output_rate(p,p->rate);}else if(p->other>0){rcv_set_input_rate(p,p->other);}else{rcv_set_input_rate(p,rcv_default_sample_rate);rcv_set_output_rate(p,rcv_default_sample_rate);}if(p->max<=0)rcv_set_max_output_samples(p,0x7fffffff);if(p->min<0)rcv_set_min_output_samples(p,0);if(p->max<p->min)rcv_report_error(D_0894F1C4);}

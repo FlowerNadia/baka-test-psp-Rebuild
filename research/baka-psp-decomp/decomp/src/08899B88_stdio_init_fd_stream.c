@@ -1,0 +1,5 @@
+extern s32 adx_log_mode;  extern void libc_printf(void *); extern s32 libc_fd_errno; extern s32 psp_heap_sbrk(s32);
+typedef struct IOInit { s32 a,b,c; s16 flags,fd; s32 d,e,f; void *self; void (*cb[4])(void); char pad30[36]; s32 *error; } IOInit;
+extern void stdio_fd_read(void),stdio_fd_write(void),stdio_fd_seek(void),stdio_fd_close(void);void stdio_init_fd_stream(IOInit *p,s32 flags,s32 fd,s32 *err) { p->a=0;p->b=0;p->c=0;p->flags=flags;p->fd=fd;p->d=0;p->f=0;p->self=p;p->cb[0]=stdio_fd_read;p->cb[1]=stdio_fd_write;p->cb[2]=stdio_fd_seek;p->cb[3]=stdio_fd_close;p->error=err; }
+u8 *libc_memchr(u8 *src,s32 ch,s32 n) { u8 *p=src; ch=(u8)ch; while(n--) { if(*p==(u8)ch) return p; p++; } return 0; }
+s32 libc_sbrk_reentrant(s32 *p,s32 arg) { s32 r; libc_fd_errno=0;r=psp_heap_sbrk(arg);if(r==-1 && libc_fd_errno)*p=libc_fd_errno;return r; }

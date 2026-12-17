@@ -1,0 +1,2 @@
+#define V(p,t,o) (*(volatile t*)((char*)(p)+(o)))
+s32 cri_read_job_restart(void*p,s32 a,s32 b,s32 unused,s32 c,s32 d){V(p,s32,12)=1;V(p,s32,32)=a;V(p,s32,4)=b;V(p,s32,48)=c;V(p,s32,52)=d;V(p,s8,90)=0;V(p,s32,68)=0;V(p,s32,72)=0;V(p,s32,16)=0;V(p,s32,20)=0;V(p,s8,84)=0;V(p,s32,24)=0;return 1;}

@@ -14,53 +14,24 @@ Some guides or more info on the project can be found on documentation channel (W
 
 this is a fan project, we run on love, coffee and depression
 
-## Info on Parent Github page:
- 
-### Repo Structure
-`0_orginal` = The base game files  
-`1_extracted` = The extracted workable file from orginal folder  
-`2_translated` = The modified file, googlesheet curl destination directory  
-`3_patched` = reinserted files ready to be put inside the iso  
+## Building and editing the patch
 
-### File Structure
-```
-D:.
-|   UMD_DATA.BIN
-|
-\---PSP_GAME
-    |   ICON0.PNG
-    |   PARAM.SFO
-    |   PIC1.PNG
-    |
-    +---INSDIR
-    |       0000.DNS
-    |       ICON0.PNG
-    |       PIC1.PNG
-    |
-    +---SYSDIR
-    |   |   BOOT.BIN
-    |   |   EBOOT.BIN
-    |   |   OPNSSMP.BIN
-    |   |
-    |   \---UPDATE
-    |           DATA.BIN
-    |           EBOOT.BIN
-    |           PARAM.SFO
-    |
-    \---USRDIR
-        \---DATA
-                ed.pmf
-                ICON0.PNG
-                lt.bin
-                MOV_PR.pmf
-                op.pmf
-                PIC1.PNG
-                pr.bin
-                sc.cpk
-                se.acx
-                union.cpk
-                vo.cpk
-```
+See [build instructions](docs/build.md) for dependencies, translation sources
+and the `Insert.py` workflow. [Format notes](docs/formats.md) cover native text,
+indexed graphics and menus. The current patch is [0.9pre](docs/0.9pre.md).
+
+The [PSP code reference](research/baka-psp-decomp/README.md) contains named
+function sources and subsystem notes for further game research.
+
+## Project files
+ 
+### Working directories
+
+- `0_original`: original game files.
+- `1_extracted`: extracted scripts and resources.
+- `2_translated`: translation text and artwork.
+- `3_patched`: rebuilt files for insertion.
+- `4_build`: ISO, xdelta patch and build previews.
 
 ### Programmer Notes
 
@@ -68,15 +39,15 @@ D:.
 | -------------------- | ----- |
 | ed.pmf | Ending movie |
 | ICON0.PNG | Save image |
-| lt.bin | Font |
-| MOV_PR.pmf | Disclaimer? |
+| lt.bin | Story font |
+| MOV_PR.pmf | Prologue rules crawl |
 | op.pmf | Opening movie |
 | PIC1.PNG | Game Image |
-| pr.bin | ? |
-| sc.cpk | Script |
+| pr.bin | Resident fonts and UI data |
+| sc.cpk | Story and board scripts |
 | se.acx | Sound effects? |
-| union.cpk | Music & Textures |
-| vo.cpk | Voices |
+| union.cpk | Audio, textures and UI assets |
+| vo.cpk | Scripted voices |
 
 ### Resources
 | Tool | Notes |

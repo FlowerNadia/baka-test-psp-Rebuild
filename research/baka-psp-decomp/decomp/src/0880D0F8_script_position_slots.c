@@ -1,0 +1,2 @@
+extern s32 script_resolve_slot_selector(u16);extern void script_position_one_slot(s32,u8,u8,s16,s16,u16);
+void script_position_slots(u16 a,u8 b,u8 c,s16 d,s16 e,u16 f){s32 i;if(a==65535){for(i=2;i<7;i++)script_position_one_slot((u16)i,b,c,d,e,f);}else{s32 n=script_resolve_slot_selector(a);if(n<7)script_position_one_slot(n,b,c,d,e,f);}}

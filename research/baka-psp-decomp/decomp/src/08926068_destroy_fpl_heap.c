@@ -1,0 +1,5 @@
+typedef struct Node6 {struct Node6*next,*prev;s32 count,id;}Node6;
+typedef struct Heap6 {u32 tag;s32 fpl;u8 pad[0x30];u8 mutex[0x20];Node6 root;}Heap6;
+extern s32 fpl_heap_count;
+extern s32 sceKernelLockLwMutex(void*,s32,void*),sceKernelUnlockLwMutex(void*,s32),sceKernelDeleteLwMutex(void*),sceKernelDeleteFpl(s32),sceKernelCpuSuspendIntr(void),sceKernelCpuResumeIntr(s32);
+s32 destroy_fpl_heap(Heap6*p){s32 r;void*m;Node6*n;if(!p || p->tag!=(u32)p+1){return 0x80000100;}m=p->mutex;r=sceKernelLockLwMutex(m,1,0);if(r<0)return r;p->tag=0;sceKernelUnlockLwMutex(m,1);sceKernelDeleteLwMutex(m);n=p->root.next;for(;;){n->count=0;sceKernelDeleteFpl(n->id);if(n==&p->root)break;n=n->next;}p->root.count=0;sceKernelDeleteFpl(p->fpl);{s32 state=sceKernelCpuSuspendIntr();--fpl_heap_count;sceKernelCpuResumeIntr(state);}return 0;}

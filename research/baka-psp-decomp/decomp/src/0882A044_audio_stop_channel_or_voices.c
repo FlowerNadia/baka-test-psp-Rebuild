@@ -1,0 +1,5 @@
+extern void audio_stop_channel_immediate(u8);extern void audio_stop_channel(u8);extern u8 audio_manager[];
+void voice_stop_both_immediate(void){s32 i=2;do{volatile s32 saved=i;audio_stop_channel_immediate((u8)i);i=saved+1;}while(i<4);}
+void audio_stop_channel_or_voices(u8 n){if(n>=12){s32 i=2;do{volatile s32 saved=i;audio_stop_channel_immediate((u8)i);i=saved+1;}while(i<4);}else audio_stop_channel(n);}
+void voice_stop_channel3_cue(u16 n){s32 id=n,i=3;u8*p;if(id>=*(u16*)(*(u8**)(audio_manager+0x330)+22)){i=3;do{volatile s32 saved=i;audio_stop_channel_immediate((u8)i);i=saved+1;}while(i<4);return;}p=audio_manager+204;do{if(*(u16*)(p+0x34)==id){volatile s32 sn=id;volatile s32 si=i;u8* volatile sp=p;audio_stop_channel((u8)i);p=sp;i=si;id=sn;}i++;p+=68;}while(i<4);}
+void sound_stop_primary_effect_id(u16 n){s32 id=n,i=4;u8*p;if(id>=*(u16*)(*(u8**)(audio_manager+0x330)+26)){i=4;do{volatile s32 saved=i;audio_stop_channel_immediate((u8)i);i=saved+1;}while(i<8);return;}p=audio_manager+272;do{if(*(u16*)(p+0x34)==id){volatile s32 sn=id;volatile s32 si=i;u8* volatile sp=p;audio_stop_channel((u8)i);p=sp;i=si;id=sn;}i++;p+=68;}while(i<8);}

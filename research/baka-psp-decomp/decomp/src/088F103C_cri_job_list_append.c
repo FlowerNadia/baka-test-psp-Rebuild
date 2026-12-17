@@ -1,0 +1,2 @@
+typedef struct Node {struct Node*next;} Node; typedef struct {Node*head,*tail;} List;
+void cri_job_list_append(List*a,Node*b){if(a->tail)a->tail->next=b;else {Node**p=&a->head;while(*p)p=&(*p)->next;*p=b;}a->tail=b;}

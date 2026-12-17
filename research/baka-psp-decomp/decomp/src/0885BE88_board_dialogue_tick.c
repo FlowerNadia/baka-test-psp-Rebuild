@@ -1,0 +1,2 @@
+extern void (*board_reaction_phase_table[])(void);extern u8 board_reaction_state[];
+s32 board_dialogue_tick(void){board_reaction_phase_table[board_reaction_state[0]]();switch(board_reaction_state[5]){default:return 1;case 0:return 0;}}

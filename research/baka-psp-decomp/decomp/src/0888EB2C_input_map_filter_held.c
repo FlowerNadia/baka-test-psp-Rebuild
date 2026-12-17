@@ -1,0 +1,2 @@
+typedef struct { s32 x; u8 mode[16]; s32 (*cb[16])(void); } InputActions; typedef struct { s32 (*cb[14])(s32); } InputAPI; extern InputAPI pad_api;
+s32 input_map_filter_held(InputActions *p,u8 id,u32 index,s32 mask) { s32 a,b; a=pad_api.cb[4](id); b=pad_api.cb[3](id); if(index<16) { u8 mode=p->mode[index]; if(mode==2) return p->cb[index](); if((mode==0 && (a&mask)) || (mode==1 && (b&mask)))return p->cb[index](); } return 0; }

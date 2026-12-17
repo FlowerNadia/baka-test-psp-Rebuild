@@ -1,0 +1,2 @@
+typedef struct{u16 id0,id1,param0,param1,unk8,enabled;u16 pad[2];s16 x,y;} SpritePairE;extern SpritePairE ui_scrollbar_slots[8];extern void sprite_draw_id_frame_at(u16,s16,s16,u16,s32,s32);
+void ui_scrollbar_draw(u8 i,s16 x,s16 y,s32 a,s32 b){if(i<8){SpritePairE*p=&ui_scrollbar_slots[i];sprite_draw_id_frame_at(p->id0,x,y,p->param0,a,b);if(p->enabled)sprite_draw_id_frame_at(p->id1,(s16)(x+p->x),(s16)(y+p->y),p->param1,a,b);}}

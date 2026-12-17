@@ -1,0 +1,1 @@
+s32 adx_parse_end_marker(u16*p,s32 size,s16*out){s32 r=-1;u16 x;if(__builtin_expect(size>=16,1)){x=p[0];r=-2;if(__builtin_expect((u16)((x>>8)|(x<<8))==0x8001,1)){s32 y=((s16*)p)[1];r=0;*out=(__builtin_allegrex_ext(y,8,8)|(y<<8))+4;}}return r;}

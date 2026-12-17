@@ -1,0 +1,4 @@
+extern void sj_lock(void),sj_unlock(void),sj_report_error(char*);extern void crw_strcpy_ignoring_capacity(char*,s32,char*),crw_strcat_ignoring_capacity(char*,s32,char*);extern char D_0894C314[],D_0894C334[],D_0894C398[],D_0894C3A4[];
+typedef struct{u32 vt;s32 valid;u32 pad;s32 value;u32 pad2[3];void(*cb)(s32,s32);s32 ctx;} Obj;
+static inline void report_error(char*b,char*id,char*message){crw_strcpy_ignoring_capacity(b,64,id);crw_strcat_ignoring_capacity(b,64,message);sj_report_error(b);}
+s32 sjmem_get_available_bytes(Obj*p,s32 mode){s32 r;char a[64],b[64];sj_lock();if(!p){report_error(a,D_0894C398,D_0894C334);r=0;}else if(!p->valid){report_error(b,D_0894C3A4,D_0894C314);r=0;}else if(mode==1)r=p->value;else if(mode==0)r=0;else{if(p->cb)p->cb(p->ctx,-3);r=0;}sj_unlock();return r;}

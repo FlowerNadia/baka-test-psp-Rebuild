@@ -1,0 +1,3 @@
+extern s32 sprite_set_active_resource(s32,s32,s32*);typedef struct {s32 value;} TexArg;extern s32 sprite_draw_tile_at(s32,TexArg,s32,s32,s32,s32);extern s32 texture_bind_direct(s32,s32,s32);extern s32 sprite_resource_table,D_08B0FEF8,D_FFFFFF;
+#define F(p,t,o) (*(t*)((char*)(p)+(o)))
+void battle_draw_character_strips(void){s32 alpha,color;TexArg tex;alpha=F(&D_08B0FEF8,s16,8)<<24;color=alpha|(s32)&D_FFFFFF;sprite_set_active_resource(0x42,alpha,&D_FFFFFF);texture_bind_direct(F(&sprite_resource_table,s32,0x420)+12,0,0);tex.value=F(F(&D_08B0FEF8,void*,0x234),u8,9)*0xE0000+0xA20000;sprite_draw_tile_at(0x165,tex,0x9C,0xF0,0xFFFF,color);tex.value=F(F(&D_08B0FEF8,void*,0x270),u8,9)*0xE0000+0xA20000;sprite_draw_tile_at(0x165,tex,0x108,0xF0,0xFFFF,color);}

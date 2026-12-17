@@ -1,0 +1,2 @@
+s32 texture_load_group4_step(u16,void*,s32); extern s32 asset_group4_descriptors,asset_load_state;
+s32 texture_upload_selected_group4_step(void){switch(texture_load_group4_step(*(u16*)((u8*)&asset_load_state+10),(void*)((*(u8*)((u8*)&asset_load_state+7)*0x30)+(u32)&asset_group4_descriptors),0)){case 0:return 0;default:return 1;}}

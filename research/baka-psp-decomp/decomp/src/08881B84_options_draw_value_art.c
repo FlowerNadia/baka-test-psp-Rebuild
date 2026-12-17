@@ -1,0 +1,2 @@
+extern void options_draw_level_meter(s32,s32,s32,s16,s16,s32),options_draw_value_choices(s32,s32,s32,s16,s16,s32);
+void options_draw_value_art(u8 a,u8 b,s16 c,s16 d,s32 e){switch(a){case 0:case 1:case 2:case 3:options_draw_level_meter(a,b,10,c,d,e);return;case 5:case 6:options_draw_value_choices(a,b,0,c,d,e);return;case 4:case 7:case 8:options_draw_value_choices(a,b,0,c,d,e);break;}}

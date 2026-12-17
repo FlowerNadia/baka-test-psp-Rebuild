@@ -1,0 +1,2 @@
+extern s32 gum_current_mode;extern f32 *gum_current_matrix;extern s32 gum_matrix_dirty_flags[4];
+void scale_current_matrix_3x3(f32*v){gum_current_matrix[0]*=v[0];gum_current_matrix[1]*=v[0];gum_matrix_dirty_flags[gum_current_mode]=1;gum_current_matrix[2]*=v[0];gum_current_matrix[4]*=v[1];gum_current_matrix[5]*=v[1];gum_current_matrix[6]*=v[1];gum_current_matrix[8]*=v[2];gum_current_matrix[9]*=v[2];gum_current_matrix[10]*=v[2];}

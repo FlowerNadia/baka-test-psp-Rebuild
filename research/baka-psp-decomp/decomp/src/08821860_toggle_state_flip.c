@@ -1,0 +1,2 @@
+typedef struct { u8 active,pad; s8 toggle; u8 pad3; s16 current,other,reset; } ToggleState;
+void toggle_state_flip(volatile ToggleState *p, s32 t, s32 v){if(p && p->active){p->active=0;p->reset=0;t=p->toggle;v=0;if(t==0)v=p->other;t=t==0;p->current=v;p->toggle=t;}}

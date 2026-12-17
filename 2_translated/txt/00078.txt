@@ -89,7 +89,7 @@ that's it's not sister.
 [0013]
 Shouko Kirishima
 **********
-... got it. I'll tell that to
+... Got it. I'll tell that to
 Yuuko.
 
 --------------------
@@ -355,7 +355,7 @@ is decided.
 [0052]
 Kouta Tsuchiya
 **********
-... wrong strategy.
+... Wrong strategy.
 
 --------------------
 [0053]
@@ -368,7 +368,7 @@ Come!
 [0054]
 Kouta Tsuchiya
 **********
-... how unfortunate.
+... How unfortunate.
 
 --------------------
 [0055]
@@ -381,7 +381,7 @@ miracle!
 [0056]
 Shouko Kirishima
 **********
-... deplorable.
+... Deplorable.
 
 --------------------
 [0057]
@@ -502,7 +502,7 @@ do my best!
 [0074]
 Hideyoshi Kinoshita
 **********
-Looks like It's almost time for this 
+Looks like it's almost time for this 
 to end.
 
 --------------------
@@ -523,7 +523,7 @@ there...
 [0077]
 Hideyoshi Kinoshita
 **********
-Zero Cash!? This is the worst... !
+Zero cash!? This is the worst... !
 
 --------------------
 [0078]

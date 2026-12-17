@@ -1,0 +1,1 @@
+s32 sprite_dialog_allows_choice(u8 a){s32 r=a!=0;r&=a!=2;r&=a!=3;r&=a!=8;r&=a!=10;return r;}

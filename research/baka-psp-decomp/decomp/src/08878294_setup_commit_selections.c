@@ -1,0 +1,4 @@
+typedef union {u8 bytes[3584];struct {u8 pad[0xda0];s16 value;} f;} GlobalState;
+extern GlobalState scenario_session;typedef union {u8 bytes[1728];struct {u8 pad[0x653];volatile u8 end;} f;} SourceState;extern SourceState setup_scene_state;
+extern void session_set_end_conditions(u8,u8);extern void *memset(void*,s32,s32);
+void setup_commit_selections(void){s32 mode=setup_scene_state.bytes[4];if(mode==0){scenario_session.bytes[0x2d]=setup_scene_state.bytes[0x44];}else{s32 n,i;if(mode==1){scenario_session.bytes[0x2e]=1;scenario_session.f.value=(u8)setup_scene_state.bytes[0x97];session_set_end_conditions(setup_scene_state.bytes[0x616],setup_scene_state.bytes[0x614]);}memset(&scenario_session.bytes[0xd9c],255,4);i=0;n=setup_scene_state.bytes[0x37];for(;i<n;i++)scenario_session.bytes[0xd9c+i]=setup_scene_state.bytes[0x44+setup_scene_state.bytes[0x65c+i]];n=setup_scene_state.f.end;scenario_session.bytes[0x841]=n;}}

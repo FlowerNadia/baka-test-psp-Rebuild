@@ -1,0 +1,1 @@
+s32 cri_io_copy_handle_to_output(s32 a,s32*b){*b=a;return 0;}

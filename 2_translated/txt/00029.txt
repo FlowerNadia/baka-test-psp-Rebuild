@@ -1,7 +1,7 @@
 [0000]
 Miharu Shimizu
 **********
-How is it possible!? I've lost!?
+Inconceivable! I really lost?!
 
 --------------------
 [0001]
@@ -17,11 +17,11 @@ Yuuji Sakamoto
 **********
 You guys need to put more effort into it.
 By the way, Akihisa.
-Give me that thing you're hiding.
+Give me that thing you're hiding in your pocket.
 
 --------------------
 [0003]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
 Huh?! I'm not hiding anything!
 
@@ -33,10 +33,10 @@ Give it to me. Now.
 
 --------------------
 [0005]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
 Geez, Yuuji, what are you talking about?
-No way that I have a stun gun in my pocket
+There's no way that I'm hiding a stun gun in my pocket!
 And it can't possibly knock out a cow!
 
 --------------------
@@ -48,34 +48,34 @@ Did Shouko lend that to you?
 
 --------------------
 [0007]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
 I already told you! I don't have anything
 like a super powerful stun--
 
 --------------------
 [0008]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
 Ouch!
-What are you doing, Yuuji!?
-Aah! The stun gun Kirishima gave me...
+What the hell are you doing?!
+No! Not the stun gun Shouko gave me...
 
 --------------------
 [0009]
 Yuuji Sakamoto
 **********
 Shut it. I'm confiscating this.
-Dammit, Shouko. Why would you ...?
+Dammit, Shouko. Why would you give him something like this?
 I need to get that license ASAP.
 
 --------------------
 [0010]
 Yuuji Sakamoto
 **********
-Listen, Akihisa. Try any more funny
-business and you're dead. Pass that 
-massage to Shouko too. See ya!
+Listen, Akihisa. Try any more funny business and you're dead.
+Send that message to Shouko too.
+See ya.
 
 --------------------
 [0011]
@@ -86,10 +86,10 @@ Hey, Aki, what are we going to do now?
 
 --------------------
 [0012]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
-It's obvious.
-We find Yuuji and have our revenge....!
+Isn't it obvious?
+We find Yuuji and take our revenge!
 
 --------------------
 [0013]
@@ -99,7 +99,7 @@ Giving up is pretty bad...
 
 --------------------
 [0014]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
 But we can't just leave things like this.
 I'll go on ahead!
@@ -114,14 +114,14 @@ Are you sure there won't be any trouble?
 [0016]
 Miharu Shimizu
 **********
-Oh, Onee-Sama! You must've caught a cold!
-I'll make sure to warm your body right up
-with mine once we get to the infirmary!
+Oh, darling! You must've caught a cold!
+I'll make sure to warm your body right
+up with mine once we get to the infirmary!
 
 --------------------
 [0017]
 Minami Shimada
 **********
-Stop it, Miharu! stooop!
+Stop it, Miharu! Anything but that!
 
 --------------------

@@ -1,0 +1,1 @@
+s32 adx_read_version_bytes(void*p,s32 n,u8*out,u8*out2){u16 a;s16 c;if(n<20)return -1;a=*(u16*)p;if((u16)((a>>8)|(a<<8))!=0x8000)return -2;c=*(s16*)((u8*)p+2);if((s16)(__builtin_allegrex_ext(c,8,8)|(c<<8))<16)return -1;*out=*((u8*)p+18);*out2=*((u8*)p+19);return 0;}

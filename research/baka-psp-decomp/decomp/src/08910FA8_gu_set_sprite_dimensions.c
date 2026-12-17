@@ -1,0 +1,1 @@
+extern void *D_08AE9C88;void gu_set_sprite_dimensions(s32 a,s32 b,s32 c,s32 d){s32*p=D_08AE9C88;p[0xBC/4]=a;p[0xC0/4]=b;p[0xC4/4]=c;p[0xC8/4]=d;}

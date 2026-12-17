@@ -1,0 +1,7 @@
+typedef struct {u8 pad[3];u8 step,pad4;u8 flags[0x6fb];struct {u8 pad[3];u8 value;u8 rest[12];} rec[1];} State; extern State grid_fade_mesh;extern void grid_fade_init_mesh(void*,u8,s32,u16,u8,u8);
+void grid_fade_configure(u8 a,s32 b,u16 c,u8 d,u8 e){grid_fade_init_mesh(&grid_fade_mesh,a,b,c,d,e);}
+s32 grid_fade_step_quad(u16 a){u16 sum=0;s32 i=0;u8*base=(u8*)&grid_fade_mesh;struct Entry {u8 pad[0xa8];u16 id;};struct Entry*p=(struct Entry*)(a*12);u8 step=grid_fade_mesh.step;u8 one=1;p=(struct Entry*)((u32)p+(u32)base);do{u16 n=p->id;u8*q=n*16+base;u8 v=grid_fade_mesh.rec[n].value;sum+=v;if(grid_fade_mesh.flags[n]==0){u8 z=0;s32 x=v-step;if(x>=0)z=x;grid_fade_mesh.rec[n].value=z;grid_fade_mesh.flags[n]=one;}i++;p=(struct Entry*)((u8*)p+2);}while(i<4);return sum==0;}
+extern s32 sjis_to_utf8(void*,s32,void*);extern void libc_printf(char*,s32);extern char D_08947970[];
+s32 sjis_to_utf8_checked(void*a,void*b,s32 c){s32 r=sjis_to_utf8(a,c*3+1,b);if(r<=0){libc_printf(D_08947970,r);return 0;}return 1;}
+extern s32 glyph_index_to_sjis(u16);
+s32 glyphs_to_sjis_pairs(u16*dst,u16*src,s32 count){s32 i=0;s32 sentinel;u16*p;if(i<count){sentinel=0xffff;p=src;do{s32 c=glyph_index_to_sjis(*p);if((u16)c==sentinel)return 0;*dst++=((c&0xff00)>>8)|((c&255)<<8);i++;p++;}while(i<count);}return 1;}

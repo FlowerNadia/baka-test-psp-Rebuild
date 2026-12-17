@@ -1,0 +1,2 @@
+extern s32 crilayla_expand_backwards(s32,void*,s32,void*,s32);
+s64 crilayla_decompress(u8*state,u8*src,s64 len,u8*dst,s64 cap){s32 result;__builtin_memcpy(state+4,src+(s32)len-256,256);result=crilayla_expand_backwards(0,src,len-256,dst+256,cap-256);if(result>0){__builtin_memcpy(dst,state+4,256);result+=256;return result;}return 0;}
