@@ -1,0 +1,1 @@
+s32 gim_count_children(void*p,s32 type){s32 r=0,n;char*end,*q;if(p){end=(char*)p+*(s32*)((char*)p+4);q=(char*)p+*(s32*)((char*)p+8);n=0;while((u32)q<(u32)end){if(!type||*(u16*)q==type)n++;q+=*(s32*)(q+4);}r=n;}return r;}

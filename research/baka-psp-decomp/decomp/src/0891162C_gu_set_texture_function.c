@@ -1,0 +1,1 @@
+typedef struct{u8 pad[8];u32*commands;u8 padC[0xD8];s32 mode,x,y;}GuState;extern GuState*D_08AE9C88;static inline void emit(s32 cmd,u32 v){u32*p=D_08AE9C88->commands;*p++=((u32)cmd<<24)|v;D_08AE9C88->commands=p;}void gu_set_texture_function(s32 a,s32 b){D_08AE9C88->y=b;D_08AE9C88->x=a;emit(0xC9,(D_08AE9C88->mode<<16)|(b<<8)|a);}

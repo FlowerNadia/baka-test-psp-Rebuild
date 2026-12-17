@@ -1,0 +1,4 @@
+extern s32 ahx_stream_refcount;extern char D_0894A8AC[];extern char *D_08ADAD24;
+extern void ahx_get_default_allocation_table(s32*,s32*),ahx_get_default_scale_table(s32*,s32*),ahx_get_default_synthesis_matrix(s32*,s32*),ahx_get_synthesis_table_span(s32*,s32*);
+extern void ahx_set_allocation_table(s32,s32),ahx_set_scale_table(s32,s32),ahx_set_synthesis_matrix(s32,s32),ahx_set_synthesis_window(s32,s32),ahx_decoder_init(void);
+void ahx_stream_init(void){s32 vals[4];D_08ADAD24=D_0894A8AC;if(!ahx_stream_refcount){ahx_get_default_allocation_table(&vals[0],&vals[1]);ahx_set_allocation_table(vals[0],vals[1]);ahx_get_default_scale_table(&vals[0],&vals[1]);ahx_set_scale_table(vals[0],vals[1]);ahx_get_default_synthesis_matrix(&vals[0],&vals[1]);ahx_set_synthesis_matrix(vals[0],vals[1]);ahx_get_synthesis_table_span(&vals[0],&vals[1]);ahx_set_synthesis_window(vals[0],vals[1]);ahx_decoder_init();}ahx_stream_refcount++;}

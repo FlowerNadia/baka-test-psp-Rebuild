@@ -1,0 +1,1 @@
+extern char D_08953BC8[];s32 cri_report_error_code(s32,const char*,s32);s32 cri_loader_set_skip_stored_size_clamp(void*p,s32 n){s32 r;switch(p!=0){case 0:cri_report_error_code(0,D_08953BC8,-2);r=-2;break;default:*((s8*)p+0xB5)=n;r=0;break;}return r;}

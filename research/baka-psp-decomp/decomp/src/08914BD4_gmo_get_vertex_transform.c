@@ -1,0 +1,1 @@
+void *gmo_get_vertex_transform(void *p){void *r=0;if(p) r=(*(s32*)((char*)p+0x14)&2)?(char*)p+0xd0:0;return r;}

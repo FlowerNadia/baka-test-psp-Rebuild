@@ -1,9 +1,9 @@
 [0000]
 Kouta Tsuchiya
 **********
-......First Yuuji and Kirishima
-and Hideyoshi.
-Opponents worthy of me.
+First is Yuuji, Kirishima, and
+Hideyoshi.  
+They are worthy opponents.
 
 --------------------
 [0001]
@@ -24,7 +24,7 @@ For our future together.
 Hideyoshi Kinoshita
 **********
 These two are very strong.
-Muttsurini, this is what you've gotten
+Kouta, this is what you've gotten
 yourself into.  No regrets, eh?
 
 --------------------
@@ -32,7 +32,7 @@ yourself into.  No regrets, eh?
 Kouta Tsuchiya
 **********
 I understand.
-This is war.....all is fair.
+All's fair in war.
 
 --------------------
 [0005]
@@ -44,39 +44,38 @@ That's right!
 [0006]
 Kouta Tsuchiya
 **********
-......Here's some rare photos of Yuuji.
+Here are some rare photos of Yuuji.
 
 --------------------
 [0007]
 Shouko Kirishima
 **********
-！？
+......!?
 
 --------------------
 [0008]
 Yuuji Sakamoto
 **********
-Muttsurini!!
-you're undespicable!?
+Hey! Kouta, you're despicable!
 
 --------------------
 [0009]
 Kouta Tsuchiya
 **********
-......By all means necessary.
-Weren't you thinking the same, Yuuji.
+By hook or by crook.
+You're thinking the same, Yuuji.
 
 --------------------
 [0010]
 Hideyoshi Kinoshita
 **********
-Yuuji, Muttsurini is trying to complicate
-things, Hurry up and begin the battle.
+Yuuji, Kouta's trying to complicate things.
+Hurry up and let's begin.
 
 --------------------
 [0011]
 Yuuji Sakamoto
 **********
-I know, here, let's enjoy this battle!
+Yeah, let's go!
 
 --------------------

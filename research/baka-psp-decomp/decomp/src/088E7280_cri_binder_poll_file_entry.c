@@ -1,0 +1,2 @@
+s32 cri_loader_get_status(s32,s32*);s32 cri_loader_get_io_handle(s32,s32*);s32 cri_io_resolve_device(s32,s32*,s32*);s32 cri_io_get_size(s32,s32,s64*);
+void cri_binder_poll_file_entry(s32 a,s32*p,s32 c,s32*out){s32 state,x,y; s64 z; s32 v;cri_loader_get_status(a,&state);v=state;if(v==2){cri_loader_get_io_handle(a,p);if(p[0]){cri_io_resolve_device(c,&x,&y);cri_io_get_size(y,p[0],&z);p[6]=c;p[4]=(s32)z;p[5]=(s32)z;*out=v;}else *out=6;}else if(v==3)*out=6;}

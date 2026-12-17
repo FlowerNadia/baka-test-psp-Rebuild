@@ -1,0 +1,1 @@
+extern void acssnd_reset_fields(void *); extern void acs_report_error(char *, ...); extern char D_0894CE10[],D_0894CE44[]; void *ACSSND_Create(void *a,u32 size){if(!a){acs_report_error(D_0894CE44);return 0;}if(size<0xE4){acs_report_error(D_0894CE10);return 0;}acssnd_reset_fields(a);return a;}

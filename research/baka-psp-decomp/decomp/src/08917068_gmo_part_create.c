@@ -1,0 +1,3 @@
+typedef struct {s32 base[4];void *shared;s32 refs;s32 a,b;void **items;void *data;s32 count,capacity;} Resource;
+extern Resource *gmo_alloc_pool0(s32);extern void gmo_init_owner_links(Resource*);extern s32 gmo_part_load_chunks(Resource*,void*);extern void gmo_part_release(Resource*);
+Resource*gmo_part_create(void*a){Resource*p=gmo_alloc_pool0(48);if(!p)return 0;gmo_init_owner_links(p);p->refs=1;p->shared=0;p->a=0;p->b=0;p->items=0;p->data=0;p->count=0;p->capacity=0;if(__builtin_expect(a!=0,1)){if(__builtin_expect(!gmo_part_load_chunks(p,a),0)){gmo_part_release(p);return 0;}}return p;}

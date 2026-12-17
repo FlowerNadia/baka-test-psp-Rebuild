@@ -1,0 +1,6 @@
+typedef struct{u8 active,state,mode,index;} State7D;
+typedef struct{s32 a,b,c,d;} Entry7D;
+extern State7D boot_sequence_state;extern Entry7D asset_startup_requests[];
+extern struct{u8 p[0x28];void(*reset)(void);s32(*poll)(s32,s32);}scene_api;
+extern struct{u8 p[0x20];s32(*start)(s32,s32,s32,s32);u8 q[4];s32(*done)(void);}asset_file_callbacks;
+s32 poll_async_sequence(void){Entry7D*p;s32 r,n;if(boot_sequence_state.state==0){p=&asset_startup_requests[boot_sequence_state.index];r=scene_api.poll(p->d,p->b);if(r!=2){if(!boot_sequence_state.mode||!r){boot_sequence_state.state=1;}else{advance:scene_api.reset();n=boot_sequence_state.index+1;boot_sequence_state.index=n;if((u8)n>=3){boot_sequence_state.index=0;return 1;}}}return 0;}else if(boot_sequence_state.state==1){p=&asset_startup_requests[boot_sequence_state.index];if(asset_file_callbacks.start(p->a,p->d,p->c,0)==1)boot_sequence_state.state=2;return 0;}else if(boot_sequence_state.state==2){if(asset_file_callbacks.done()){scene_api.reset();boot_sequence_state.state=3;}return 0;}else{p=&asset_startup_requests[boot_sequence_state.index];r=scene_api.poll(p->d,p->b);if(r!=2){if(!r){boot_sequence_state.state=1;}else{boot_sequence_state.state=0;goto advance;}}return 0;}}

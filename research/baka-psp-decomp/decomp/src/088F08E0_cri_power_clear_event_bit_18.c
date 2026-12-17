@@ -1,0 +1,1 @@
+extern u32 cri_power_event_flags; u32 cri_power_clear_event_bit_18(void){u32 x=cri_power_event_flags;x=__builtin_allegrex_ins(x,0,18,1);cri_power_event_flags=x;return x;}

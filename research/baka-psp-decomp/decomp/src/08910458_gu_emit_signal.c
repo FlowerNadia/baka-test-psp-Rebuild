@@ -1,0 +1,1 @@
+extern s32 *D_08AE9C88;extern void gu_emit_signal_sequence(s32*,s32,s32),gu_update_list_stall(void);void gu_emit_signal(s32 a,s32 b){gu_emit_signal_sequence(D_08AE9C88,a,b&65535);gu_update_list_stall();}

@@ -1,0 +1,20 @@
+typedef struct {f32 m[16];} MatrixC9;
+extern void vfpu_matrix4_multiply(MatrixC9*);
+void matrix4_multiply_into(MatrixC9 *out){MatrixC9 m,tmp;vfpu_matrix4_multiply(&tmp);
+m.m[0]=tmp.m[0];
+m.m[1]=tmp.m[1];
+m.m[2]=tmp.m[2];
+m.m[3]=tmp.m[3];
+m.m[4]=tmp.m[4];
+m.m[5]=tmp.m[5];
+m.m[6]=tmp.m[6];
+m.m[7]=tmp.m[7];
+m.m[8]=tmp.m[8];
+m.m[9]=tmp.m[9];
+m.m[10]=tmp.m[10];
+m.m[11]=tmp.m[11];
+m.m[12]=tmp.m[12];
+m.m[13]=tmp.m[13];
+m.m[14]=tmp.m[14];
+m.m[15]=tmp.m[15];
+*out=m;}

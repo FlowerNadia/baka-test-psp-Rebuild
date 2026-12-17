@@ -1,0 +1,4 @@
+typedef struct {u32 a,b;volatile u32* list;} GuState;extern GuState *D_08AE9C88;typedef union{u32 u;f32 f;} Cmd;extern const f32 D_08956820;
+static inline void emitI(GuState*s,u32 cmd,u32 val){volatile u32*p=s->list;*p++=(cmd<<24)|val;s->list=p;}
+static inline void emitF(GuState*s,u32 cmd,f32 val){Cmd c;c.f=val;emitI(s,cmd,c.u>>8);}
+void gu_emit_fog_params(u32 a,f32 x,f32 y){f32 d=y-x;GuState *state=D_08AE9C88;Cmd r,t;f32 reciprocal=0.0f;volatile u32*p,*q;if(d>0.0f)reciprocal=D_08956820/d;else if(d<0.0f)reciprocal=D_08956820/d;a=__builtin_allegrex_ins(a,0,24,8);emitI(state,0xCF,a);emitF(state,0xCD,y);emitF(state,0xCE,reciprocal);}

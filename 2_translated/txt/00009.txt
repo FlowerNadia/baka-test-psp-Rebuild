@@ -12,107 +12,104 @@ Don't you brats know how to knock?
 
 --------------------
 [0002]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
-Well, you're too far from the door to
-hear us knocking, so we decided to be
-courteous and left that part out.
+We would, but you're so far from the
+door, we thought you wouldn't hear us
+knocking, so we skipped that part.
 
 --------------------
 [0003]
 Yuuji Sakamoto
 **********
-Anyway, I have a question about 
-what you said before.
+Yeah, what he said. Anyway, I have
+some stuff to ask you about what you
+said before.
 
 --------------------
 [0004]
 Kaoru Toudou
 **********
-Ask someone else.
-I don't have time for this.
-Now get out.
+Ask someone else. I don't have time for
+your nonsense. Now get out.
 
 --------------------
 [0005]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
-Ah, Himeji! Good timing!
-Ask the principal your question.
+Ah, Himeji! Good timing! Ask the
+principal your question.
 
 --------------------
 [0006]
 Mizuki Himeji
 **********
-Eh!?
-...Is that okay with you, 
-Principal?
+Huh?! ...Principal, do you mind?
 
 --------------------
 [0007]
 Kaoru Toudou
 **********
-Hm...I told them no, but if it'll make it
-so I don't have to listen to these idiots
-Make it quick.
+*sigh* I said no, but if it'll make these
+idiots finally leave me alone...
+Go on, make it quick.
 
 --------------------
 [0008]
 Mizuki Himeji
 **********
-O-Ok, understood!
-Um, about the prize we get for winning...
-Can it be anything we want?
+O-Ok, will do! So, about that prize we
+get for winning... Can it really be
+anything we want?
 
 --------------------
 [0009]
 Kaoru Toudou
 **********
 You're not really making this quick.
-What is it you want? 
-I'll tell you if it works.
+What is it you want? I'll tell you if it
+works or not.
 
 --------------------
 [0010]
 Mizuki Himeji
 **********
-I'd like some new cookware.
-And I'd... like to prepare a big
-meal for everyone!
+I'd like some new cookware. And I'd...
+like to prepare a big meal for everyone!
 
 --------------------
 [0011]
-Idiots
+Everyone
 **********
 ...!?
 
 --------------------
 [0012]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
-...Oh crap! This is seriously bad!
+Oh crap! This is bad!
 
 --------------------
 [0013]
 Yuuji Sakamoto
 **********
-Yeah... Himeji's cooking is some
-kind of poison. It should've killed 
-us a dozen times over by now.
+No kidding. Himeji's cooking is some
+kind of poison. I'm surprised we haven't
+died a dozen times over by now.
 
 --------------------
 [0014]
 Hideyoshi Kinoshita
 **********
-Then what do we do?
-That means if Himeji wins... 
-we die, right?!
+Then what are we supposed to do?
+If Himeji really wins... do we just let
+ourselves die?!
 
 --------------------
 [0015]
 Kouta Tsuchiya
 **********
-...We have to stop her...!
+We have to stop her...!
 
 --------------------
 [0016]
@@ -123,7 +120,7 @@ about over there?
 
 --------------------
 [0017]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
 N-N-N-Nothing!
 Right, Yuuji!?
@@ -132,32 +129,32 @@ Right, Yuuji!?
 [0018]
 Yuuji Sakamoto
 **********
-U-Uh, yeah. Himeji, do your best.
-I mean, to an extent. 
-You don't want to go too far.
+U-Uh, yeah. Do your best, Himeji.
+But, don't go all out. You don't want to
+take things too far, you know?
 
 --------------------
 [0019]
 Hideyoshi Kinoshita
 **********
-Th-That's right! 
-We don't want you to overdo it.
+Th-That's right! We don't want you to
+overdo it.
 
 --------------------
 [0020]
 Mizuki Himeji
 **********
-But, if I get new cookware,
-I'll be able to make even more
-food for everyone to enjoy!
+But if I get new cookware, I'll be able
+to make even more food for everyone
+to enjoy!
 
 --------------------
 [0021]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
-J-Just the intention alone makes us
-happy.
-Ahaha... ha... Guys, what do we do?
+J-Just that wish alone makes us all
+very happy. Ahaha... Haha... Ha...
+Guys, what do we do?
 
 --------------------
 [0022]
@@ -170,58 +167,57 @@ Our lives depend on it.
 [0023]
 Hideyoshi Kinoshita
 **********
-We need to find our way out of this...
+We need to find a way out of this.
 It's a matter of life or death.
 
 --------------------
 [0024]
 Kouta Tsuchiya
 **********
-...We can't lose, 
-no matter what...!
+We can't afford to lose, no matter what!
 
 --------------------
 [0025]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
-That's right, we will live to see that 
-wondrous morning sun, tomorrow!
-Guys, let's do this!
+That's right. We're going to live to see
+the light of tomorrow! We can do this,
+right guys?
 
 --------------------
 [0026]
-Idiots
+Everyone
 **********
-Yeah!
+For the light of tomorrow!
 
 --------------------
 [0027]
 Minami Shimada
 **********
-...Huh, they've formed some sort of 
-huddle.
-And... was that a battle cry?
+Hey, it looks like they're in some sort
+of huddle. And... Did I just hear what
+sounded like a battle cry?
 
 --------------------
 [0028]
 Mizuki Himeji
 **********
-With all that enthusiasm, 
-they're going to be
-exhausted by the end of the game.
+Sounds like it. With all that
+enthusiasm, they're going to be really
+exhausted by the end of the game!
 
 --------------------
 [0029]
 Minami Shimada
 **********
-That'll be perfect, then.
-Once you win your cookware, you'll be
-able to make them a little dinner.
+Well, that's perfect, right? Once you
+win that prize, you'll be able to make
+them a little pick-me-up.
 
 --------------------
 [0030]
 Mizuki Himeji
 **********
-Ah, you're right. I'll do my best!
+Oh, you're right. I'll do my best!
 
 --------------------

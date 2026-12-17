@@ -1,0 +1,1 @@
+extern s32 crifs_verify_file_hash(s32,s32,s32,s32);void crifs_verify_hash_by_path(s32 a,s32 b,s32 c){crifs_verify_file_hash(a,0,b,c);}

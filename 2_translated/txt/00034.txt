@@ -1,23 +1,21 @@
 [0000]
 Hideyoshi Kinoshita
 **********
-Alright, looks like this'll be my first
-match. I wonder what kind of strategy I
-should use...
+Alright, looks like this'll be my first match.
+I wonder what kind of strategy I should use...
 
 --------------------
 [0001]
 Yuuko Kinoshita
 **********
-Stop dreaming.
-Look at your opponents. 
-Do you really think you can beat us?
+As if any kind of strategy could help you win.
+Look at your opponents. Do you really think you can beat us?
 
 --------------------
 [0002]
 Mizuki Himeji
 **********
-Kinoshita, please take care of me
+Let's have a good match, Hideyoshi.
 
 --------------------
 [0003]
@@ -39,7 +37,7 @@ Yuuko Kinoshita
 **********
 Man, what an unexpected coincidence.
 We tried to challenge other students,
-but they ran away as soon as they saw us.
+but they all ran away as soon as they saw us.
 
 --------------------
 [0006]
@@ -53,8 +51,7 @@ I want to run away, myself!
 Yuuko Kinoshita
 **********
 Is that so?
-I guess we'll have to consider this a 
-loss for you.
+I guess we'll have to consider this a loss for you.
 
 --------------------
 [0008]
@@ -69,13 +66,13 @@ no matter what!
 Yuuko Kinoshita
 **********
 He really is serious...
-Looks like he really does have a 
-boyfriend, just like I thought.
+Looks like he really does have a boyfriend, just like I thought.
+
 --------------------
 [0010]
 Hideyoshi Kinoshita
 **********
-Sis, what are you mumbling about?
+What are you mumbling about, now?
 
 --------------------
 [0011]

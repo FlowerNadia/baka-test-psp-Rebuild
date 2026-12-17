@@ -1,0 +1,7 @@
+extern s32 board_normalize_map_index(s32),board_normalize_object_index(s32);typedef struct {s32 pair[16];s32 flags;} Row;extern Row board_map_object_layouts[];
+s32 board_map_object_id(s32 a,s32 b){s32 i,j;a&=255;b&=255;i=board_normalize_map_index(a);j=board_normalize_object_index(b);return *(s32*)((u8*)&board_map_object_layouts[i]+j*8);}
+s32 board_step_axis_clamped(float*p,float step,float end){float v=*p+step;*p=v;if(!(step<=0.f)){if(!(v<end)){*p=end;return 1;}return 1;}if(v<=end)*p=end;return 1;}
+extern u8 board_group_change_state[],board_player_table[];s32 board_find_group_owner(s32);void board_clear_group_changes(void);u8 *items_get_or_default(void*,s32);
+void board_snapshot_group_owners(void){s32 i;u8*p;board_clear_group_changes();i=0;p=board_group_change_state;do{p[12]=0;p[4]=255;{s32 id=board_find_group_owner(i&255);if(id!=255){p[12]=1;p[4]=items_get_or_default(board_player_table,id)[9];}}i++;p=board_group_change_state+i;}while(i<7);board_group_change_state[3]=1;}
+s32 board_direction_between_tiles(u8,s32);s32 board_neighbor_at(u8,s32);s32 board_is_forward_neighbor(s32,u8);
+s32 board_first_forward_direction(u8*p){s32 id,i=0;do{id=board_neighbor_at(p[5],i&255);if(board_is_forward_neighbor(id,p[6]))return board_direction_between_tiles(p[5],id);i++;}while(i<4);return 0;}

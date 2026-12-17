@@ -1,0 +1,14 @@
+{
+  "names_japanese": ["明久", "瑞希", "美波", "雄二", "秀吉", "康太", "翔子", "優子", "美春"],
+  "name_source": "ebootStrs entries 25-33, first names",
+  "motions": [
+    {"key": "ui_viewer_standby", "japanese": "待機"},
+    {"key": "ui_viewer_walk_forward", "japanese": "歩行(前)"},
+    {"key": "ui_viewer_walk_backward", "japanese": "歩行(後)"},
+    {"key": "ui_viewer_joy", "japanese": "喜び"},
+    {"key": "ui_viewer_shock", "japanese": "ショック"},
+    {"key": "ui_viewer_victory", "japanese": "勝利"},
+    {"key": "ui_viewer_defeat", "japanese": "敗北"},
+    {"key": "ui_viewer_rest", "japanese": "休み"}
+  ]
+}

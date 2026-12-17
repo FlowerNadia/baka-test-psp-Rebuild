@@ -1,0 +1,3 @@
+extern s32 savedata_write_file_tick(s32,s32,s32,void*,s32,s32,void*);
+extern u8 savedata_system_key[],savedata_slots_key[],system_data_filename[],save_data_filename[],savedata_work[];
+s32 savedata_write_named_file_tick(s32 a,s32 b,s32 c,s32 d){s32 r;if(b==0){r=savedata_write_file_tick(a,0,savedata_work[0x867]==0,system_data_filename,c,d,savedata_system_key);}else if(b==2){r=savedata_write_file_tick(a,0,1,system_data_filename,c,d,savedata_system_key);}else{r=savedata_write_file_tick(a,0,b,save_data_filename,c,d,savedata_slots_key);}return r;}

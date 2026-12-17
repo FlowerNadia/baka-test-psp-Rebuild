@@ -1,0 +1,2 @@
+extern char D_0894DE8C[];s32 libc_memcmp(const void*,const void*,u32);
+s32 find_riff_offset(u8*data,s32 length,s16*out){s32 i,best=0x7fffffff;for(i=0;i<length-3;i++){if(libc_memcmp(data+i,D_0894DE8C,4)==0){best=i<best?i:best;break;}}if(best!=0x7fffffff){*out=best;return 0;}*out=0;return -1;}

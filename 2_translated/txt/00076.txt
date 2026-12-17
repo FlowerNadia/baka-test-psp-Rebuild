@@ -81,7 +81,7 @@ Yuuji?
 [0012]
 Minami Shimada
 **********
-Kinoshita, What prize are
+Kinoshita, what prize are
 you fighting for?
 
 --------------------
@@ -109,7 +109,7 @@ can finally bring our love to harvest!
 [0016]
 Minami Shimada
 **********
-Aki, Fight me!
+Aki, fight me!
 
 --------------------
 [0017]
@@ -162,7 +162,7 @@ I'll definitely not hand it over!
 [0024]
 Minami Shimada
 **********
-Kouta, Give me a 
+Kouta, give me a 
 victory.
 
 --------------------
@@ -182,7 +182,7 @@ I can take her!
 [0027]
 Shouko Kirishima
 **********
-... you won't surpass me.
+... You won't surpass me.
 
 --------------------
 [0028]
@@ -283,7 +283,7 @@ I got careless there.
 Souichi Nishimura
 **********
 Your ability is lacking! To the
-Supplementary class!
+supplementary class!
 
 --------------------
 [0043]
@@ -361,13 +361,13 @@ Shouko Kirishima
 Souichi Nishimura
 **********
 That also means your ability is inadequate.
-To the Remedial class at once!
+To the remedial class at once!
 
 --------------------
 [0055]
 Shouko Kirishima
 **********
-... it can't be helped.
+... It can't be helped.
 
 --------------------
 [0056]
@@ -515,7 +515,7 @@ in no time!
 Minami Shimada
 **********
 This equipment is now
-complete. feels good.
+complete. Feels good.
 
 --------------------
 [0078]

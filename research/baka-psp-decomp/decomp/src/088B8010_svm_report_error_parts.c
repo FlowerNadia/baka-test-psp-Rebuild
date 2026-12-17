@@ -1,0 +1,3 @@
+typedef struct {void (*fn)(s32,char*);s32 arg;} LogCB; extern LogCB D_08AE5A58;
+extern char D_08B21DB0[]; extern s32 crw_strncpy_ignoring_capacity(char*,s32,const char*,s32); extern s32 crw_strncat_ignoring_capacity(char*,s32,const char*,s32);
+void svm_report_error_parts(const char*a,const char*b){crw_strncpy_ignoring_capacity(D_08B21DB0,256,a,255);crw_strncat_ignoring_capacity(D_08B21DB0,256,b,255);if(__builtin_expect(D_08AE5A58.fn!=0,0))D_08AE5A58.fn(D_08AE5A58.arg,D_08B21DB0);}

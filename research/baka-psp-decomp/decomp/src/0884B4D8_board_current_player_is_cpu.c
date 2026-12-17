@@ -1,0 +1,2 @@
+extern u8 board_player_table[];extern u8 *board_get_turn_info(void),*items_get_or_default(void*,u8);
+s32 board_current_player_is_cpu(void){u8*p=board_get_turn_info();u8 result;p=items_get_or_default(board_player_table,p[2]);switch(p[8]){case 1:result=1;break;default:return 0;}if(result)return 1;return 0;}

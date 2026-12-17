@@ -1,0 +1,1 @@
+f32 math_floor_f32(f32 x){union{f32 f;s32 i;}u,v;s32 i,j,m;u.f=x;i=u.i;j=((i>>23)&255)-127;if(j<23){if(j<0){if(1.0e30f+x>0.0f){if(i>=0)i=0;else if(i&0x7fffffff)i=0xbf800000;}}else{m=0x7fffff>>j;if((i&m)==0)return x;if(1.0e30f+x>0.0f){if(i<0)i+=0x800000>>j;i&=~m;}}}else{if(j==128)return x+x;return x;}v.i=i;return v.f;}

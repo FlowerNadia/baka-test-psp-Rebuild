@@ -1,0 +1,2 @@
+extern void memset(void*,s32,u32);
+s32 board_player_check_roll_streak(u8*p){s32 low=1,high=1,i;u8 kind=p[12];u8*q=p+32;if((s32)kind>=0&&(s32)kind<6){memset(q,0,4);return 0;}for(i=0;i<3;i++){u8 c=*(u8*)((u32)q+i);if(c==0){low=0;high=0;}if(c<5)high=0;if(c>=3)low=0;}if(high){memset(q,0,4);return 1;}if(low){memset(q,0,4);return 2;}return 0;}

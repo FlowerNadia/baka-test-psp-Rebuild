@@ -2,7 +2,7 @@
 Minami Shimada
 **********
 So that makes two wins.
-One more and I can get those VIP tickets!
+Just one more and I can get those VIP tickets!
 I have to do my best.
 
 --------------------
@@ -22,17 +22,17 @@ When will you learn?
 [0003]
 Miharu Shimizu
 **********
-I should be saying that to you, Onee-Sama
-You already have me, so why?!
-Why do you want to date an idiot pig?!
+I should be saying that to you, my darling!
+You already have me, so why?
+Why do you want to date a disgusting pig?!
 
 --------------------
 [0004]
 Minami Shimada
 **********
-What?! It's not a date! It's just ...
-I can learn about Aki's preferences.
-So I can protect Hazuki, you know?
+What?! It's not a date!
+It's just so I can... Learn about Aki's preferences.
+So I can protect Hazuki from him, you know?
 
 --------------------
 [0005]
@@ -61,33 +61,30 @@ I can't really see a difference.
 [0008]
 Yuuji Sakamoto
 **********
-It's all about getting the prize!
-I have no future if I don't get it.
-I'll unleash my true power! Wild Lord!
+It's about getting the prize!
+I have no future if I can't get that back!
+If I have to, I'll unleash my true power! Wild Lord!
 
 --------------------
 [0009]
 Kouta Tsuchiya
 **********
-Yuuji's aim is the marriage application
-of Kirishima and him. It's being kept in
-Kirishima's treasure room...
+Yuuji is aiming for the marriage application.
+It's in Kirishima's treasury.
 
 --------------------
 [0010]
 Minami Shimada
 **********
-If he wanted to hand it in to the
-officials, Wouldn't it be better if he
-just tell Kirishima.
+If he wanted to make it official,
+couldn't he just ask her to file it?
 
 --------------------
 [0011]
 Yuuji Sakamoto
 **********
-Who wants to hand it in!
-I just want to win!
-And have my future returned to me!
+I don't want to hand it in!
+I'm here to win back my future!
 
 --------------------
 [0012]
@@ -108,7 +105,7 @@ installed, are you?
 [0014]
 Kouta Tsuchiya
 **********
-............I have no reason to answer.
-Start......!
+I plead the fifth.
+Begin!
 
 --------------------

@@ -1,0 +1,2 @@
+extern f32 math_cos_f32(f32);extern f32 D_08956FC0,D_08956FC4,D_08956FC8,D_08956FCC;
+void adx_compute_predictor_coefficients(s32 a,s32 b,s16*x,s16*y){struct {f32 q,u,v;} loc;f32 fa=(f32)a,fb=(f32)b;f32 angle=fa*6.28318548f/fb;f32 root=__builtin_allegrex_sqrt_s(2.0f);f32 one=D_08956FC8;*(volatile f32*)&loc.u=root-math_cos_f32(angle);*(volatile f32*)&loc.v=root-one;*(volatile f32*)&loc.q=(loc.u-__builtin_allegrex_sqrt_s((loc.u+loc.v)*(loc.u-loc.v)))*(one/loc.v);*x=(s32)((loc.q+loc.q)*D_08956FCC);*y=(s32)((-loc.q*loc.q)*D_08956FCC);}

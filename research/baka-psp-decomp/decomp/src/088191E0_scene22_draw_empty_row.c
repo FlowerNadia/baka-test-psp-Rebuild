@@ -1,0 +1,4 @@
+void sprite_draw_id_at(u16,s32,s32,u16,s32);void sprite_draw_x_advance_at(u16,u16,s32,s32,u16,u32);void sprite_draw_horizontal_strip_at(u16,u16,u16,u16,u16,u32);extern u16 D_08930D20[];
+typedef struct {s32 x,y;} Pos;
+static inline void draw_segments(Pos pos,s32 color){s32 i=0;u16*p=D_08930D20;do{sprite_draw_x_advance_at((u16)(i+18),*p,pos.x,pos.y,65535,color);i++;pos.x=(s16)(pos.x+*p);p++;}while(i<5);}
+void scene22_draw_empty_row(s16 x,s16 y,u32 color){s16 ty,tx;s32 id=77;s16 fx,fy;{Pos pos;pos.x=x;pos.y=y;draw_segments(pos,color);}ty=y+18;tx=x+14;sprite_draw_id_at(id,tx,ty,65535,color);tx=x+30;sprite_draw_id_at(id,tx,ty,65535,color);tx=x+46;sprite_draw_id_at(id,tx,ty,65535,color);tx=x+108;sprite_draw_id_at(72,tx,(s16)(y+14),65535,color);{s32 a=47,b=24;fx=x+208;fy=y+6;sprite_draw_horizontal_strip_at(a,(u16)fx,(u16)fy,b,65535,color);}}

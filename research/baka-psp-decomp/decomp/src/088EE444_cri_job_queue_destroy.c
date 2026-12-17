@@ -1,0 +1,1 @@
+typedef struct {void *a;char pad4[0x50];void *b;} Obj;extern void *memset(void*,s32,u32);extern void cri_job_list_clear(void*),cri_cs_destroy_lwmutex(void*);void cri_job_queue_destroy(Obj*p){if(p->b){cri_job_list_clear(p->b);p->b=0;}if(p->a){cri_cs_destroy_lwmutex(p->a);p->a=0;}memset(p,0,0x5c);}

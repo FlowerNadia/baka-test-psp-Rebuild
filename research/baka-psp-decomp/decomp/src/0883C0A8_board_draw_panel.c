@@ -1,0 +1,7 @@
+extern void sprite_set_pos_color(s16,s16,s32,s32);extern void sprite_draw_resized_strip(u16,u16,u16);
+void sprite_draw_resized_strip_at(u16 a,u16 b,u16 c,u16 d,u16 e,s32 f,s32 g){sprite_set_pos_color((s16)b,(s16)c,f,g);sprite_draw_resized_strip(a,d,e);}
+s32 approach_s16_shifted(s16 target,s16*p,s8 speed,u8 shift){s16 step;if(shift==0||shift>=8)shift=3;step=(target-*p)>>shift;if((speed>0&&step<speed)||(speed<0&&speed<step))step=speed;*p+=step;if((speed>0&&*p>=target)||(speed<0&&*p<=target)){*p=target;return 1;}return 0;}
+typedef struct {u8 pad[0x4e];u16 mode;u8 pad50[0x138];u8 flag188,flag189,flag18a,flag18b;u8 pad18c[0x90];u8 flag21c;} GlobalDE; extern GlobalDE dialogue_script_state;extern void voice_play_channel3_cue(u16,u8);
+s32 script_op_play_cue(u16 a,u8 b){if(b<=0){dialogue_script_state.flag189=0;dialogue_script_state.flag18b=0;if(dialogue_script_state.mode!=2&&dialogue_script_state.flag21c==0&&a<22){voice_play_channel3_cue(a,b);dialogue_script_state.flag189=1;dialogue_script_state.flag188=0;dialogue_script_state.flag18b=1;}}return 1;}
+typedef struct {u8 pad[0x370];u8 *object;} GlobalA9;extern GlobalA9 sprite_resource_table;extern u16 board_panel_sprite_ids[];extern void sprite_set_active_resource(s32);extern void texture_bind_with_offsets(void*,s32,s32);extern void sprite_draw_nine_slice(u16,u16,u16,s16,s16,s32);
+void board_draw_panel(u8 a,s16 b,s16 c,u16 d,u16 e,s32 f){sprite_set_active_resource(55);texture_bind_with_offsets(sprite_resource_table.object+12,0,0);sprite_draw_nine_slice(board_panel_sprite_ids[a],d,e,b,c,f);}

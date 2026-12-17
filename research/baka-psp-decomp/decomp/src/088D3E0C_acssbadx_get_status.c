@@ -1,0 +1,1 @@
+extern s32 adxt_GetStat(s32);s32 acssbadx_get_status(s32 *a){s32 r=adxt_GetStat(a[1]);switch(r){case 0:r=0;break;case 1:case 2:r=1;break;case 3:case 4:r=2;break;case 5:r=3;break;case 6:r=4;break;default:r=4;break;}return r;}

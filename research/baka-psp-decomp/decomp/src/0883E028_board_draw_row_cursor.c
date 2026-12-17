@@ -1,0 +1,2 @@
+extern void sprite_draw_horizontal_strip_at(u16,u16,u16,u16,u16,s32);extern void sprite_draw_id_at(u16,s16,s16,u16,s32);
+void board_draw_row_cursor(s16 x,s16 y,u16 a,u16 b,s16 step,u8 index,s32 mode){s16 row=y+index*step;sprite_draw_horizontal_strip_at(0x10a,x+10,row-2,a,65535,mode);sprite_draw_id_at(0x132,x,row,65535,mode);sprite_draw_id_at(0x133,x+b,row,65535,mode);}

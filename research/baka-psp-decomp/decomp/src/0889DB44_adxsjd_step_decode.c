@@ -1,0 +1,3 @@
+#define F(p,t,o) (*(t*)((char*)(p)+(o)))
+extern s32 adxb_get_decode_state(void*);extern void adxb_step_decode_dispatch(void*);extern s32 adxb_get_consumed_bytes(void*);extern s32 adxb_get_decoded_frames(void*);extern void adxsjd_decexec_start(void*);extern void adxsjd_commit_decode(void*);
+void adxsjd_step_decode(void*p){void*q=F(p,void*,4);s32 n,a,b;if(!adxb_get_decode_state(q))adxsjd_decexec_start(p);adxb_step_decode_dispatch(q);if(adxb_get_decode_state(q)==3)adxsjd_commit_decode(p);n=F(q,s16,0x98);if((n==10)|(n==20))goto update;if(n==11)goto update;if(n==12)goto update;if(n!=15)return;update:{void*q2=F(p,void*,4);a=adxb_get_consumed_bytes(q2);b=adxb_get_decoded_frames(q2);F(p,s32,0x2C)+=b;F(p,s32,0x30)+=a;F(p,s32,0x34)+=b;}}

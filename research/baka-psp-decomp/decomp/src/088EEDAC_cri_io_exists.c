@@ -1,0 +1,3 @@
+typedef struct{s32 type,x[3];}IoKind;s32 cri_psp_io_classify_path(void*,IoKind*);
+s32 cri_psp_io_get_device_id(void*path,s32*out){IoKind k;s32 v,r=cri_psp_io_classify_path(path,&k);if(k.type<0)goto bad;if(k.type<3){*out=0;}else{v=1;if(k.type!=3)goto bad;store:*out=v;}return r;bad:v=-1;goto store;}
+s32 cri_io_exists(s32*p,s32 a,s32*out){s32 r=-1;s32(*cb)(s32,s32*);*out=0;cb=(s32(*)(s32,s32*))p[0];if(cb)r=cb(a,out);return r;}

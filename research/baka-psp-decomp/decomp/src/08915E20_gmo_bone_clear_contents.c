@@ -1,0 +1,1 @@
+extern void gmo_bone_release(s32); extern void gmo_free_pool0(s32); void gmo_bone_clear_contents(s32 *p){if(p){gmo_bone_release(p[4]); p[4]=0; gmo_free_pool0(p[7]); gmo_free_pool0(p[8]); gmo_free_pool0(p[9]); gmo_free_pool0(p[10]);p[7]=0;p[8]=0;p[9]=0;p[10]=0;p[11]=0;p[12]=0;p[13]=0;p[14]=0;}}

@@ -1,0 +1,7 @@
+extern u8 board_player_table[],board_sale_menu_state[],board_scene_state[];s32*items_get_or_default(void*,s32);s32 board_tile_price(s32),board_tile_owner(s32),board_tile_count(void);
+u8 board_can_afford_tile(u8 a,u8 b){s32 n=*items_get_or_default(board_player_table,b);if(n>=board_tile_price(a))return 1;return 0;}
+void board_collect_owned_tiles(u8 a,u8*out,u8*count){s32 i,n;u8 c=0;n=board_tile_count();for(i=0;i<n;i++){if(board_tile_owner(i&255)==a)out[c++]=i;}*count=c;}
+void board_reset_sale_menu(void);s32 board_sale_transaction_step(void);
+s32 board_sale_menu_step(void){switch(board_sale_menu_state[0]){case 0:board_sale_menu_state[1]=1;*(u16*)(board_sale_menu_state+2)=255;board_sale_menu_state[0]=1;break;case 1:if(board_sale_transaction_step())board_sale_menu_state[0]=2;break;default:board_reset_sale_menu();return 2;}return 0;}
+void board_event_overlay_clear(void),board_event_overlay_begin(s32,s32,s32);s32 board_event_overlay_tick(void);void memset(void*,s32,u32);
+s32 board_tile_event_12_tick(void){u8*p=board_scene_state+0xa4;switch(p[0]){case 0:board_event_overlay_begin(12,0,0);p[1]=1;p[0]++;break;case 1:if(board_event_overlay_tick())p[0]++;break;default:board_event_overlay_clear();memset(p,0,4);return 1;}return 0;}

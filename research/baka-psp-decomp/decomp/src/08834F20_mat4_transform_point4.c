@@ -1,0 +1,2 @@
+typedef struct{f32 x,y,z,w;} Vec4F20;
+void mat4_transform_point4(Vec4F20*out,Vec4F20*v,f32*m){Vec4F20 r;r.x=v->x*m[0]+v->y*m[4]+v->z*m[8]+m[12];r.y=v->x*m[1]+v->y*m[5]+v->z*m[9]+m[13];r.z=v->x*m[2]+v->y*m[6]+v->z*m[10]+m[14];r.w=v->x*m[3]+v->y*m[7]+v->z*m[11]+v->w*m[15];*out=r;}

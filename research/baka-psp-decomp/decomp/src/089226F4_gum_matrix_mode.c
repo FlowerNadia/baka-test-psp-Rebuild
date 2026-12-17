@@ -1,0 +1,2 @@
+typedef struct {s32 v[16];} Matrix;typedef struct {Matrix*base,*end,*saved;} MatrixStack;extern s32 gum_current_mode;extern Matrix *gum_current_matrix;extern MatrixStack gum_matrix_stacks[];
+void gum_matrix_mode(s32 n) { Matrix *p; gum_matrix_stacks[gum_current_mode].saved=gum_current_matrix; p=gum_matrix_stacks[n].saved; if(p){gum_current_mode=n;gum_current_matrix=p;} }

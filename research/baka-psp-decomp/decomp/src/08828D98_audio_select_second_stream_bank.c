@@ -1,0 +1,2 @@
+typedef struct{u16 x,y;} Config;typedef struct{u8 pad[0x330];Config*cfg;u8 pad2[0x118];s32 mode;} State;extern State audio_manager;
+void audio_select_second_stream_bank(s32 a){s32 v=a&255;do{if(v<2){audio_manager.mode=v;break;}audio_manager.mode=audio_manager.cfg->y;}while(0);}

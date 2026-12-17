@@ -1,0 +1,2 @@
+typedef s32 (*Cmp)(s32,s32,s32);
+s32 cpk_gtoc_binary_search_range(s32 lo,s32 hi,s32 a,s32 b,Cmp cmp){s32 mid,r,out;for(;;){mid=(lo+hi)/2;r=cmp(mid,a,b);if(!r)return mid;if(lo>=hi){break;}if(r<0){if(mid>0){if(mid==lo){break;}mid--;}hi=mid;}else lo=mid+1;}return -1;}

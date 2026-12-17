@@ -7,7 +7,7 @@ Woohoo! I won! I won!
 [0001]
 Shouko Kirishima
 **********
-...I was careless...
+I was careless.
 I never expected this ending.
 
 --------------------
@@ -29,10 +29,9 @@ My book! My limited edition! Ahhhhh!
 [0004]
 Hideyoshi Kinoshita
 **********
-Ca..calm down, sis!
-You still have chance to get it!
-So please don't go berserk!
-
+C-Calm down, sis!
+You can still get it!
+Just please don't go beserk!
 
 --------------------
 [0005]
@@ -47,8 +46,7 @@ until you reach your goal.
 Yuuko Kinoshita
 **********
 Thank you, class rep.
-Alright! 
-I'll bet everything on my next battle!
+Alright! I'll bet everything on my next battle!
 
 --------------------
 [0007]

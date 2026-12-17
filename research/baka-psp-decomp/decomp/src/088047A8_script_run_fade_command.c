@@ -1,0 +1,2 @@
+extern void msg_clear_speaker(s32);extern s32 msg_fade_in_or_bypass(s32);extern struct {s32 (*f[16])(s32);}fade_api;
+s32 script_run_fade_command(u16 n,s32 x,u8 mode){s32 ok;if(mode){ok=1;goto go;}switch(n){case 0xfff5:ok=fade_api.f[12](x);break;case 0xfff9:ok=fade_api.f[8](x);break;case 0xfff8:ok=fade_api.f[9](x);break;case 0xfff6:ok=fade_api.f[11](x);break;default:return 1;}go:if(ok){if(n==0xfff9||n==0xfff6)return msg_fade_in_or_bypass(mode);if(n==0xfff8||n==0xfff5)msg_clear_speaker(0);return 1;}return 0;}

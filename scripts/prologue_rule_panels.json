@@ -1,0 +1,19 @@
+{
+  "font_size": 14,
+  "line_step": 20,
+  "paragraph_gap": 12,
+  "left": 20,
+  "top": 14,
+  "width": 440,
+  "panels": {
+    "1072": [
+      "prologue_rules_currency",
+      "prologue_rules_battle",
+      "prologue_rules_players",
+      "prologue_rules_prize"
+    ],
+    "1073": [
+      "prologue_prize_wishes"
+    ]
+  }
+}

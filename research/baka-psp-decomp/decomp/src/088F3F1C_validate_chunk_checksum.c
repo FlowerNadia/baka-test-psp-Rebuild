@@ -1,0 +1,3 @@
+typedef struct CRCState {u8 pad0[12];s32 state;u8 pad10[4];s32 error;u8 pad18[4];u32 checksum;u8 pad20[36];u32 length;u32 remaining;u8 pad4C[4];const u8 *data;u8 pad54[5];s8 flag;} CRCState;
+extern void cri_report_error(s32,const char*,...); extern char D_08953CFC[];
+s32 validate_chunk_checksum(CRCState*p){u32 length=p->length;const u8*data=p->data;u32 hash=length,n=length;while(n--){hash=hash*769+*data++;} {u32 check=hash?~hash:(u32)-2;if(check!=p->checksum){cri_report_error(1,D_08953CFC);p->state=7;p->error=5;return 0;}if(p->flag){p->state=5;}else{p->remaining=length;p->state=6;}return 1;}}

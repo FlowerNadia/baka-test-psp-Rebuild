@@ -1,0 +1,2 @@
+typedef struct {s32 handle; char pad[64];} SoundSlot;extern struct {SoundSlot slots[12];} audio_manager;extern s32 acs_get_sound_status(s32);
+s32 audio_channel_get_status(u8 a){if(a<12){volatile SoundSlot *p=(volatile SoundSlot*)((u8*)&audio_manager+a*68);return acs_get_sound_status(p->handle);}else return 0;}

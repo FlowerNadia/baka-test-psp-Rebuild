@@ -1,0 +1,2 @@
+extern s32 audio_output_channel_ids[]; extern s32 sceAudioGetChannelRestLength(s32);
+s32 audio_get_channel_rest_length(u32 a){if(a>=4)return 0x80440010;return sceAudioGetChannelRestLength(audio_output_channel_ids[a]);}

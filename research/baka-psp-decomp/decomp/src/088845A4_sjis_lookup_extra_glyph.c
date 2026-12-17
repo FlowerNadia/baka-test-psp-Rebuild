@@ -1,0 +1,2 @@
+extern u16 * font_extra_sjis_codes;
+u16 sjis_lookup_extra_glyph(s32 a){s32 c=a&0xffff;u16*p;u16 result;s32 i;if(c<0x9873)goto invalid;result=0xffff;i=result-0xffff;p=font_extra_sjis_codes;goto loop;invalid:return 0xffff;loop:do{if(c==*p){result=i+0xD80;break;}i++;p++;}while(i<24);return result;}

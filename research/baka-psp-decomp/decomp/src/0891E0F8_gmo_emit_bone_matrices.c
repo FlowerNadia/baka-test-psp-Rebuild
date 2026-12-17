@@ -1,0 +1,6 @@
+typedef struct{u32 v[16];}Mat;
+typedef struct{u8 p[8];u32*cursor,*end;u8 q[8];u32 flags;u8 r[0x54];Mat*matrix;s32 count;s32*indices;s32 nindices;}Gpu;
+extern Gpu gmo_command_context;
+static inline __attribute__((always_inline)) void matrixwrite(u32**cursor,u32*src){u32*out=*cursor;s32 j=3;
+again:{u32 a=src[0],b=src[1],c=src[2];*out++=(a>>8)|0x2b000000;{u32*next=out;out[0]=(b>>8)|0x2b000000;out+=2;next[1]=(c>>8)|0x2b000000;}src+=4;}if(--j>=0)goto again;*cursor=out;}
+void gmo_emit_bone_matrices(void){Gpu*g=&gmo_command_context;if(g->flags&0x20000){s32 count=g->count;if(count){Mat*src=g->matrix;u32**cur=&g->cursor;s32 n;if((u32)g->end<(u32)g->cursor+0x1a4){g->end=0;return;}*(*cur)++=0xff000000;n=g->nindices;if(!n){s32 i;n=count<8?count:8;i=0;if(n>0){Mat*m=src;do{*(*cur)++=0x2a000000|(i*12);matrixwrite(cur,m->v);m++;i++;}while(i<n);}}else{u32 i;s32*indices=g->indices;n=n<8?n:8;for(i=0;__builtin_expect((s32)i<n,1);i++){Mat*m=&src[indices[i]];*(*cur)++=0x2a000000|(i*12);matrixwrite(cur,m->v);}}}}}

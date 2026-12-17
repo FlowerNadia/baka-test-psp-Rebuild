@@ -1,0 +1,3 @@
+extern u8 system_save_live[],options_scene_state[];
+extern void ui_counter_step_wrap_or_bounce(void*),options_make_alpha_colors(s32,s32*,s32*),render_set_vertex_depth(s32),options_menu_draw(s32,s32,s32,s32),options_draw_value_art(s32,s32,s32,s32,s32);
+void options_next_row_y(s32 unused,s32 x,s32 y,s32 a){s32 p,q;u8 *t=system_save_live+0x15F4;x=(s16)x;y=(s16)y;a &=65535;ui_counter_step_wrap_or_bounce(options_scene_state+0xE4);options_make_alpha_colors(a,&p,&q);render_set_vertex_depth(4);if(a){a=0;do{ s32 n=a&255;options_menu_draw(n,x,y,p);options_draw_value_art(n,*t,x,y,p);y=(s16)(y+28);a++;t++;}while(a<9);}}

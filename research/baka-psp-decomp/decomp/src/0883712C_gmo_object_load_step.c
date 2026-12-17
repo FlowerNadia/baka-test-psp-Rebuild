@@ -1,0 +1,1 @@
+extern void gmo_load_asset_step(void*,s32);void gmo_object_load_step(void*p,u8 x){gmo_load_asset_step((char*)p+36,x);}

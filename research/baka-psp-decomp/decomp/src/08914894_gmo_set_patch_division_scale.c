@@ -1,0 +1,2 @@
+extern f32 D_089568D0;
+void gmo_set_patch_division_scale(void *p,f32 v){if(p){f32 sentinel=D_089568D0;*(f32*)((u8*)p+0x60)=v;if(v!=sentinel){*(u32*)((u8*)p+0x14)|=0x10;return;}{u32 f=*(volatile u32*)((u8*)p+0x14);f=__builtin_allegrex_ins(f,0,4,1);*(u32*)((u8*)p+0x14)=f;}}}

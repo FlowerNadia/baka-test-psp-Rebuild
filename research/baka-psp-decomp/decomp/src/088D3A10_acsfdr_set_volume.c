@@ -1,0 +1,1 @@
+typedef struct {s32 v[9];} Obj;extern s32 acsfdr_volume_to_position(Obj*,s32);void acsfdr_set_volume(Obj*p,s32 a){p->v[7]=a;p->v[8]=acsfdr_volume_to_position(p,a);}

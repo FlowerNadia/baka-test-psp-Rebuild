@@ -1,0 +1,6 @@
+typedef struct{void*a;s32 b,c,d;void*e;s32 f;void*g;void*h;} InitData;
+typedef struct{void(*init)(void*);s32(*run)(void*);void(*finish)(void);void(*shutdown)(void);} InitOps;
+extern InitData game_boot_params;extern InitOps scene_api;extern char scene_entries[],D_089355E0[],D_089356B8[],D_089589B0[];
+extern void game_exit_callback(void),runtime_run_initializers(void),sceKernelRegisterExitCallback(s32),sceKernelDeleteCallback(s32),sceImposeSetLanguageMode(s32,s32),system_save_reset_live(s32),libc_free(void*);
+extern void*game_get_or_create_heap(void);extern s32 sceKernelCreateCallback(char*,void(*)(void),void*);
+s32 game_main(void){s32 flags,cb;void*heap=0;runtime_run_initializers();flags=256;cb=sceKernelCreateCallback(D_089356B8,game_exit_callback,&flags);if(cb<=0)goto callback_cleanup;{sceKernelRegisterExitCallback(cb);sceImposeSetLanguageMode(0,0);heap=game_get_or_create_heap();if(!heap)goto cleanup;{game_boot_params.a=scene_entries;game_boot_params.c=25;game_boot_params.b=0;game_boot_params.e=D_089589B0;game_boot_params.f=3;game_boot_params.g=D_089355E0;game_boot_params.h=heap;system_save_reset_live(1);scene_api.init(&game_boot_params);if(scene_api.run(&game_boot_params))scene_api.shutdown();scene_api.finish();}cleanup:if(heap)libc_free(heap);}callback_cleanup:if(cb>0)sceKernelDeleteCallback(cb);return 0;}

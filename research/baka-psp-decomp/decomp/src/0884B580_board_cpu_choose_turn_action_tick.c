@@ -1,0 +1,2 @@
+extern u8 D_0893D450[],board_cpu_state[];extern s32(*board_cpu_action_handlers[])(u8);
+s32 board_cpu_choose_turn_action_tick(u8 n){s32 r=board_cpu_action_handlers[board_cpu_state[0]](n);u32 next;if(r!=1){if(r!=2 || (next=board_cpu_state[0]+1,board_cpu_state[0]=next,(u8)next<2))return -1;}else{board_cpu_state[1]=0;board_cpu_state[2]=0;return D_0893D450[board_cpu_state[0]];}board_cpu_state[1]=0;board_cpu_state[2]=0;board_cpu_state[0]=0;return 0;}

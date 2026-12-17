@@ -1,0 +1,1 @@
+s32 board_step_axis_clamped(f32 *p,f32 step,f32 limit){ s32 r; *p += step; if(!(step<=0.0f)){ if(*p < limit) goto done; *p=limit; r=1; return r; } else { if(*p <=limit) *p=limit; } done: r=1; return r; }

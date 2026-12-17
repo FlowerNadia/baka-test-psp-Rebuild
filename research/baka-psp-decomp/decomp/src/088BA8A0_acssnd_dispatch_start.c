@@ -1,0 +1,2 @@
+typedef void (*Call)();typedef struct {Call fn[8];} Table;typedef struct {Table*vt;} Receiver;typedef struct {s32 pad[2];Receiver*r;} Sound;typedef struct {s32 kind,a,b,c,d,e,f,g,h,i;} Command;
+void acssnd_dispatch_start(Sound*p,Command*q){switch(q->kind){case 0:p->r->vt->fn[2](p->r,q->a);break;case 1:p->r->vt->fn[3](p->r,q->a);break;case 2:p->r->vt->fn[4](p->r,q->a,q->h,q->i);break;case 3:p->r->vt->fn[5](p->r,q->b,q->c);break;case 4:p->r->vt->fn[6](p->r,q->d,q->e);break;case 5:p->r->vt->fn[7](p->r,q->f,q->g);break;}}

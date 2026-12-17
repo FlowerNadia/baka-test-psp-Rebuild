@@ -1,0 +1,1 @@
+s32 fpl_arena_free_bytes(void *p) { return ((((u32)(*(s32*)((u8*)p+8)-24)>>3)-*(s32*)((u8*)p+12))*8)-8; }

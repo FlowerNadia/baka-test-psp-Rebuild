@@ -1,0 +1,2 @@
+extern s32 adx_log_mode;extern void libc_vsprintf(void*,const char*,__builtin_va_list);extern void libc_printf(void*);
+void adx_log_mode_zero(const char *fmt,...){char buf[128];__builtin_va_list ap;__builtin_va_start(ap,fmt);if(!adx_log_mode){libc_vsprintf(buf,fmt,ap);libc_printf(buf);}__builtin_va_end(ap);}

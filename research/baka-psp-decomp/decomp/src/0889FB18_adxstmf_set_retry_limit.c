@@ -1,0 +1,1 @@
+extern void adx_enter_noop(void),adx_leave_noop(void);extern s32 adxstmf_retry_limit;void adxstmf_set_retry_limit(s32 a){adx_enter_noop();adxstmf_retry_limit=a;adx_leave_noop();}

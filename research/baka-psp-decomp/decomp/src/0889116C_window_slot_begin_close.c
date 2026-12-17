@@ -1,0 +1,2 @@
+/* identical to window_slot_begin_open (matched), with its names changed by decompdecomp */
+extern void *window_slots[32];extern void window_begin_close(void*,s16,s16);void window_slot_begin_close(u8 n,s16 x,s16 y){if(window_slots[n]!=NULL&&n<32)window_begin_close(window_slots[n],x,y);}

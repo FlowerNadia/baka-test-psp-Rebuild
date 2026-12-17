@@ -7,13 +7,13 @@ How......could I lose.....
 [0001]
 Kouta Tsuchiya
 **********
-......Our public asset......
+......Our prize.....
 
 --------------------
 [0002]
 Miharu Shimizu
 **********
-You're joking! I didn't lose!
+You're kidding right! No way I lost!
 That didn't count!
 
 --------------------
@@ -21,16 +21,15 @@ That didn't count!
 Hideyoshi Kinoshita
 **********
 That didn't count?
-This time, I won. A three-win streak,
-I can finally get the prize.
+This time, I won.
+A three-win streak, I can finally get the prize.
 
 --------------------
 [0004]
 Miharu Shimizu
 **********
-Kinoshita-san, you'll let this slip!?
-You lost to your brother as an elder 
-sister!?
+Yuuko, you're gonna let this happen!?
+You lost to your younger brother!?
 
 --------------------
 [0005]
@@ -43,9 +42,9 @@ He won fair and square, nothing we can do.
 [0006]
 Hideyoshi Kinoshita
 **********
-Well said. You lack strength
-As expected of my sister, 
-you're willing to admit defeat.
+Well said.
+The stronger person won.
+I'm glad you can admit defeat, Big sis.
 
 --------------------
 [0007]
@@ -57,16 +56,14 @@ You think you're stronger than me?
 [0008]
 Hideyoshi Kinoshita
 **********
-No......that's not what I meant......
-uh......
+No......that's not what I meant......uh......
 
 --------------------
 [0009]
 Yuuko Kinoshita
 **********
-Hideyoshi......
-I have something to tell you later.
-Just prepare yourself and wait.
+Hideyoshi......We are gonna talk about this later.
+Just you wait.
 
 --------------------
 [0010]
@@ -93,8 +90,8 @@ I don't do well with pain!
 [0013]
 Miharu Shimizu
 **********
-I won't admit defeat for this battle!
-Let me have the prize!
+Miharu isn't going to take this laying down.
+Give me the prize!
 
 --------------------
 [0014]
@@ -114,16 +111,15 @@ I'm not giving it to anyone.
 [0016]
 Yuuko Kinoshita
 **********
-Hideyoshi......
-you actually love him that much......
+Hideyoshi......you actually love him that much......
 
 --------------------
 [0017]
 Hideyoshi Kinoshita
 **********
-The battle has ended.
-I'll go and claim my prize.
-I need to go to the principal's office.
+The battle's over.
+I'll be claiming my prize now.
+I just need to go to the principle's office.
 
 --------------------
 [0018]
@@ -138,6 +134,6 @@ I want to come with you.
 Kouta Tsuchiya
 **********
 ......Akihisa and Yuuji
-need to be informed of this.
+need know about this.
 
 --------------------

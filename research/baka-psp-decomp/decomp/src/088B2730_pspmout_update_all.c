@@ -1,0 +1,5 @@
+extern s8 pspmout_instance[];extern s32 D_08AE5788;extern void pspmout_update(void*),pspmout_lock_callback(void),pspmout_unlock_callback(void);typedef void(*CB)(void);extern void adxsjd_set_service_callbacks(CB,s32,CB,s32);extern s32 sceAudioOutput2Reserve(s32),sceAudioOutput2Release(void),sceKernelDelayThread(s32);
+void pspmout_update_all(void){if(pspmout_instance[0]==1)pspmout_update(pspmout_instance);}
+void pspmout_reserve_output2(void){if(!D_08AE5788){D_08AE5788=1;while(sceAudioOutput2Reserve(256))sceKernelDelayThread(10);}}
+void pspmout_enable_lock_callbacks(s32 a){if(a==1)adxsjd_set_service_callbacks(pspmout_lock_callback,0,pspmout_unlock_callback,0);else adxsjd_set_service_callbacks(0,0,0,0);}
+void pspmout_release_output2(void){if(D_08AE5788){while(sceAudioOutput2Release())sceKernelDelayThread(10);D_08AE5788=0;}}

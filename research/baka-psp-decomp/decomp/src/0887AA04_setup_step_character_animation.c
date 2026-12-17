@@ -1,0 +1,2 @@
+extern s32 blc_build_character_frame(s32,s32,s32); extern s32 setup_scene_state;
+void setup_step_character_animation(s32 a){s32 t=a&255;if(t<9)blc_build_character_frame(t,((s8*)(t*4+(u32)&setup_scene_state))[0x69C]&255,1);}

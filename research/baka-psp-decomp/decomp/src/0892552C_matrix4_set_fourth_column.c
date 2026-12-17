@@ -1,0 +1,1 @@
+f32 *matrix4_set_fourth_column(f32*a,const f32*b){f32 x=b[0],y=b[1],z=b[2],w=b[3];a[12]=x;a[13]=y;a[14]=z;a[15]=w;return a;}

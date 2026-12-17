@@ -1,0 +1,3 @@
+extern void adx_enter_noop(void),adx_leave_noop(void),adx_report_error(const char*);
+extern s32 adxsjd_get_ainf_volume(void*);extern void adx_output_set_volume(void*,s32);extern char D_0894A250[];
+void adxt_SetOutVol(void *p,s32 value){s32 offset;adx_enter_noop();if(p){offset=0;*(s16*)((u8*)p+0x40)=value;if(*((s8*)p+0xA9)==1)offset=adxsjd_get_ainf_volume(*(void**)((u8*)p+4));adx_output_set_volume(*(void**)((u8*)p+0xC),*(s16*)((u8*)p+0x40)+offset);}else adx_report_error(D_0894A250);adx_leave_noop();}

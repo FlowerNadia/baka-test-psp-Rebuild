@@ -1,0 +1,1 @@
+s32 pspci_classify_device(const char*p){if(p[0]=='u'){if(p[1]=='m'&&p[2]=='d')return 2;}else if(p[0]=='d'){if(p[1]=='i'&&p[2]=='s'&&p[3]=='c')return 2;}else if(p[0]=='h'){if(p[1]=='o'&&p[2]=='s'&&p[3]=='t')return 1;}else if(p[0]=='m'){if(p[1]=='s'&&(u8)(p[2]-'0')<2)return 3;}return 1;}

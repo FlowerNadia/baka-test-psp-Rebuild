@@ -1,0 +1,1 @@
+s16 title_row_x_offset(s16 x){s16 v; s16 hi=220; s16 mid=180;if(x<36 || hi<x){if(x<36)v=128-x;else v=x-128;v-=92;v=v*44/40+60;}else if(x<76 || mid<x){if(x<76)v=128-x;else v=x-128;v-=52;v=v*28/40+32;}else{if(x<128)v=128-x;else v=x-128;v=v*12/52+20;}return v;}

@@ -1,0 +1,5 @@
+typedef struct{u8 pad[0x140];u16 value,other;} Fade;extern Fade scenario_session;
+typedef struct{u16 op,target,speed;} Cmd;
+typedef struct{u32 pad;Cmd*pc;u8 p8[4];u8 c,pd,e;} Script;extern Script dialogue_script_state;
+s32 msg_scaled_step(u16);void screen_effect_step(s32);
+void script_op_fade_wave_texture(void){u16 target=dialogue_script_state.pc->target;u16 speed=dialogue_script_state.pc->speed;u16 v;dialogue_script_state.c=0;dialogue_script_state.e=0;if(speed<1)speed=1;else if(speed>=255)scenario_session.value=target;v=scenario_session.value;if(target<v){scenario_session.value=v-msg_scaled_step(speed);v=scenario_session.value;if(target>=v){scenario_session.value=target;v=scenario_session.value;}}else if(v<target){scenario_session.value=v+msg_scaled_step(speed);v=scenario_session.value;if(v>=target){scenario_session.value=target;v=scenario_session.value;}}if(v==target){if(v==0){scenario_session.value=0;scenario_session.other=0;screen_effect_step(0);}dialogue_script_state.pc++;}}

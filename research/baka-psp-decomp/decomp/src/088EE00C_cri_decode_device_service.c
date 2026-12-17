@@ -1,0 +1,1 @@
+extern void cri_job_device_service(s32);extern s32 cri_decode_devices;void cri_decode_device_service(void){cri_job_device_service(cri_decode_devices);}

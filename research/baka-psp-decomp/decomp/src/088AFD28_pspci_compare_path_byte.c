@@ -1,0 +1,1 @@
+static inline s32 norm_path(s32 c,s32 d){return c==92?d:c;} s32 pspci_compare_path_byte(s32 a,s32 b){s32 y=(s8)b,x=(s8)a;return norm_path(x,47)==norm_path(y,47)?0:-1;}

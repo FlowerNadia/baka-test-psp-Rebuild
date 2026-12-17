@@ -1,0 +1,1 @@
+s32 adxb_get_output_bits_per_sample(s16*a){return a[0x4C]==0?16:a[0x4C]==2?(a[0x4E]==2?4:a[0x4E]==1?8:16):__builtin_expect(a[0x4C]==1,1)?(a[0x4E]==2?4:16):16;}

@@ -1,0 +1,1 @@
+s32 find_u16_0080_offset(u8*p,s32 size,s16*out){s32 best=0x7fffffff,marker=0x80,i;for(i=0;i<size-1;i+=2){if(*(u16*)(p+i)==marker){best=i<best?i:best;break;}}if(best==0x7fffffff){*out=0;return -1;}*out=best;return 0;}

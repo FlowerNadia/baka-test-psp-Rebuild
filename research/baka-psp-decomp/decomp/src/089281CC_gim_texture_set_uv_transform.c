@@ -1,0 +1,5 @@
+void fpl_arena_init(void*a,u32 size){u32 n=(size-24)>>3;char*start=(char*)a+24;char*end=start+n*8;char*last=end-8;if(((a==0)|(size<49))==0){*(s32*)a=(s32)((char*)a-1);*(u32*)((char*)a+8)=size;*(void**)((char*)a+20)=start;*(s32*)((char*)a+12)=0;*(void**)((char*)a+24)=last;*(u32*)(start+4)=n-1;*(void**)(end-8)=start;*(s32*)(last+4)=0;}}
+extern s32 fpl_heap_query_allocation(void*,s32,s32*,s32,s32);
+s32 __attribute__((noinline)) fpl_heap_allocation_size(void*a,s32 b){s32 out,r=0x80000103,t;if(b){t=fpl_heap_query_allocation(a,b,&out,0,0);r=out;if(t<0)r=t;}return r;}
+s32 fpl_heap_contains_allocation(void*a,s32 b){s32 r=0,t;t=fpl_heap_allocation_size(a,b);if(t!=(s32)0x80000100)r=1<t?1:t;return r;}
+void gim_texture_set_uv_transform(s32*a,s32*b){if(a){if(!b){s32 v=a[1];v=__builtin_allegrex_ins(v,0,5,1);a[1]=v;return;}a[8]=b[0];a[9]=b[1];a[10]=b[2];a[11]=b[3];a[1]|=32;}}

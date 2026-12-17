@@ -1,0 +1,1 @@
+void tim2_unswizzle_palette_256(s32*p,s32 kind,s32 size){s32 i,j;if(size!=256)goto end; switch(kind){case 1:i=0;do{s32*q=p;j=3;do{s32 t=q[4];q[4]=q[8];q[8]=t;q++;j--;}while(j>=0);i++;p+=16;}while(i<8);break;case 3:i=0;do{s32*q=p;j=7;do{s32 t=q[8];q[8]=q[16];q[16]=t;q++;j--;}while(j>=0);i++;p+=32;}while(i<8);break;}end:;}

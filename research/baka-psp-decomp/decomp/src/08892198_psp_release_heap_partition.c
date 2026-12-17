@@ -1,0 +1,2 @@
+extern s32 psp_heap_partition_id;extern s32 sceKernelFreePartitionMemory(s32);
+void psp_release_heap_partition(void){if(psp_heap_partition_id){sceKernelFreePartitionMemory(psp_heap_partition_id);psp_heap_partition_id=0;}}

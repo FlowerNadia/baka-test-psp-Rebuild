@@ -1,0 +1,3 @@
+#define F(p,t,o) (*(t*)((char*)(p)+(o)))
+void memset(void*,s32,u32);void font_rasterize_grid(s32,u16,s32,void*,s32,s32,s32);void texture_upload_region(void*,void*);extern s32 asset_shared_scratch;extern char D_000B8000;
+void font_render_to_texture(s32 a,void*b,s32 unused,u8 c,void*d,s32 e,u8 f,u8 g){s32 size;void*p=d?d:(void*)(asset_shared_scratch+(s32)&D_000B8000);size=0x20000;if(d)size=(s32)(F(b,u16,28)*F(b,u16,30))>>1;if((u32)size<=0x20000){memset(p,0,size);font_rasterize_grid(a,F(b,u16,28),c,p,e,f,g);texture_upload_region(b,p);}}

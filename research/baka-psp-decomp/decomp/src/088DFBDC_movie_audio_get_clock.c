@@ -1,0 +1,1 @@
+extern s32 audio_get_channel_rest_length(s32);extern volatile s32 movie_audio_output_active;void movie_audio_get_clock(s32*p,s32*a,s32*b){s32 n=p[11];audio_get_channel_rest_length(p[0]);*a=n<<7;*b=44100;{s32 t=*a;(void)movie_audio_output_active;p[21]=t;}}

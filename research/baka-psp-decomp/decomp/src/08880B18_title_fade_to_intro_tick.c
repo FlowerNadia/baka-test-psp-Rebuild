@@ -1,0 +1,1 @@
+typedef struct{u8 a[0x5c];u16 value;u8 b[0x56];u8 state,flag;} StateB;extern StateB title_scene_state;extern s32 audio_channel0_transition_step(s32,s32,s32,s32);void title_fade_to_intro_tick(void){const s32 one=1; if(audio_channel0_transition_step(65535,one,8,255)){title_scene_state.state=1;title_scene_state.flag=0;title_scene_state.value=0;}}

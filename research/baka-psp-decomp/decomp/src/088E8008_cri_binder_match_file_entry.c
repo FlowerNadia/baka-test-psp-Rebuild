@@ -1,0 +1,3 @@
+typedef struct {s32 head,pad;u64 pair;s32 x,y,z,tail;} Info;
+extern void cri_binder_clear_file_info(void*);extern s32 cri_binder_path_equals(s32,s32);
+s32 cri_binder_match_file_entry(volatile Info*a,s32 b,s32 c,volatile Info*d){if(d)cri_binder_clear_file_info((void*)d);if(cri_binder_path_equals(b,c)!=1)return 0;if(d){s32 t=a->tail,h=a->head;u64 p=a->pair;s32 x=a->x,y=a->y,z=a->z;d->tail=t;d->head=h;d->pair=p;d->x=x;d->y=y;d->z=z;}return 1;}

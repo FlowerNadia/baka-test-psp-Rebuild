@@ -1,0 +1,4 @@
+extern volatile s32 cri_power_callback_id,cri_ms_callback_id; extern char D_089533F0[],D_08953498[],D_089534CC[],D_08953500[];
+extern s32 sceIoDevctl(const char*,s32,void*,s32,void*,s32),sceKernelDeleteCallback(s32);
+extern void cri_report_error(s32,const char*,...);
+void cri_unregister_device_callbacks(void){s32 cb;if(cri_ms_callback_id>0){cb=cri_ms_callback_id;if(sceIoDevctl(D_089533F0,0x02415822,&cb,4,0,0)!=0)cri_report_error(0,D_08953498);if(sceKernelDeleteCallback(cri_ms_callback_id)!=0)cri_report_error(0,D_089534CC);cri_ms_callback_id=-1;}if(cri_power_callback_id>0){if(sceKernelDeleteCallback(cri_power_callback_id)!=0)cri_report_error(0,D_08953500);cri_power_callback_id=-1;}}

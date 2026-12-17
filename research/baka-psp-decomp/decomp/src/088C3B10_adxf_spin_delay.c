@@ -1,0 +1,1 @@
+void adxf_spin_delay(void){register s32 n=50000;loop:n=n-25;if(n)goto loop;}

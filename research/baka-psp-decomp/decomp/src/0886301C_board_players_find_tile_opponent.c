@@ -1,0 +1,2 @@
+typedef struct {u8 pad[5];u8 kind;} Item;extern Item*items_get_or_default(u8*,s32);extern s32 board_player_has_any_flags(Item*,s32);
+u8 board_players_find_tile_opponent(u8*p,u8 index){s32 i;u8 kind=items_get_or_default(p,index)->kind;for(i=0;i<*p;i++){if(i!=index){if(board_player_has_any_flags(items_get_or_default(p,i),1)){if(items_get_or_default(p,i)->kind==kind)return i;}}}return 255;}

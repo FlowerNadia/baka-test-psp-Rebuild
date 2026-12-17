@@ -1,0 +1,2 @@
+extern void sprite_draw_nine_slice(s32,s32,s32,s32,s32,s32),scene22_draw_first_place_row(s32,s32,s32,s32),scene22_draw_ranked_row(s32,s32,s16,s32),scene22_draw_empty_row(s32,s16,s32);extern u8 D_0896ABFC[];
+void scene22_draw_ranking_panel(s32 a){s32 i;s16 y;sprite_draw_nine_slice(55,244,164,170,46,a);scene22_draw_first_place_row(0,190,56,a);for(y=108,i=1;i<D_0896ABFC[4];y+=42,i++)scene22_draw_ranked_row(i&255,190,y,a);for(;i<4;y+=42,i++)scene22_draw_empty_row(190,y,a);}

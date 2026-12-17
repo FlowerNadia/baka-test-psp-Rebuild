@@ -1,0 +1,2 @@
+typedef struct {u32 pad0[2];u32 *list;u8 padc[0x9c];s32 enabled,x,y,xend,yend;} GuCtx;
+void gu_context_set_shade_model(GuCtx*p,s32 v){u32 c;u32*q;if(__builtin_expect(v!=0,0)){c=0x50000001;q=p->list;}else{c=0x50000000;q=p->list;}*q++=c;p->list=q;}

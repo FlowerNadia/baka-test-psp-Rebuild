@@ -1,0 +1,4 @@
+typedef struct{u8 pad[0xDB];u8 flag;u32 padDC;u64 value;} Entry;extern u8 blc_cache[];extern u64 D_08935768;
+void blc_entry_reset_animation(s32 a){Entry*p=(Entry*)((a&65535)*16+blc_cache);u64 v=D_08935768;p->flag=0;p->value=v;}typedef struct{u8 pad[12];s32 e;s16 b,c,d;} Params;extern Params D_08958B08;
+extern s32 blc_entry_busy(s32);extern void blc_entry_bind_texture(s32),draw_textured_tile(void*,void*,s32,s32);
+void blc_entry_draw_at(u16 a,s16 b,s16 c,s32 d,s32 e,s32 f,s32 g){u8 x=f,y=g;s32 i=a;if(!blc_entry_busy(i)){blc_entry_bind_texture(i);D_08958B08.b=b;D_08958B08.c=c;D_08958B08.d=d;D_08958B08.e=e;draw_textured_tile((u8*)&D_08958B08+8,&D_08958B08,x&255,y&255);}}

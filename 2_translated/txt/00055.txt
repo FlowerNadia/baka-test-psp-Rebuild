@@ -1,7 +1,7 @@
 [0000]
 Shouko Kirishima
 **********
-...I won.
+I win.
 
 --------------------
 [0001]
@@ -12,11 +12,10 @@ yourself to get Shouko we would have won.
 
 --------------------
 [0002]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
 Is that even possible?
-I don't think there's a way to 
-self-destruct.
+I don't think there's a way to self-destruct.
 
 --------------------
 [0003]
@@ -34,13 +33,13 @@ He's the biggest idiot in school.
 
 --------------------
 [0005]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
 Why do you have to put me down like that?
 
 --------------------
 [0006]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
 Especially you, Yuuji!
 We tried to help you,
@@ -54,38 +53,37 @@ Akihisa, help me with this rope.
 
 --------------------
 [0008]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
-Muttsurini!?
-I understand, then Yuuji will......!
+Kouta?
+Ah, I see, then we can...
 
 --------------------
 [0009]
 Yuuji Sakamoto
 **********
 What!?
-Damn it, I can't move! 
-You all betrayed me!
+I can't move! You all betrayed me!
 
 --------------------
 [0010]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
-What, what betrayal are you talking about
+What do you mean, betrayed?
 Yuuji, this is a competition!
-It's a ruthless world without any mercy.
+We can't afford to show mercy.
 
 --------------------
 [0011]
 Yuuji Sakamoto
 **********
-Muttsurini, even you!?
+Kouta, even you!?
 
 --------------------
 [0012]
 Kouta Tsuchiya
 **********
-...It's an inevitable sacrifice.
+It's a necessary sacrifice.
 
 --------------------
 [0013]

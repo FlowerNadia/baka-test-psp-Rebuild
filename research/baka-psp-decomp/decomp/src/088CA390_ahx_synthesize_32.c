@@ -1,0 +1,4 @@
+typedef struct {s32 x; s32 pos[2];s16 *n; s32 param;s16 data[2][1024];} Buf4;
+extern void ahx_synthesis_matrix_32_to_64(s16*,s16*,s16*);
+extern void (*ahx_synthesis_phases[16])(s16*,s32,s32);
+void ahx_synthesize_32(Buf4*p,s16*src,s32 channel,s32 arg){s32*positions=p->pos;s16 *n=p->n;s16 *dest;positions[channel]=(positions[channel]-64)&1023;dest=&p->data[channel][positions[channel]];if(((u32)src&31)|| ((u32)n&31)){for(;;){}}ahx_synthesis_matrix_32_to_64(src,n,dest);{s32 index=positions[channel];s16*data=p->data[channel];void(*fn)(s16*,s32,s32)=ahx_synthesis_phases[index>>6];fn(data+index,p->param,arg);}}

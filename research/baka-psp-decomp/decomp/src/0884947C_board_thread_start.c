@@ -1,0 +1,2 @@
+extern s32 board_thread_slot_index(u8);extern s32 sceKernelStartThread(s32,u32,void*);extern s32 board_thread_manager[];
+s32 board_thread_start(u8 a,void *args,u32 size){s32 n=board_thread_slot_index(a);s32 *p=(s32*)((u8*)&board_thread_manager+n*4);switch(sceKernelStartThread(p[1],size,args)){case 0:return 1;default:return 0;}}

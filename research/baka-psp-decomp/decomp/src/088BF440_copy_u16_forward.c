@@ -1,0 +1,1 @@
+void copy_u16_forward(u16*d,u16*s,s32 n){while(n>0){*d++=*s++;--n;}}

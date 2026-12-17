@@ -1,0 +1,7 @@
+typedef struct {s32 handle;u8 pad04[48];u16 id;u16 pad36;s16 number;u8 pad3A[2];u8 flag,active;u8 pad3E[6];} ARec;typedef struct{ARec rec[12];struct{u8 pad[42];u16 count;}*info;}ATable;extern ATable audio_manager;
+s32 acs_api_sound_get_active_adxt(s32);s32 adxt_IsCompleted(s32);s32 adxt_get_centiseconds(s32);void audio_stop_channel_immediate(u8);void audio_stop_channel(u8);
+s32 audio_channel_is_playing(s32 a){s32 i=a&255;volatile ARec*p;switch(i<12){case 1:p=(volatile ARec*)((u8*)&audio_manager+i*68);if(p->active)goto active;goto fail;default:return 1;}active:if(p->number < -959)goto fail;if(p->flag)return adxt_IsCompleted(acs_api_sound_get_active_adxt(p->handle))==0;fail:return 1;}
+s32 audio_channel_time_started_or_disabled(s32 a){s32 i=a&255;if(i<12){volatile ARec*p=(volatile ARec*)((u8*)&audio_manager+i*68);if(p->active&&p->number>=-959&&p->flag){switch(adxt_get_centiseconds(acs_api_sound_get_active_adxt(p->handle))){case 0:goto zero;default:return 1;}}return 1;}return 1;zero:return 0;}
+static inline void clear(s32 *i){do{audio_stop_channel_immediate(*i&255);(*i)++;}while(*i<12);}
+static inline void selectrec(s32 *v,s32 *i,ARec**p){do{if((*p)->id==*v)audio_stop_channel(*i&255);(*i)++;(*p)++;}while(*i<12);}
+void sound_stop_secondary_effect_id(s32 a){struct {ARec*p;s32 i,v;} st;st.v=a&65535;if(st.v>=audio_manager.info->count){st.i=8;do{audio_stop_channel_immediate(st.i&255);st.i++;}while(st.i<12);}else{st.i=8;st.p=&audio_manager.rec[8];do{if(st.p->id==st.v)audio_stop_channel(st.i&255);st.i++;st.p++;}while(st.i<12);}}

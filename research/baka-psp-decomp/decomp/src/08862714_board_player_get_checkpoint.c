@@ -1,0 +1,1 @@
+u8 board_player_get_checkpoint(s32 p,s32 a){s32 i=a&255;if(i<4){s32 base=p+16;return *(u8*)(base+i);}else return 0U;}

@@ -14,43 +14,41 @@ Shouko Kirishima
 [0002]
 Mizuki Himeji
 **********
-Congratulations, Kinoshita!
+Congratulations, Hideyoshi!
 
 --------------------
 [0003]
 Yuuko Kinoshita
 **********
-Hideyoshi, you... You played some kind of
-trick, didn't you? There's no way you
-could've beat me otherwise!
+Hideyoshi, you... You played some kind of trick, didn't you?
+There's no way you could've beat me otherwise!
 
 --------------------
 [0004]
 Hideyoshi Kinoshita
 **********
 I didn't play any tricks.
-I won fairly with my own strength.
+I won, fair and square.
 
 --------------------
 [0005]
 Yuuko Kinoshita
 **********
-Wha, what do you mean!?
-You think you're better now that you have
-a boyfriend!
+What?!
+You think you're so much better, now that you have a boyfriend!
 
 --------------------
 [0006]
 Hideyoshi Kinoshita
 **********
-Ah? Sis, what did you just say?
-Would you mind repeating it?
+Uh, what did you just say?
+Could you repeat that?
 
 --------------------
 [0007]
 Yuuko Kinoshita
 **********
-I'll repeat as many times as you need.
+Sure, I'll repeat as many times as I have to.
 Don't think that you're better than me,
 now that you have a boyfriend!
 
@@ -65,30 +63,29 @@ I don't have a boyfriend!
 [0009]
 Hideyoshi Kinoshita
 **********
-In any case, I'm a guy! Even if I was
-dating I would not have a boyfriend, 
-It'll be a girlfriend.
+In any case, I'm a guy!
+Even if I was dating, I'd have
+a girlfriend, not a boyfriend!
 
 --------------------
 [0010]
 Yuuko Kinoshita
 **********
-That's not important.
-Just tell me who is it!?
+Yeah, yeah, who cares?
+Anyway, who is it?!
 
 --------------------
 [0011]
 Hideyoshi Kinoshita
 **********
-It's important!
-I'll say it again, I'm not dating anyone!
+I care!
+I've said it once, and I'll say it again, I'm not dating anyone!
 
 --------------------
 [0012]
 Hideyoshi Kinoshita
 **********
-Ah, nevermind, we can finish this 
-discussion after this test is over.
+Ah, nevermind, we can finish this discussion after this test is over.
 See you later, Sis.
 
 --------------------

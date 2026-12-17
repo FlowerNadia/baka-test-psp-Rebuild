@@ -1,0 +1,1 @@
+typedef struct{s32 v[16];}Matrix;void gmo_bone_set_world_matrix(void*p,Matrix*s){if(p){*(Matrix*)((u8*)p+0xf0)=*s;{u32 f=*(volatile u32*)((u8*)p+0x18);f=__builtin_allegrex_ins(f,0,31,1);*(u32*)((u8*)p+0x18)=f;}}}

@@ -1,0 +1,1 @@
+u32 cri_align_up_u32(u32 a,u32 b){u32 r=a%b;u32 out=a;if(r)out=a+(b-r);return (out+a)-a;}

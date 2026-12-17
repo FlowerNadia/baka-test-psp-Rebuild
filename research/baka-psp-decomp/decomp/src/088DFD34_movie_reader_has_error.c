@@ -1,0 +1,1 @@
+extern s32 adxstmf_get_state(void);s32 movie_reader_has_error(void){return adxstmf_get_state()==4;}

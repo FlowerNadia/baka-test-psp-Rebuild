@@ -1,0 +1,2 @@
+typedef struct {u8 a,count,pad[6];s16 value;u8 tail[2];} Entry;extern f32 choice_wave_amplitude;
+s32 choice_wave_get_inverse_alpha(Entry*p,u8 i){u16 r;do {if(i>=p->count)return 0;r=255-(p[i].value*255)/(u16)(choice_wave_amplitude+choice_wave_amplitude);if(r>=256){r=0;break;}}while(0);return r;}

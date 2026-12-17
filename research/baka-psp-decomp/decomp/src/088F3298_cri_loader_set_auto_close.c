@@ -1,0 +1,2 @@
+extern char D_08953BA4[];extern void cri_report_error_code(s32,char*,s32,...);
+s32 cri_loader_set_auto_close(s8*p,s32 a){s32 r;switch(p==0){case 1:cri_report_error_code(0,D_08953BA4,-2);r=-2;break;default:p[0xB7]=a;r=0;break;}return r;}

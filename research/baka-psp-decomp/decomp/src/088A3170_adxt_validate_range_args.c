@@ -1,0 +1,2 @@
+extern void adx_enter_noop(void),adx_leave_noop(void),adx_report_error(char*);extern char D_0894A570[],D_0894A598[];
+void adxt_validate_range_args(void*p,s32 a,s32 b){adx_enter_noop();if(!p)adx_report_error(D_0894A570);else if(b<=0||a<0)adx_report_error(D_0894A598);adx_leave_noop();}

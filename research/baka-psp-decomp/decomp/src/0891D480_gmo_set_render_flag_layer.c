@@ -1,0 +1,1 @@
+typedef struct{s32 pad[5];s32 flags;s32 p18[6];s32 first[4];s32 second[3];}State;extern State gmo_command_context;static inline void update(State*st,s32 a,s32 b,s32 c){s32*p=st->first+a;if(p[1]!=b||st->second[a]!=c){s32 flags=st->flags;p[1]=b;st->second[a]=c;st->flags=flags|1;}}void gmo_set_render_flag_layer(s32 a,s32 b,s32 c){update(&gmo_command_context,a,b,c);}

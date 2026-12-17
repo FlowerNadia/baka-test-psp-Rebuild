@@ -1,0 +1,5 @@
+typedef struct {char p0[0x14];void(*seed)(s32);u32(*random)(u32);char p1[0x34];s32(*getseed)(void);} RandomAPI;
+extern RandomAPI D_0893C00C;
+typedef struct {char p[0x37];u8 count;char q[0x630];s8 speed[4];s16 target[4];char r[0x18];struct{s16 x,y;} pos[4];} MoveData;
+extern MoveData setup_scene_state;
+void setup_pick_random_order_target(u8 arg){s32 i=arg;if(i<setup_scene_state.count){s32 base;u32 n;s32 x;s16 old; MoveData *target;s8 speed;u32(*random)(u32);D_0893C00C.seed(D_0893C00C.getseed()+i);base=256-setup_scene_state.count*55;n=D_0893C00C.random(100)%setup_scene_state.count;target=(MoveData*)(i*2+(u32)&setup_scene_state);x=base+n*110+10;old=setup_scene_state.pos[i].x;random=D_0893C00C.random;target->target[0]=x;if(target->target[0]>=old){speed=random(8)+8;}else{speed=-(random(8)+8);}setup_scene_state.speed[i]=speed;}}

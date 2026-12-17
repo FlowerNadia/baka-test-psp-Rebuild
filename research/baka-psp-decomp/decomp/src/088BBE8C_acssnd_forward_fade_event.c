@@ -1,0 +1,1 @@
+typedef void(*CB)(void*);void acssnd_forward_fade_event(void*a){if(a){CB cb=*(CB*)((char*)a+0xE0);if(__builtin_expect(cb!=0,0))cb(a);}}

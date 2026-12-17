@@ -1,0 +1,1 @@
+typedef struct T{s32 x,y,id;}T;typedef struct{s16 offset,pad;T*p;}Ref;extern s32 runtime_rtti_find_base(s32*,s32*,T*,T*,s32,s32);s32 runtime_dynamic_cast(s32 a,Ref*b,T*c){s32 in=a-b->offset,out,r=0;T*p=b->p;if(!c)r=in;else if(p==c||(p->id==c->id&&p->id!=0))r=in;else{out=0;if(runtime_rtti_find_base(&in,&out,p,c,0,0))r=out;}return r;}

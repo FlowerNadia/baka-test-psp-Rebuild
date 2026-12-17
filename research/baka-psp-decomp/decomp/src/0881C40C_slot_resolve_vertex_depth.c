@@ -1,0 +1,1 @@
+typedef struct {char pad[32];s32 value;char tail[92];} Slot;extern Slot D_0896AC30[];extern s32 D_089314C8[];extern s32 render_get_vertex_depth(void);s32 slot_resolve_vertex_depth(u8 n){s32 v=0,t=D_0896AC30[n].value;if(t)v=t;else if(n==1&&*(u16*)((char*)D_0896AC30+0x3aa))v=render_get_vertex_depth();else if(n<7)v=D_089314C8[n];if(v==0)return 0;return v;}

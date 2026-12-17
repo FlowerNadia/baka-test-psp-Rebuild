@@ -1,0 +1,4 @@
+extern s32 sceUtilityScreenshotGetStatus(void);extern s32 sceUtilityScreenshotShutdownStart(void);extern s32 sceUtilityScreenshotUpdate(s32);
+typedef struct {s32 state,pad[3],phase,result,active,status;} ShotState;
+extern ShotState screenshot_state;extern s32 screenshot_params[];
+void screenshot_update_callback(void){ShotState*p=&screenshot_state;s32 status;if(screenshot_state.state>=2&&screenshot_state.state<9){status=sceUtilityScreenshotGetStatus();p->status=status;if(status==1)p->phase=1;else if(status==2){sceUtilityScreenshotUpdate(1);if(p->phase==1&&screenshot_params[13]==1)p->phase=2;}else if(status==5){}else if(status==3)p->result=sceUtilityScreenshotShutdownStart();else if(status==4){}else if(status==0){p->phase=0;p->active=0;}}else p->status=0;}

@@ -1,0 +1,1 @@
+u8 setup_wrap_stage_index(u8 a,s8 b,u8 c){u8 r;if((s8)a+b<0)r=a+b+c;else if(a+b>=c)r=a+b-c;else r=a+b;return r;}

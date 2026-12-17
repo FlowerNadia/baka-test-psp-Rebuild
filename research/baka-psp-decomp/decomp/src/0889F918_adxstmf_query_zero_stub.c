@@ -1,0 +1,1 @@
+s32 adxstmf_query_zero_stub(void *unused,s32 *out){*out=0;return 1;}

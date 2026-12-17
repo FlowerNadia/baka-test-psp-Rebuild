@@ -1,0 +1,1 @@
+extern s32 libc_move_overlapping_bytes(s32,s32,s32); s32 copy_range_backward(s32 a,s32 b,s32 c){s32 n=b-a; if(n<=0)goto done; return libc_move_overlapping_bytes(c-n,a,n); done: { s32 r=c; return r; }}

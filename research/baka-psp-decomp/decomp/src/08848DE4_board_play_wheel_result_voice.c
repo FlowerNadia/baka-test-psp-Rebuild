@@ -1,0 +1,2 @@
+extern s32(*pad_api[14])(s32);extern s32 board_player_check_roll_streak(void*);extern void voice_play_group_for_character(s32,u8);
+void board_play_wheel_result_voice(s32 unused,u8*p,s32 mode){u32 m=mode&255;if(!(pad_api[5](0)&0x200)&&board_player_check_roll_streak(p)==0){switch(m){case 1:case 2:voice_play_group_for_character(7,p[9]);break;case 3:case 4:voice_play_group_for_character(8,p[9]);break;case 5:case 6:voice_play_group_for_character(9,p[9]);break;}}}

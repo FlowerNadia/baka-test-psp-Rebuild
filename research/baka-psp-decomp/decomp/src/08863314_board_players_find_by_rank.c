@@ -1,0 +1,2 @@
+extern s32 board_players_level_rank(u8*,s32,s32);
+u8 board_players_find_by_rank(u8*p,u8 value){s32 i;for(i=0;i<*p;i++){u8 index=i;if(board_players_level_rank(p,index,1)==value)return index;}return 255;}

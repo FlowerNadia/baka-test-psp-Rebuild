@@ -1,0 +1,2 @@
+extern u8 board_texture_entries[]; extern void texture_bind_with_offsets(void*,s32,s32);
+void board_bind_texture_entry(s32 a){u32 base=(u32)(board_texture_entries+12);a&=65535;texture_bind_with_offsets((void*)(a*48+base),1,1);}

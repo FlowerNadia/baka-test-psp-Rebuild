@@ -1,7 +1,7 @@
 [0000]
 Kouta Tsuchiya
 **********
-It's over...I've won.
+It's over.  I've won.
 
 --------------------
 [0001]
@@ -14,8 +14,8 @@ How will we protect our privacy?
 [0002]
 Mizuki Himeji
 **********
-But, this way we'll see new products of
-Aki-chan. Don't you think so?
+At least this way we'll see new
+pictures of Aki.
 
 --------------------
 [0003]
@@ -27,37 +27,35 @@ I don't know if I should be sad or happy.
 [0004]
 Kouta Tsuchiya
 **********
-......I'll gift you all a free photo if
-there's a new product. Please continue
-your support for Kouta Trading & Co.
+I'll give you a free sample next time.
+Please continue to buy them.
 
 --------------------
 [0005]
 Mizuki Himeji
 **********
 Really!?
-Thank you very much Tsuchiya!
+Kouta, thank you very much!
 
 --------------------
 [0006]
 Minami Shimada
 **********
-If so I can't help it.
-Tsuchiya, you have to win, okay?
+Well, I can't help it.
+Kouta, you have to win, okay?
 
 --------------------
 [0007]
 Miharu Shimizu
 **********
-But! You are not allowed to take pictures
-of Onee-Sama! Only Miharu can secretly
-take pictures of Onee-Sama!
+But no pictures of my Sweetheart!
+Only I can take secret photos of her!
 
 --------------------
 [0008]
 Kouta Tsuchiya
 **********
-......Understood.
+Understood.
 I don't intend to take many of her.
 
 --------------------
@@ -76,17 +74,17 @@ Market demand has decreased.
 [0011]
 Minami Shimada
 **********
-It's my fault! After all I'm not
-attractive!
-Tsuchiya, don't run! Hey! Stand still~~!!
+It's my fault! After all I'm not attractive!
+Kouta, don't run!
+Hey! Stand still!
 
 --------------------
 [0012]
 Miharu Shimizu
 **********
-Don't run away too, Onee-Sama!
-Miharu is sad now,
-Won't you comfort me!?
+Don't run away too, Cuddle Muffin!
+I'm so sad now,
+won't you comfort me!?
 
 --------------------
 [0013]
@@ -106,8 +104,7 @@ Ah, umm...what now?
 [0015]
 Mizuki Himeji
 **********
-After all, we'll have new photos of
-Aki soon.
+After all, we'll have new photos of Aki soon.
 I do look forward to that.
 
 --------------------

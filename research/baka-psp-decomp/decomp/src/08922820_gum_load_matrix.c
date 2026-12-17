@@ -1,0 +1,1 @@
+typedef struct{u32 words[16];} Block;extern Block *gum_current_matrix;extern s32 gum_current_mode,gum_matrix_dirty_flags[];void gum_load_matrix(Block*p){*gum_current_matrix=*p;gum_matrix_dirty_flags[gum_current_mode]=1;}

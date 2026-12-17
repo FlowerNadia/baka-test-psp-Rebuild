@@ -16,8 +16,8 @@ I'll go wherever love takes me.
 Miharu Shimizu
 **********
 Exactly!
-My fate is to love Onee-Sama!
-No one can stop me!
+When it comes to my Honey Bunny,
+no one can stop me!
 
 --------------------
 [0003]
@@ -30,8 +30,9 @@ Just go back to your classrooms.
 [0004]
 Miharu Shimizu
 **********
-Hey! That's too much! Onee-sama!!!
-Tell this pig we're meant to be together!
+That's not fair!
+Sweetheart, tell that pig 
+we're meant to be together!
 
 --------------------
 [0005]
@@ -44,51 +45,49 @@ He's right, you need to leave.
 [0006]
 Miharu Shimizu
 **********
-I understand.
-I'm going back.
+Fine.
+I'll be going, then.
 
 --------------------
 [0007]
 Minami Shimada
 **********
---Ah, don't grab my hand!
-Hey, let me go!
-Also, hurry up and go back!
+Hey, let go of my hand!
+I'm not going with you,
+just get out of here already!
 
 --------------------
 [0008]
 Miharu Shimizu
 **********
-Ouch~ That's too much, onee-sama!
-Why can't you accept Miharu's love!?
+Don't be so cruel, darling!
+Why won't you accept my love?
 
 --------------------
 [0009]
 Yuuko Kinoshita
 **********
-Shimada has already returned to her
-classroom. I've a feeling that it'll 
-be interesting.
+Shimada's already gone.
+I will say though, that was rather amusing.
 
 --------------------
 [0010]
 Shouko Kirishima
 **********
 Let's hurry up and get this started.
-I will make the Fumizuki Academy
-Love Nest a reality.
+I will make the Fumizuki Academy Love Nest a reality.
 
 --------------------
 [0011]
 Yuuko Kinoshita
 **********
-Class rep, you really want to do this?
+Rep, are you serious about this?
 
 --------------------
 [0012]
 Shouko Kirishima
 **********
-...I have no reason to hold back.
+Of course.
 
 --------------------
 [0013]
@@ -100,14 +99,14 @@ I see...
 [0014]
 Shouko Kirishima
 **********
-I must win.
-By any means necessary.
+I always win,
+by any means necessary.
 
 --------------------
 [0015]
 Kouta Tsuchiya
 **********
-I was thinking the same thing.
+You can say that again.
 
 --------------------
 [0016]
@@ -117,7 +116,7 @@ Uh... uh... uuuuhhhhh......
 
 --------------------
 [0017]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
 What's wrong, Yuuji?
 
@@ -131,13 +130,13 @@ Uaaaaagggghhhh!
 [0019]
 Yuuji Sakamoto
 **********
-It's serious......this is bad......!
-Shouku is a woman who will do anything to
-archive her goal.
+This is bad...!
+That woman will use any
+means necessary to achieve her goal...
 
 --------------------
 [0020]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
 A love nest for the two of you?
 I'd say you're pretty lucky, actually.
@@ -152,34 +151,34 @@ What does Shouko usually do to me?
 
 --------------------
 [0022]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
-.........
+...................
 
 --------------------
 [0023]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
-............I'm sorry.
+............I'm so sorry.
 
 --------------------
 [0024]
 Yuuji Sakamoto
 **********
-It's fine as long as you understand.
+So you understand what's at risk, then.
 
 --------------------
 [0025]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
-So what should we do then?
+So, what should we do?
 
 --------------------
 [0026]
 Yuuji Sakamoto
 **********
-Akihisa, Muttsurini, Hideyoshi.
-Sorry for the trouble, I need your help!
+Akihisa, Kouta, Hideyoshi,
+I hate to say it, but I need your help!
 
 --------------------
 [0027]
@@ -192,7 +191,7 @@ I'll help all of you to get your prizes.
 [0028]
 Kouta Tsuchiya
 **********
-...That sounds fair.
+That sounds fair.
 Deal.
 
 --------------------
@@ -200,49 +199,47 @@ Deal.
 Hideyoshi Kinoshita
 **********
 It can't be helped.
-Since it's already like this, 
-I'll also help.
+I'll also assist you.
 
 --------------------
 [0030]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
 Me too.
-I'll take care of everything!
+My light will help guide you to safety!
 
 --------------------
 [0031]
 Yuuji Sakamoto
 **********
-Thanks, guys. But Akihisa, you're 
-overestimating yourself.
-You're the biggest idiot in the school.
+Thanks, guys. As for you, Akihisa,
+you're the dimmest guy in school. I'm
+not following any light you're shining.
 
 --------------------
 [0032]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
 Come on, Yuuji!
-Is this how you ask someone for help?
+Is that any way to ask someone for help?
 
 --------------------
 [0033]
 Minami Shimada
 **********
-I wonder what Aki and guys are arguing
-about.
+I wonder what the guys are arguing about...
 
 --------------------
 [0034]
 Mizuki Himeji
 **********
-It's probably related to the prizes.
+It's probably something about the prizes.
 
 --------------------
 [0035]
 Minami Shimada
 **********
 You think so?
-Then I'll have to do my best as well.
+I guess I'll just have to do my best too.
 
 --------------------

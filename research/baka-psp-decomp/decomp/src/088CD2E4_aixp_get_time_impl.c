@@ -1,0 +1,3 @@
+extern void adxt_query_time(void*,s32*,s32*); extern s32 adxt_GetStat(void*); extern void aixp_report_error(char*); extern char D_0894EF7C[];
+typedef struct {u8 pad[0x10];void *decoder;u8 pad14[0x264];s32 offset,minimum;u8 pad280[12];s32 extra;} AudioInfo;
+void aixp_get_time_impl(AudioInfo*a,s32*b,s32*c){s32 pos,n,status;if(!a){aixp_report_error(D_0894EF7C);return;}pos=0;n=0;adxt_query_time(a->decoder,&pos,&n);status=adxt_GetStat(a->decoder);if(n==1){if(a->minimum>0)n=a->minimum;}if(b){if(__builtin_expect(n>=2,1)){*b=pos+a->offset;if(status==3||status==4)*b+=a->extra;}else *b=0;}if(c)*c=n;}

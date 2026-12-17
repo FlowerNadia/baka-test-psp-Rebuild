@@ -1,0 +1,3 @@
+typedef struct{char pad[0xA0];s32 a0;u32 a4;s32 a8;char padac[0x20];s32 cc;u32 d0;s32 d4,d8;char padec[0x14];u64 f0;}Obj;
+extern void(*cri_loader_event_callback)(s32,s32,s32,s32,s32,u64,s64,s32,u64,s32,s32);extern s32 cri_loader_event_user;
+void cri_loader_forward_job_event(Obj*p,s32 unused,u32 event,s32 a,u64 pos,s32 b){u64 diff;s32 k;if(cri_loader_event_callback){diff=0;switch(event){case 1:k=4;break;default:case 0:k=0;break;case 2:k=5;break;case 3:k=6;diff=pos-p->f0;break;case 4:k=7;diff=pos-p->f0;break;case 5:k=8;break;case 6:k=9;break;}cri_loader_event_callback(cri_loader_event_user,p->a8,k,p->d8,p->d4,diff,(s64)b,a,pos,p->cc,p->a0);}}

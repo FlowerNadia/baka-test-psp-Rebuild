@@ -1,0 +1,2 @@
+typedef struct{u8 pad[0x40];u32 flags;u8 pad44[0x147];u8 mode;} G4b;extern G4b dialogue_script_state;extern s32 msg_voice_slots_finished(void);
+_Bool msg_voice_wait_ready(u16 a){if(a==0xffda&&(dialogue_script_state.flags&0x2000))goto yes;if(dialogue_script_state.mode==0)goto yes;if(dialogue_script_state.mode!=1)goto no;if(!msg_voice_slots_finished())goto no;yes:return 1;no:return 0;}

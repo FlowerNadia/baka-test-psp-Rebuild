@@ -1,0 +1,4 @@
+extern s32 board_round_event_export_status(s32,void*),card_draw_export_id_list(s32,void*),board_players_export_cores(void*,void*),libc_copy_bytes(void*,void*,s32);extern u8 *items_get_or_default(void*,u8);
+typedef struct {u8 pad[0x44];u8 data[8];u8 gap[12];s32 v58;u8 pad2[0xcC];s32 v128;} State;
+extern State board_scene_state;extern u8 board_player_table[],scenario_session[],board_map_data[];
+void board_save_to_scenario_session(void){State *p=&board_scene_state;u8 *v=board_player_table;u8 c=items_get_or_default(v,p->data[2])[9];u8 *q=scenario_session;q[0x2d]=c;q[0xe]=19;libc_copy_bytes(q+0x840,p->data,8);board_players_export_cores(v,q+0x848);board_round_event_export_status(p->v58,q+0xd98);libc_copy_bytes(q+0x898,board_map_data+0x10,0x500);card_draw_export_id_list(p->v128,q+0x81c);}

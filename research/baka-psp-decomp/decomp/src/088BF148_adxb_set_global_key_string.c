@@ -1,0 +1,3 @@
+extern u16 adxb_default_key_word_0,adxb_default_key_word_1,adxb_default_key_word_2;
+extern s32 libc_cstring_length(void *);extern void adxb_derive_key_words(void *,s32,u16 *,u16 *,u16 *);
+void adxb_set_global_key_string(void *a){if(a)adxb_derive_key_words(a,libc_cstring_length(a),&adxb_default_key_word_0,&adxb_default_key_word_1,&adxb_default_key_word_2);else{adxb_default_key_word_0=0;adxb_default_key_word_1=0;adxb_default_key_word_2=0;}}

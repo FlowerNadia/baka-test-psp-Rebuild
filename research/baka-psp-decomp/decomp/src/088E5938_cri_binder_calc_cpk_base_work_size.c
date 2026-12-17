@@ -1,0 +1,2 @@
+extern s32 cri_binder_get_cpk_header_work_size(void);extern char D_08951F40[];extern s32 cpk_has_default_allocator(void*,void*,s32);extern void cri_report_error_code(void);
+s32 cri_binder_calc_cpk_base_work_size(s32 *p,s32 flag){s32 n=0;if(!p){cri_report_error_code();return -2;}if(!cpk_has_default_allocator(p,D_08951F40,-2)||flag)n=cri_binder_get_cpk_header_work_size();*p=n+0x328;return 0;}

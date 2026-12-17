@@ -1,0 +1,1 @@
+void gmo_set_mesh_filter_mask(u32*p,u16 v){if(p){u32 x=p[22];x=__builtin_allegrex_ins(x,0,0,16);x|=v;p[22]=x;}}

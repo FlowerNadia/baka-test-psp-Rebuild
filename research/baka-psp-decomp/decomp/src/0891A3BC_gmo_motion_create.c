@@ -1,0 +1,3 @@
+typedef struct ObjA3 {u8 pad[16];s32 shared,refs,a18,a1c,a20,a24,a28;f32 lo,hi,value;s32 flag,a3c,a40;} ObjA3;
+extern void *gmo_alloc_pool0(s32);extern void gmo_init_owner_links(void *);extern s32 gmo_motion_load_chunks(ObjA3 *,void *);extern void gmo_motion_release(ObjA3 *);extern f32 D_08956DD8,D_08956DDC,D_08956DE0;
+ObjA3 *gmo_motion_create(void *arg){ObjA3 *p=gmo_alloc_pool0(0x44);if(!p)return 0;gmo_init_owner_links(p);p->shared=0;p->refs=1;p->a18=0;p->a1c=0;p->a20=0;p->a24=0;p->a28=0;*(f32 *)((u8 *)p+0x2C)=D_08956DD8;*(f32 *)((u8 *)p+0x30)=D_08956DDC;*(f32 *)((u8 *)p+0x34)=D_08956DE0;p->flag=1;p->a3c=0;p->a40=0;if(arg && !gmo_motion_load_chunks(p,arg)){gmo_motion_release(p);return 0;}return p;}

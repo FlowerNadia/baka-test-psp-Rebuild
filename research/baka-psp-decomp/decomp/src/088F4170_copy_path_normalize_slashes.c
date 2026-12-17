@@ -1,0 +1,1 @@
+extern u32 libc_cstring_length(const char*); char*copy_path_normalize_slashes(char*dst,u32 cap,const char*src){u32 n,i;if((src==0)|(dst==0))return 0;n=libc_cstring_length(src)+1;if(cap<n)return 0;for(i=0;i<n;i++){if(src[i]==92)dst[i]=47;else dst[i]=src[i];}return dst;}

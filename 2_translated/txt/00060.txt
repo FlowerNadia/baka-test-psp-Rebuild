@@ -1,7 +1,7 @@
 [0000]
 Yuuko Kinoshita
 **********
-Then, the next opponent......
+Then, my next opponent......
 
 --------------------
 [0001]
@@ -13,8 +13,8 @@ That would be us!
 [0002]
 Hideyoshi Kinoshita
 **********
-Sis, I heard it from Muttsurini.
-you've said something you shouldn't.
+Sis, I heard it from Kouta.
+You've been saying rude things.
 
 --------------------
 [0003]
@@ -26,8 +26,8 @@ Rude? Like what?
 [0004]
 Hideyoshi Kinoshita
 **********
-You said if Class F is your opponent,
-You will win for sure?
+You said "Class F doesn't stand a chance,
+No way they'll beat me."
 Or have you forgotten about it?
 
 --------------------
@@ -41,8 +41,7 @@ Why don't I prove it to you now?
 [0006]
 Yuuji Sakamoto
 **********
-You can try if you think you're tough 
-enough
+You can try if you think you're tough enough
 It won't be as easy as your last battle.
 
 --------------------
@@ -57,19 +56,19 @@ This will be even easier.
 Yuuji Sakamoto
 **********
 Hideyoshi, Shimada, let's begin.
-Is everyone prepared?
+Ready?
 
 --------------------
 [0009]
 Minami Shimada
 **********
-Yes, I'll avenge Mizuki and Tsuchiya!
+Yes, I need to avenge Himeji and Kouta!
 
 --------------------
 [0010]
 Yuuji Sakamoto
 **********
-......Not Miharu?
+......Not for Miharu?
 
 --------------------
 [0011]
@@ -90,20 +89,20 @@ True.......
 Yuuji Sakamoto
 **********
 I don't think it'll matter what you say,
-If I had to guess, She'd take it that way
-no matter what you said.
+If I had to guess,
+She'd take it that way no matter what you said.
 
 --------------------
 [0014]
 Minami Shimada
 **********
-Uh.....Don't say such a hateful thing!
+Uh.....Don't jinx me like that!
 
 --------------------
 [0015]
 Yuuko Kinoshita
 **********
-These are your last words?
-If so, then it's time to begin!
+Those are your last words?
+I hope you don't regret them, let's begin!
 
 --------------------

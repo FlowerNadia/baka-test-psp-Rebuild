@@ -1,0 +1,6 @@
+extern s32 (*fade_api[16])(s32);extern u8 D_0896ABFC[],scenario_session[],system_save_live[],game_runtime_flags[];
+void sprite_draw_id_at(s32,s32,s32,s32,s32);void sprite_draw_id_uv_offset_at(s32,s32,s32,s32,s32,s32);void memset(void*,s32,u32);void libc_copy_bytes(void*,const void*,u32);
+void scene22_fade_out_results(void){if(fade_api[9](8)){D_0896ABFC[5]=0;D_0896ABFC[0]=4;}}
+void scene22_draw_results_header(s32 a){s32 x,y;if(D_0896ABFC[6]){x=0x112;y=0x164;}else{x=0x108;y=0x158;sprite_draw_id_uv_offset_at(0x37,D_0896ABFC[7]*16,0x1b0,0x12,65535,a);}sprite_draw_id_at(0x23,x,0x12,65535,a);sprite_draw_id_at(0x24,y,0x12,65535,a);}
+void scenario_reset_saved_record_list(void){s32 i;u8*p;memset(scenario_session+0x5e4,0,0x1f0);i=0;p=scenario_session;do{*(u16*)(p+0x5e4)=65535;i++;p+=12;}while(i<40);}
+void system_save_set_option_defaults(u8 a){s32 i;system_save_live[0x15f4]=4;system_save_live[0x15f6]=10;system_save_live[0x15f5]=4;system_save_live[0x15f7]=4;system_save_live[0x15fe]=4;system_save_live[0x15f8]=0;system_save_live[0x15f9]=1;system_save_live[0x15fa]=1;system_save_live[0x15fb]=0;system_save_live[0x15fc]=0;system_save_live[0x15fd]=0;system_save_live[0x15ff]=0;for(i=0;i<13;i++)system_save_live[0x1600+i]=1;if(a)libc_copy_bytes(game_runtime_flags+0x18,system_save_live+0x15f4,0x28);}

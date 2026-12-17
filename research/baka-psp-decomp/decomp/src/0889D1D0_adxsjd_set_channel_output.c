@@ -1,0 +1,1 @@
+typedef struct {s32 pad[3];s32 value;} Slot; void adxsjd_set_channel_output(Slot*a,s32 b,s32 c){a=(Slot*)((u32)a+(b<<2));a->value=c;}

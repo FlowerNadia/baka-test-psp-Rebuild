@@ -1,0 +1,1 @@
+extern s32 D_08956E80;void gmo_set_model_color_multiplier(void*p,s32 x){if(p){s32 d=D_08956E80;*(s32*)((u8*)p+0x5c)=x;if(x!=d){*(u32*)((u8*)p+0x14)|=8;return;}{u32 f=*(volatile u32*)((u8*)p+0x14);f=__builtin_allegrex_ins(f,0,3,1);*(u32*)((u8*)p+0x14)=f;}}}

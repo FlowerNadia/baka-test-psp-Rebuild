@@ -1,0 +1,1 @@
+extern s32 D_08962FA8;extern void runtime_terminate(void),libc_abort(void);void runtime_mark_terminating_and_terminate(void){D_08962FA8=1;runtime_terminate();libc_abort();for(;;){}}

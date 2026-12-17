@@ -1,0 +1,1 @@
+extern s32 audio_mixer_voices[];s32 audio_set_voice_volume_7bit(u32 n,s32 a,s32 b){if(n>=8)return 0x80440005;if((u32)a>=128)return 0x8044000A;if((u32)b>=128)return 0x8044000A;s32 *p=&audio_mixer_voices[n*16];p[2]=(a<<12)/127;p[3]=(b<<12)/127;return 0;}

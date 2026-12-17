@@ -1,0 +1,2 @@
+#define VW(p,o) (*(volatile s32*)((u8*)(p)+(o)))
+void adxsjd_start_header_decode(void *p) { *((volatile u8*)p+1)=1; VW(p,0x38)=0x7FFFFFFF; VW(p,0x3C)=-1; VW(p,0xA0)=0; VW(p,0x2C)=0; VW(p,0x30)=0; VW(p,0x34)=0; VW(p,0x40)=0; VW(p,0x44)=0; *((volatile u8*)p+3)=0; VW(p,0xA8)=0; VW(p,0xAC)=0; }

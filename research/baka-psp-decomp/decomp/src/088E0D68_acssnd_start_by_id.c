@@ -1,0 +1,2 @@
+void acs_start_filename(void*,char*); void crifs_format_id_path(char*,u16,char*,s32);
+void acssnd_start_by_id(void *p,char *a,u16 id) { char buf[256]; crifs_format_id_path(a,id,buf,256); acs_start_filename(p,buf); }

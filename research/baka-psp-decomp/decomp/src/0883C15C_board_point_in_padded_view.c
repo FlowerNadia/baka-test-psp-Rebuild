@@ -1,0 +1,2 @@
+typedef struct{s16 x,y;} Point;extern u8 board_scene_state[];extern Point board_motion_get_draw_origin(void*);
+s32 board_point_in_padded_view(s16 x,s16 y,u16 w,u16 h){Point q=board_motion_get_draw_origin(board_scene_state+0xa8);s16 ex=q.x+480; s16 ey=q.y+272;if(x>=q.x-w){if(x<=ex+w){if(y>=q.y-h){if(y<=ey+h)return 1;}}}return 0;}

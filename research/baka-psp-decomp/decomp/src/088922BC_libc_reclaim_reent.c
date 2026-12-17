@@ -1,0 +1,5 @@
+typedef struct Node{struct Node*next;}Node;typedef struct Heap Heap;
+struct Heap{u8 pad0[0x38];s32 flag;void(*destroy)(Heap*);u8 pad1[12];Node**buckets;u8 pad2[4];void*extra;u8 pad3[0xf0];Node*list;Node sentinel;u8 pad4[0x88];void*allocation;};
+extern Heap*libc_default_reent;extern void runtime_heap_free(Heap*,void*);extern void libc_free_linked_chain(Heap*,void*);
+static inline void free_ring(Heap*p,Node*n,Node*end){while(n!=end){Node*old=n;n=n->next;runtime_heap_free(p,old);}}
+void libc_reclaim_reent(Heap*p){if(p!=libc_default_reent){s32 i=0;if(p->buckets){s32 offset=0;do{Node*n=*(Node**)((u8*)p->buckets+offset);if(n){do{Node*old=n;n=n->next;runtime_heap_free(p,old);}while(n);}i++;offset+=4;}while(i<15);runtime_heap_free(p,p->buckets);} {Node*end=&p->sentinel;Node*n=p->list;if(n&&n!=end){free_ring(p,n,end);}}if(p->extra)runtime_heap_free(p,p->extra);if(p->flag){p->destroy(p);if(p->allocation)libc_free_linked_chain(p,p->allocation);}}}

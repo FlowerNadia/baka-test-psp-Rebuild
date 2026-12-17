@@ -1,0 +1,6 @@
+extern u8 savedata_work[];extern void*savedata_title_ptr,*savedata_subtitle_ptr,*savedata_detail_ptr;
+void memset(void*,s32,u32);void libc_copy_cstring_padded(void*,void*,u32);void libc_copy_bytes(void*,void*,u32);void character_frame_states_reset_all(void);void anim_counter_load_preset(void*,s32,s32);
+extern u8 sprite_resource_table[],scene_api[];void render_set_vertex_depth(s32);void sprite_set_active_resource(s32);void texture_bind_with_offsets(void*,s32,s32);void sprite_draw_id_at(s32,s32,s32,s32,s32);
+void save_menu_reset_animation(void){u8*p=savedata_work;memset(p+0x840,0,0x24);p[0x848]=0;p[0x849]=0;p[0x84a]=0;p[0x84b]=0;character_frame_states_reset_all();anim_counter_load_preset(p+0x850,13,1);}
+void savedata_draw_backdrop(void){s32 r=(*(s32(**)(void))(scene_api+0x48))();if(r==11||r==12){render_set_vertex_depth(2);sprite_set_active_resource(41);texture_bind_with_offsets(*(u8**)(sprite_resource_table+0x290)+12,0,0);sprite_set_active_resource(0);sprite_draw_id_at(20,0,0,65535,-1);}}
+void savedata_fill_sfo_text(void){u8 buf[1024];u8*p=savedata_work+0x90;memset(p,0,0x504);memset(buf,0,1024);libc_copy_cstring_padded(p,savedata_title_ptr,127);p[127]=0;libc_copy_cstring_padded(p+128,savedata_subtitle_ptr,127);p[255]=0;libc_copy_bytes(buf,savedata_detail_ptr,1023);libc_copy_cstring_padded(p+256,buf,1023);p[1279]=0;p[1280]=5;}

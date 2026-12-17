@@ -1,82 +1,78 @@
 [0000]
 Yuuko Kinoshita
 **********
-Hehe...It'll fall into my hands soon...
-『Our First Love Disaster! Golden 
-Reminiscence Edition』 Finally mine!
+Hehe......I'm so close to having it...
+『Our First Love Disaster! Golden Reminiscence Edition』
+Finally mine......!
 
 --------------------
 [0001]
 Yuuko Kinoshita
 **********
-I've even dreamt of reading the contents,
-how is it actually? That way and this 
-way......or maybe......
+I've dreamt of reading it, could I really see what it holds?
+Like that way or like this....
 
 --------------------
 [0002]
 Yuuko Kinoshita
 **********
-Please wait for me, my fantasies.
+Please wait, my fantasies, I'm coming soon.
 
 --------------------
 [0003]
 Yuuko Kinoshita
 **********
-......Anyway, this isn't the time to
-daydream! I hurry up and get to the
-principals office!
+......Anyway, no time for daydreams!
+I've got to hurry up and get to the principals office!
 
 --------------------
 [0004]
 Yuuko Kinoshita
 **********
 Sorry for the trouble!
-Principal, I'm here to redeem my prize!
+Principal, I'm here to receive my prize!
 
 --------------------
 [0005]
 Kaoru Toudou
 **********
 What?
-Didn't you redeem your prize just now.
+But you already redeemed it earlier.
 
 --------------------
 [0006]
 Yuuko Kinoshita
 **********
-Eh? I just got here
-And I haven't even redeemed anything?
+Eh? But I just got here.
 
 --------------------
 [0007]
 Kaoru Toudou
 **********
 I surely don't have Alzheimer's disease.
-Aren't you Kinoshita Yuuko from Class A.
-You've claimed your prize 5 minutes ago.
+You're Yuuko Kinoshita from Class A?
+You just claimed your prize and left not 5 minutes ago.
 
 --------------------
 [0008]
 Yuuko Kinoshita
 **********
-How can it be, you must have mistaken!
-Is it that you mixed up with someone 
-else?
+No, this must be a mistake!
+You probably just made some mixup!
 
 --------------------
 [0009]
 Kaoru Toudou
 **********
 That's really weird.
-Definitely it was you, no?
+It definitely looked and sounded like you.
 
 --------------------
 [0010]
 Kaoru Toudou
 **********
 ......Hmm?
-......I do feel that the one just now
+Also......the one that just came in
 Looked slimmer......
 
 --------------------
@@ -90,7 +86,7 @@ Slimmer?
 Kaoru Toudou
 **********
 Ahh, especially around the waist
-Looks like she's 
+Looks like she's
 Slimmer than you.
 
 --------------------
@@ -103,8 +99,7 @@ Hideyoshi!!
 [0014]
 Kaoru Toudou
 **********
-What happen!? Don't shout out of the 
-blue!
+What are you yelling about?
 
 --------------------
 [0015]
@@ -117,16 +112,16 @@ Me go to?
 [0016]
 Hideyoshi Kinoshita
 **********
-......Huff......It's a success.
-I'll just confirm the things inside.
+......Huff......worked like a charm.
+I wonder what's inside.
 
 --------------------
 [0017]
 Hideyoshi Kinoshita
 **********
-I heard that it's beef from Akihisa,
-And it's marbling wagyu beef, I didn't
-expect sis to like that kind of stuff--
+I heard that it's a kobe beef steak,
+And it's rare,
+I didn't expect your sister to like that kind of stuff--
 
 --------------------
 [0018]
@@ -153,7 +148,7 @@ A sneak attack......!
 Yuuko Kinoshita
 **********
 Serves you right.
-You actually stole other people's things,
+You actually stole someone's hard earned prize,
 Despicable!
 
 --------------------
@@ -161,35 +156,33 @@ Despicable!
 Hideyoshi Kinoshita
 **********
 Uhh......But,
-It's all because of sis' rantings......
+Because you ranted to everyone.......
 
 --------------------
 [0023]
 Yuuko Kinoshita
 **********
-I already said it, it's not ranting as
-it's true! True!
+I already said it, it's not ranting if it's true!
 
 --------------------
 [0024]
 Hideyoshi Kinoshita
 **********
-Si, sis, I thought it's fine now!
+Si, sis, It's fine now, you have your prize.
 Why are my hands and legs--Eh!?
- Mercy ahhhhh!
+Mercy ahhhhh!
 
 --------------------
 [0025]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
-Hideyoshi, how did it go? Did the plan
-go according to--
+Hideyoshi, how did it go? Did it all go according to...
 
 --------------------
 [0026]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
-...Eh, this means that it went south!?
+......Eh, this means that it went south!?
 
 --------------------
 [0027]
@@ -202,7 +195,7 @@ Kouta Tsuchiya
 Hideyoshi Kinoshita
 **********
 I'm sorry, everyone.
-It was smooth when getting the prize
+It was going smoothly when I was getting the prize
 From the principal's office......
 
 --------------------
@@ -214,7 +207,7 @@ So it was you idiots who planned this.
 
 --------------------
 [0030]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
 Yuuji, what should we do!?
 
@@ -223,11 +216,11 @@ Yuuji, what should we do!?
 Yuuji Sakamoto
 **********
 Regardless,
-If it went south, we'll have to give up.
+Our plan didn't work, there's nothing more we can do.
 
 --------------------
 [0032]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
 How can it......!
 But the Kobe Beef!?
@@ -237,42 +230,42 @@ How can we just give up!
 [0033]
 Hideyoshi Kinoshita
 **********
-Everyone, regarding that--
+Everyone, regarding the prize--
 
 --------------------
 [0034]
 Yuuko Kinoshita
 **********
 ......Wait.
-What is everyone talking about?
+What are you talking about?
 
 --------------------
 [0035]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
 I'm talking about what's in that bag!
 
 --------------------
 [0036]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
-Beef......the finest wagyu beef. We've
-learnt of the prize you got, It's no use
-to lie about it now!
+Beef......Especially it's the finest rare Kobe beef
+We know that's the prize you wanted!
+It's no use pretending!
 
 --------------------
 [0037]
 Yuuko Kinoshita
 **********
-Eh? Ah......
+Eh? Wha....
 
 --------------------
 [0038]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
-Our plan has failed, I guess I won't even
-have the chance to try it. 
-Won't you just let me see it for once?
+Our plan failed,
+I guess I won't get to have a taste...
+But, won't you just let me see it for once?
 
 --------------------
 [0039]
@@ -284,22 +277,22 @@ Akihisa, that's enough......
 [0040]
 Yuuko Kinoshita
 **********
-Ah, no......That, I can't.
+Ah, no......I can't.
 I definitely can't show this to you!
 
 --------------------
 [0041]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
 How selfish!
 I already said I won't eat it,
-It's fine to just let me see it!
+It's fine to just let me take a peak!
 
 --------------------
 [0042]
 Yuuko Kinoshita
 **********
-I definitely can't!!
+I can't!!
 
 --------------------
 [0043]
@@ -309,15 +302,15 @@ Kouta Tsuchiya
 
 --------------------
 [0044]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
-Great! Everyone, let's surround Kinoshita!
+Great! Everyone, surround her!
 
 --------------------
 [0045]
 Yuuji Sakamoto
 **********
-......Are you stupid.
+......You idiots!
 Even if you see it
 You still can't eat it.
 
@@ -325,14 +318,14 @@ You still can't eat it.
 [0046]
 Hideyoshi Kinoshita
 **********
-Regarding the prize,
-It's nothing like that......
+Guys, about the prize
+It's not what you...
 
 --------------------
 [0047]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
-Hideyoshi, kinda busy, we can talk later.
+Hideyoshi, kinda busy, we can talk later....
 Now just hand over that bag......!
 
 --------------------
@@ -345,6 +338,6 @@ Don't! Stay away!!
 [0049]
 Yuuko Kinoshita
 **********
-How, how did it turn out like this~~!
+How, how did things turn out like this~~!
 
 --------------------

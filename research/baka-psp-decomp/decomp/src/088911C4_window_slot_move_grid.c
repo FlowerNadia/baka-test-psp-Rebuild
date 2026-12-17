@@ -1,0 +1,2 @@
+/* identical to window_slot_begin_open (matched), with its names changed by decompdecomp */
+extern void *window_slots[32];extern void window_move_grid(void*,s16,s16);void window_slot_move_grid(u8 n,s16 x,s16 y){if(window_slots[n]!=NULL&&n<32)window_move_grid(window_slots[n],x,y);}

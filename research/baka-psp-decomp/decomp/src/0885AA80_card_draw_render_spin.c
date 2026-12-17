@@ -1,0 +1,22 @@
+typedef struct {u8 pad[0x565];u8 active;u8 pad2[2];s16 timer,angle;u8 pad3[8];f32 rotation;} Obj;
+typedef struct {u8 pad[24];f32 x,y,z;} Vertex;
+typedef struct {u8 pad[12];f32 (*sine)(s32);} Math;
+typedef struct {u8 p[0x480];void *a;u8 q[12];void *b;} Res;
+extern Math D_0893C00C;extern Res sprite_resource_table;
+extern Vertex D_0893E990[],D_0893EA20[],card_draw_art_vertices[],card_draw_frame_vertices[];
+extern void gum_matrix_mode(s32),gum_load_identity(void),gum_push_matrix(void),gum_pop_matrix(void),gum_store_matrix(void*),libc_copy_bytes(void*,void*,s32),camera_apply_view_yaw(f32),card_draw_update_uvs(Obj*),sceKernelDcacheWritebackRange(void*,s32),sprite_set_active_resource(s32),texture_bind_with_offsets(void*,s32,s32),render_draw_strip_format_1ff(void*,s32);
+void card_draw_render_spin(Obj *o){f32 matrix[16];Vertex *base1,*base2,*src1,*src2,*dst1,*dst2;f32 scale,dy,offset,xx,yy,xx2,yy2;s32 i,test;
+gum_matrix_mode(2);gum_load_identity();gum_push_matrix();gum_store_matrix(matrix);
+base1=card_draw_art_vertices;src1=D_0893EA20;libc_copy_bytes(base1,src1,144);
+base2=card_draw_frame_vertices;src2=D_0893E990;libc_copy_bytes(base2,src2,144);
+camera_apply_view_yaw(o->rotation);
+scale=D_0893C00C.sine((u8)((o->angle<<6)/128));
+if(o->active)scale=D_0893C00C.sine((u8)o->timer)*1.2f;
+offset=D_0893C00C.sine((u8)o->angle);i=0;dy=7.6f*offset;
+dst1=base1;dst2=base2;
+do{yy=src1->y*scale;xx=src1->x*scale;yy2=src2->y*scale;xx2=src2->x*scale;dst1->z=-0.1f;i++;yy=(yy+offset*7.6f);src1++;dst1->x=xx;yy2=(yy2+offset*7.6f);src2++;dst2->x=xx2;dst1->y=yy;dst1++;dst2->y=yy2;test=i<4;dst2++;}while(test);
+card_draw_update_uvs(o);sceKernelDcacheWritebackRange(card_draw_art_vertices,144);sceKernelDcacheWritebackRange(card_draw_frame_vertices,144);
+sprite_set_active_resource(72);texture_bind_with_offsets((char*)sprite_resource_table.a+12,1,1);render_draw_strip_format_1ff(card_draw_frame_vertices,4);
+sprite_set_active_resource(73);texture_bind_with_offsets((char*)sprite_resource_table.b+12,1,1);
+if(o->rotation<1.5707964f||!(o->rotation<4.712389f))render_draw_strip_format_1ff(card_draw_art_vertices,4);
+gum_pop_matrix();}

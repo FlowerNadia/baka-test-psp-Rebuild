@@ -1,0 +1,1 @@
+s32 cri_psp_io_get_read_size(s64*a,s64*b){*b=a[5];return 0;}

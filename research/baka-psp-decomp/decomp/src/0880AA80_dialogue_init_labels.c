@@ -1,0 +1,3 @@
+typedef struct Obj {u8 pad[0x2fc];u8 a,b;s16 c,d,e,f,g;s32 h,j,k,l,m;u8 pad31c[8];s32 value;u8 pad328[0xc9c-0x328];s32 source;} Obj;
+extern Obj dialogue_script_state;
+void dialogue_init_labels(void){s32 i=0,n; s32 two=2,six=6,size=0x1200;Obj *p=&dialogue_script_state;do{p->a=0;p->b=0;p->c=0;p->d=0;p->e=0;p->f=two;p->g=six;p->j=size;i++;p=(Obj*)((u8*)p+0x1c);}while(i<10);dialogue_script_state.h=0;dialogue_script_state.k=dialogue_script_state.source;p=&dialogue_script_state;i=0;n=0x10000;do{p->value=n;i++;p=(Obj*)((u8*)p+0x1c);n+=0x8000;}while(i<9);}

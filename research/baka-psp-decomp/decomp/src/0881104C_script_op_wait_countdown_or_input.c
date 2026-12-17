@@ -1,0 +1,2 @@
+typedef struct {u8 pad[0x1b1];u8 flag;s16 count;} Countdown;extern Countdown dialogue_script_state;extern struct{void*pad[3];s32(*poll)(void);}fade_api;extern void scenario_reset_wave(void);extern s32 msg_is_fast_forward(void);
+s32 script_op_wait_countdown_or_input(u8 a){s32 result; s32 test=fade_api.poll()|a;result=1;if(test){scenario_reset_wave();return result;}dialogue_script_state.flag=result;dialogue_script_state.count--;if(msg_is_fast_forward())dialogue_script_state.count-=2;if(dialogue_script_state.count<0){scenario_reset_wave();return result;}return 0;}

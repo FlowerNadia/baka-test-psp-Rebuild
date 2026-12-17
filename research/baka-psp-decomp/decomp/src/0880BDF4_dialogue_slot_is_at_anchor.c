@@ -1,0 +1,2 @@
+typedef struct {s16 x,y;u8 pad[100];} Position;typedef struct {u8 pad[0x95C];Position positions[7];} World;typedef struct{s16 x,y;}Pair;extern World dialogue_script_state;extern Pair D_08930A16[];
+s32 dialogue_slot_is_at_anchor(u8 a,u8 b){if(a<7&&b<7){if(dialogue_script_state.positions[a].x==D_08930A16[b].x&&dialogue_script_state.positions[a].y==D_08930A16[b].y)return 1;}return 0;}

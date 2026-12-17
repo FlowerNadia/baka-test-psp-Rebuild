@@ -1,0 +1,5 @@
+extern void *gmo_alloc_pool0(s32); extern void gmo_init_owner_links(void *); extern void gmo_color_pack_rgba(void *,f32,f32,f32,f32); extern s32 gmo_material_load_chunks(void *,void *); extern void gmo_material_release(void *); extern const f32 D_08956CF8;
+void *gmo_material_create(void *arg) { u8 *p=gmo_alloc_pool0(0x84); f32 one; if(!p) return 0; gmo_init_owner_links(p); one=D_08956CF8; *(s32*)(p+0x14)=1; *(s32*)(p+0x10)=0; *(s32*)(p+0x18)=0; *(s32*)(p+0x3c)=0; *(s32*)(p+0x40)=0; *(s32*)(p+0x44)=0;
+gmo_color_pack_rgba(p+0x48,0.f,0.f,0.f,one);gmo_color_pack_rgba(p+0x50,0.f,0.f,0.f,one);gmo_color_pack_rgba(p+0x54,0.f,0.f,0.f,one);gmo_color_pack_rgba(p+0x4c,one,one,one,one);gmo_color_pack_rgba(p+0x58,one,one,one,one);gmo_color_pack_rgba(p+0x5c,one,one,one,0.f);
+*(f32*)(p+0x64)=one; *(s32*)(p+0x60)=0; *(s32*)(p+0x68)=0; *(s32*)(p+0x6c)=0; *(s32*)(p+0x70)=0; *(s32*)(p+0x74)=0; *(s32*)(p+0x78)=0; *(s32*)(p+0x7c)=0; *(s32*)(p+0x80)=0;
+if(arg && !gmo_material_load_chunks(p,arg)){gmo_material_release(p);return 0;} return p; }

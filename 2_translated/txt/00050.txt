@@ -1,15 +1,15 @@
 [0000]
 Shouko Kirishima
 **********
-I'm sorry.  I can't be merciful.
+I'm sorry, but I can't go easy on you.
 
 --------------------
 [0001]
 Miharu Shimizu
 **********
-Miharu won't be merciful either.
-Miharu swears on her love for Onee-Sama,
-In this competition, Miharu won't lose!
+That's okay, I won't go easy on you,
+either. I swear on my love for my
+sweetheart, I won't lose this match!
 
 --------------------
 [0002]
@@ -21,9 +21,8 @@ I told you, I'm not into girls!
 [0003]
 Miharu Shimizu
 **********
-Onee-Sama!
-Just watch!
-I will dedicate the victory to you!
+My Darling, just watch!
+I'll win this competition just for you!
 
 --------------------
 [0004]
@@ -36,15 +35,14 @@ Get away from me!
 [0005]
 Shouko Kirishima
 **********
-......Mizuki. 
-You think you can win going against me?
+Mizuki, you think you can defeat me?
 
 --------------------
 [0006]
 Mizuki Himeji
 **********
-I have to win,
-So I can make everyone happy.
+I have something I want that
+will make everyone happy.
 
 --------------------
 [0007]
@@ -52,7 +50,7 @@ Shouko Kirishima
 **********
 Oh, you want to win for everyone?
 I'm only doing this for Yuuji.
-The depth of my love is stronger.
+My passion is more focused.
 
 --------------------
 [0008]

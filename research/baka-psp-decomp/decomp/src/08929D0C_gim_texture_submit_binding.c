@@ -1,0 +1,5 @@
+extern s32 gu_get_list_cursor(s32*); extern void gu_set_list_cursor(s32); extern s32 gim_texture_emit_commands(void*,s32*,s32*,u32); extern void libc_copy_bytes(void*,void*,s32);
+s32 gim_texture_submit_all(void*a){s32 d,h,r;h=gu_get_list_cursor(&d);r=gim_texture_emit_commands(a,&h,&d,65535);gu_set_list_cursor(h);return r;}
+s32 gim_texture_submit_binding(void*a){s32 d,h,r;h=gu_get_list_cursor(&d);r=gim_texture_emit_commands(a,&h,&d,1);gu_set_list_cursor(h);return r;}
+s32 gim_texture_submit_render_state(void*a){s32 d,h,r;h=gu_get_list_cursor(&d);r=gim_texture_emit_commands(a,&h,&d,2);gu_set_list_cursor(h);return r;}
+void *gim_copy_relocate_resource(void*a,void*b){s32 *p,n,v;void*r=0;if(b){libc_copy_bytes(a,b,*(s32*)((char*)b+32));p=(s32*)((char*)a+*(s32*)((char*)a+24));n=*(u16*)((char*)b+42)**(u16*)((char*)b+46);if(n>0)do{v=*p;n--;p++;if((v>=(s32)b)&(v<(s32)((char*)b+*(s32*)((char*)b+32))))p[-1]=v+((char*)a-(char*)b);}while(n>0);r=a;}return r;}

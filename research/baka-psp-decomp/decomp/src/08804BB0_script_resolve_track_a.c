@@ -1,0 +1,2 @@
+typedef struct{u8 pad[0xa0];u16 a,b,c,d;} G4;extern G4 scenario_session;
+s32 script_resolve_track_a(s32 a){s32 b;a&=65535;if(a==0xfff0)b=scenario_session.b;else {if(a==0xffe0)a=scenario_session.a;b=a;}return b;}

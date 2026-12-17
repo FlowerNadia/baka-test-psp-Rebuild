@@ -1,0 +1,1 @@
+extern u32 libc_cstring_length(const char*);extern s32 libc_strcat(char*,const char*);s32 cri_append_cstring_checked(char*a,u32 n,const char*b){u32 z=libc_cstring_length(b);s32 r=0;if(__builtin_expect(n>=z+libc_cstring_length(a),1))r=libc_strcat(a,b);return r;}

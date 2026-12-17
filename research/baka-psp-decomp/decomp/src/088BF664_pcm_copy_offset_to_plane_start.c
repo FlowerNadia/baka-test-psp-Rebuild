@@ -1,0 +1,2 @@
+static inline __attribute__((always_inline)) void cp(u16*d,u16*s,s32 n){s32 rem;if(n<=0)return;rem=(-n)&3;if(__builtin_expect(n-1>0,0)){if(!rem)goto main;if(rem<3){if(rem<2){*d++=*s++;--n;}*d++=*s++;--n;}}one:*d++=*(volatile u16*)s++;--n;if(n<=0)return;main:{u16*p=s;do{d[0]=p[0];d[1]=p[1];d[2]=p[2];d[3]=p[3];p+=4;d+=4;n-=4;}while(n>0);}}
+void pcm_copy_offset_to_plane_start(u16*d,s32 offset,s32 unused,s32 n){cp(d,d+offset,n);}

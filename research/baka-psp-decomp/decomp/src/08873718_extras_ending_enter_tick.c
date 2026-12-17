@@ -1,0 +1,5 @@
+typedef struct{u8 pad[0x2bc];u16 timer;u8 pad2[13];u8 stage;}State;
+extern State extras_menu_state;extern s32 asset_shared_scratch;extern struct{u8 pad[0x160];s32 handle;}sprite_resource_table;
+void texture_upload_region(s32,s32),texture_upload_palette(s32,s32),extras_init_ending_controls(void),render_opening_character_ending_rows(void);
+s32 asset_decode_slice_step(s32,s32,s32),extras_pack_get_offset(s32);
+s32 extras_ending_enter_tick(void){s32 a,b,c;switch(extras_menu_state.stage){case 0:a=asset_shared_scratch+0x70000;if(asset_decode_slice_step(a+extras_pack_get_offset(19),asset_shared_scratch,0x8800)){texture_upload_region(sprite_resource_table.handle,asset_shared_scratch);b=asset_shared_scratch+0x70000;c=extras_pack_get_offset(7);texture_upload_palette(sprite_resource_table.handle,b+c);extras_menu_state.stage++;}return 0;case 1:extras_menu_state.stage=0;break;}extras_init_ending_controls();render_opening_character_ending_rows();extras_menu_state.timer=0;return 1;}

@@ -1,0 +1,2 @@
+static inline u32 bias(u32 a){u32 e=__builtin_allegrex_ext(a,10,5);if(a&0x7fff)e+=112;return e;}
+f32 gmo_half_to_float(u32 a){u32 e=bias(a);u32 mant=a&1023;u32 sign=a&0x8000;union{u32 u;f32 f;}v;mant<<=13;sign<<=16;sign|=mant;v.u=sign|(e<<23);return v.f;}

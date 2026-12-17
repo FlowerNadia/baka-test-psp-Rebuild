@@ -1,0 +1,1 @@
+typedef struct{u8 bytes[0x438];} Obj7;Obj7 *board_tile_scores_at(Obj7*p,s32 i){Obj7*r;if(i>=4){r=p;}else{r=p+i;}return r;}

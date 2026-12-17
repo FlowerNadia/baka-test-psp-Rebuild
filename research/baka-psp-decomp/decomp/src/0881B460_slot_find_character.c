@@ -1,0 +1,2 @@
+extern s32 slot_has_character(s32,s32);
+s32 slot_find_character(s32 a){s32 n=a&255;if(slot_has_character(0,n)==0){if(slot_has_character(2,n)==0){if(slot_has_character(3,n)==0){if(slot_has_character(4,n)==0){if(slot_has_character(5,n)==0){switch(slot_has_character(6,n)){default:return 1;case 0:break;}}else{return 1;}}else{return 1;}}else{return 1;}}else{return 1;}}else{return 1;}return 0;}

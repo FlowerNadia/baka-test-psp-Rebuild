@@ -1,0 +1,5 @@
+typedef struct Reader Reader;typedef struct Source Source;typedef struct {void *pad[9];s32 (*query)(Source*,s32);} SourceOps;struct Source{SourceOps *ops;};struct Reader{s32 a;Source *src;s32 bits;long count; long pos; s32 x14,x18;void *buf;s32 x20,eof;};extern s32 ahx_bit_masks[12];extern void ahx_bitreader_refill(Reader*);s32 ahx_bitreader_scan_byte_pattern(Reader*,s32,s32);
+static void skipbits(Reader *r,s32 n){if(r->count<n)ahx_bitreader_refill(r);if(r->count<n){r->pos+=r->count;r->count=0;}else{r->count-=n;r->pos+=n;}}
+static s32 readbits(Reader *r,s32 n){s32 v;if(r->count<n)ahx_bitreader_refill(r);if(r->count<n){r->pos+=r->count;r->count=0;return 0;}{s32 pos=r->pos,remaining=r->count-n;v=r->bits;v >>= remaining;r->count=remaining;v &= ahx_bit_masks[n];r->pos=pos+n;}return v;}
+static s32 available(Reader *r){s32 result;if(r->src->ops->query(r->src,1)||r->count||r->eof)result=1;else result=0;return result;}
+s32 ahx_bitreader_scan_byte_pattern(Reader *r,s32 pattern,s32 n){s32 mask=ahx_bit_masks[n];s32 v;if(r->pos&7)skipbits(r,8-(r->pos&7));v=readbits(r,n);while((v&mask)!=pattern&&available(r)){v<<=8;v|=readbits(r,8);}return available(r);}

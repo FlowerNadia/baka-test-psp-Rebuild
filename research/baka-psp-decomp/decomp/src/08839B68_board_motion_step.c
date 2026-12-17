@@ -1,0 +1,2 @@
+typedef struct {f32 x,y,dx,dy;s16 ix,iy,tx,ty;u16 count,total;} Motion;extern void board_motion_snap_to_target(Motion*);
+s32 board_motion_step(Motion*p){u16 n=p->count;if(n<p->total){s16 x=p->tx-p->ix; s16 y=p->ty-p->iy;if(!(x|y)){board_motion_snap_to_target(p);return 1;}}else{board_motion_snap_to_target(p);return 1;}{f32 nx=p->x+p->dx;f32 ny=p->y+p->dy;p->count=n+1;p->x=nx;p->y=ny;p->ix=(s32)nx;p->iy=(s32)ny;return 0;}}

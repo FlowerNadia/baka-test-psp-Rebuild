@@ -1,0 +1,3 @@
+extern s32 texture_upload_resident_slices_step(s32,void*); extern void texture_upload_resident_palette(s32,void*); extern void asset_reset_load_steps(void);
+typedef struct {u8 pad[160];void *p;} Obj;extern Obj sprite_resource_table;
+s32 sprite_upload_bank10_step(void){s32 command=8;void *value=sprite_resource_table.p;if(texture_upload_resident_slices_step(command,value)){texture_upload_resident_palette(26,sprite_resource_table.p);asset_reset_load_steps();return 1;}return 0;}

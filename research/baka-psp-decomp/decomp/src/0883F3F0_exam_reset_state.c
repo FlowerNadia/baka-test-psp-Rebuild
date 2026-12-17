@@ -1,0 +1,3 @@
+extern void memset(void*,s32,s32),choice_items_init_wave(void*,s32,s32,s32,s32);
+typedef struct {u8 b[10];s16 hA,hC,hE;u8 b10,b11,b12,pad13;s16 h14,h16;f32 f18,f1c,f20,f24;s32 w28,w2c,w30;u8 block34[16];u8 block44[16];} Init3;
+void exam_reset_state(Init3*p){p->b[0]=0;p->b[1]=0;p->b[2]=0;p->b[3]=0;p->b[4]=0;p->b[5]=0;p->b[6]=0;p->b[7]=0;p->b[8]=0;p->b[9]=0;p->hA=0;p->hC=255;p->hE=255;p->b10=0;p->b11=0;p->b12=0;p->h14=255;p->h16=0;p->f18=0.f;p->f1c=1.f;p->f20=1.5f;p->f24=0.f;p->w28=0;p->w2c=0;p->w30=0;memset(p->block34,0,16);choice_items_init_wave(p->block44,4,3,0,0);}

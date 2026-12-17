@@ -1,0 +1,2 @@
+extern void audio_register_stream_banks(void);extern void audio_unregister_stream_banks(void);extern s32 install_bind_manifest_entry(u8,u8);
+s32 install_bind_manifest(u8 a){s32 n,i;audio_unregister_stream_banks();n=0;for(i=0;i<1;i++){if(install_bind_manifest_entry(i,a)==1)n++;}audio_register_stream_banks();switch(n){default:return -1;case 1:return 1;}}

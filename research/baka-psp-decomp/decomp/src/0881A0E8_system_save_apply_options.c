@@ -1,0 +1,4 @@
+extern u8 system_save_live[],game_runtime_flags[];
+extern void audio_set_effect_channels_volume_step(u8),audio_set_pan_mode(u8),audio_set_channel_volume_step(u8,u8),audio_set_volume_ramp_duration(s32,s32);
+extern void *libc_copy_bytes(void*,const void*,s32);
+void system_save_apply_options(u8 a,u8 b){s32 i;if(a){if(game_runtime_flags[0x44])libc_copy_bytes(system_save_live+0x15f4,game_runtime_flags+0x18,40);system_save_live[0x15ff]=b;}audio_set_pan_mode(system_save_live[0x15fd]);audio_set_channel_volume_step(0,system_save_live[0x15f4]);audio_set_channel_volume_step(2,system_save_live[0x15f6]);for(i=3;i<4;i++)audio_set_channel_volume_step(i,system_save_live[0x15f5]);for(i=1;i<2;i++)audio_set_channel_volume_step(i,system_save_live[0x15fe]);audio_set_effect_channels_volume_step(system_save_live[0x15f7]);audio_set_volume_ramp_duration(0,0);}

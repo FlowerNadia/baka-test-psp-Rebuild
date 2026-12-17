@@ -1,0 +1,1 @@
+extern void adx_enter_noop(void),adx_leave_noop(void);extern s32 adxsjd_get_header_error_suppression(void);s32 adxt_get_allow_unaligned_header(void){s32 r;adx_enter_noop();r=adxsjd_get_header_error_suppression();adx_leave_noop();return r;}

@@ -1,0 +1,1 @@
+extern char D_08B23AC7[];extern void adxf_enter(void),adxf_leave(void);extern s32 adxf_begin_partition_load(s32,s32,s32,s32,s32,s32,s32,s32,u32,s32,s32);s32 adxf_begin_range_partition(s32 a,s32 b,s32 c,s32 d,s32 e,s32 f){s32 r; u32 buf;adxf_enter();buf=(u32)D_08B23AC7;buf&=~31u;r=adxf_begin_partition_load(a,0,0,b,c,d,e,f,buf,0x800,0);adxf_leave();return r;}

@@ -7,13 +7,13 @@ Pardon the intrusion.
 [0001]
 Kaoru Toudou
 **********
---Hm? You're Class F's......
+Hm? You're...
 
 --------------------
 [0002]
 Hideyoshi Kinoshita
 **********
-Hideyoshi Kinoshita.
+Hideyoshi Kinoshita, Class F.
 I'd like to ask some questions
 regarding the prize.
 
@@ -32,7 +32,6 @@ Hideyoshi Kinoshita
 I don't want something so extravagant.
 All I want is the iron bracelet.
 
-
 --------------------
 [0005]
 Kaoru Toudou
@@ -44,9 +43,9 @@ Wait a minute, can you even use it?
 [0006]
 Hideyoshi Kinoshita
 **********
-No, but I'd like to try, anyway. 
-I'm sure I can improve my fighting ability
-with it and stop being a burden in battle
+No, but I'd like to try, anyway.
+I'm sure if I use it, I can improve my fighting ability.
+I don't want to be a burden in battles any longer.
 
 --------------------
 [0007]
@@ -59,21 +58,21 @@ But I doubt that little toy will help you.
 [0008]
 Kaoru Toudou
 **********
-…Alright.
+Alright.
 If that's all you want, you can have it,
-but only if your results show any promise.
+but only if your battle results show promise.
 
 --------------------
 [0009]
 Hideyoshi Kinoshita
 **********
-Absolutely.
+Will do.
 
 --------------------
 [0010]
 Kaoru Toudou
 **********
-Hm, try your best.
+Good luck.
 
 --------------------
 [0011]
@@ -113,15 +112,14 @@ But don't avoid the question! Tell me.
 [0016]
 Hideyoshi Kinoshita
 **********
-I, I......
+Well...
 
 --------------------
 [0017]
 Hideyoshi Kinoshita
 **********
-(Ugh...It'd be embarrassing if I told her
-that I want the iron bracelet to help 
-everyone...)
+(Ugh... It'd be embarrassing if I told her
+that I want the iron bracelet to help everyone...)
 
 --------------------
 [0018]
@@ -140,7 +138,7 @@ I just want a bracelet.
 [0020]
 Yuuko Kinoshita
 **********
-Ehhhhhh!?
+What did you say?!
 
 --------------------
 [0021]
@@ -188,8 +186,7 @@ What was that?
 [0027]
 Yuuko Kinoshita
 **********
-(Ugh, I never thought I'd be embarrassed
-by my little brother......)
+(I never thought I'd be embarrassed by him...)
 
 --------------------
 [0028]
@@ -210,23 +207,23 @@ Who is that prize for?
 [0030]
 Hideyoshi Kinoshita
 **********
-Eh? A, unh, that.......
-I'll tell you once it's all over.
-Try your best too, sis!
+Huh? Well uh... You know...
+I'll tell you later.
+Break a leg, big sis!
 
 --------------------
 [0031]
 Yuuko Kinoshita
 **********
 Hideyoshi, get back here!
-I haven't finished speaking with you!
+I'm not done with you yet!
 
 --------------------
 [0032]
 Yuuko Kinoshita
 **********
 Whatever.
-I'll get answers next time.
+I'll get him next time.
 
 --------------------
 [0033]
@@ -239,15 +236,14 @@ Can't believe he has someone he likes.
 [0034]
 Kouta Tsuchiya
 **********
-......This is big news!
+Whoa, this is big news!
 
 --------------------
 [0035]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
 Whoever they are, I'll never forgive them!
-They can have Hideyoshi... 
-Over my dead body!
+They can have Hideyoshi... Over my dead body!
 
 --------------------
 [0036]
@@ -259,20 +255,19 @@ How long have you two been there?!
 [0037]
 Kouta Tsuchiya
 **********
-...Since Hideyoshi entered the 
-principal's office.
+About when Hideyoshi went into the principal's office.
 
 --------------------
 [0038]
 Yuuko Kinoshita
 **********
-That is just plain stalking.
+Isn't that considered stalking?
 
 --------------------
 [0039]
 Kouta Tsuchiya
 **********
-... No.
+...No.
 
 --------------------
 [0040]
@@ -284,7 +279,7 @@ What do you guys think about this?
 
 --------------------
 [0041]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
 I reject this reality!
 
@@ -292,38 +287,35 @@ I reject this reality!
 [0042]
 Kouta Tsuchiya
 **********
-Agreed. If Hideyoshi was really in a 
-relationship,it would make a lot of 
-paying... a lot of people unhappy.
+Agreed.
+If Hideyoshi were really in a relationship, it would
+make a lot of paying... a lot of people unhappy.
 
 --------------------
 [0043]
 Yuuko Kinoshita
 **********
-If that's true, 
-then we have to stop Hideyoshi
+If that's true, then we have to stop Hideyoshi
 from winning that prize at any cost!
 
 --------------------
 [0044]
 Yuuko Kinoshita
 **********
-I'll never accept Hideyoshi dating
-before me!
+I'll never accept Hideyoshi dating before me!
 I mean, I am his older sister.
 
 --------------------
 [0045]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
-I can't believe someone seduced Hideyoshi
-What kind of man he is!
+I can't believe someone seduced Hideyoshi...
+What kind of man would stoop that low?!
 
 --------------------
 [0046]
 Kouta Tsuchiya
 **********
-We definitely have to get to the bottom 
-of this.
+We definitely have to get to the bottom of this.
 
 --------------------

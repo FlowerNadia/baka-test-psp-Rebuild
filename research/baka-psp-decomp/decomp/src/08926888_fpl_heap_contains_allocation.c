@@ -1,0 +1,1 @@
+extern s32 fpl_heap_allocation_size(void*,s32);s32 fpl_heap_contains_allocation(void*a,s32 b){s32 t=fpl_heap_allocation_size(a,b);if(t==(s32)0x80000100)t=0;else if(t>1)t=1;return t;}

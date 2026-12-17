@@ -1,0 +1,2 @@
+extern s32 D_08956E80;
+void gmo_bone_set_color_multiplier(void *p,s32 x){if(p){s32 d=D_08956E80;*(s32*)((u8*)p+0x48)=x;if(x!=d){*(u32*)((u8*)p+0x18)|=0x1000;return;} {u32 f=*(volatile u32*)((u8*)p+0x18);f=__builtin_allegrex_ins(f,0,12,1);*(u32*)((u8*)p+0x18)=f;}}}

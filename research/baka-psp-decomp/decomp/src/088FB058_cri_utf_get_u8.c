@@ -1,0 +1,3 @@
+typedef struct {u32 kind;u8 pad4[4];u8 fallback,enabled;u16 offset;u8 padC[12];u8 value;u8 pad19[15];} Field;
+typedef struct {u8 pad[0x24];u8 *data;u8 pad28[6];u16 stride;u32 count;Field *fields;} Table;
+u8 cri_utf_get_u8(Table*t,u32 row,s32 index){Field*f=&t->fields[index];u8 result;if(f->enabled&&row<t->count){u8*p=t->data+t->stride*row+f->offset;result=0;switch(f->kind){case 0:case 1:result=p[0];break;case 2:case 3:result=p[1];break;case 4:case 5:result=p[3];break;}}else{result=0;if(f->fallback){switch(f->kind){case 0:result=f->value;break;case 1:result=f->value;break;case 2:result=f->value;break;case 3:result=f->value;break;case 4:result=f->value;break;case 5:result=f->value;break;}}}return result;}

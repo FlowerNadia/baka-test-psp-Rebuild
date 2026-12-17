@@ -1,0 +1,1 @@
+typedef struct { s32 unk0, unk4, unk8, unkC; s32 rest[4]; } State0895A458; extern State0895A458 fpl_heap_count; s32 fpl_heap_get_count(void) { return fpl_heap_count.unk0; }

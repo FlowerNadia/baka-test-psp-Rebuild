@@ -1,0 +1,1 @@
+extern void handle_manager_destroy(s32);void cri_group_loader_destroy_pools(s32*p){if(p[3]){handle_manager_destroy(p[3]);p[3]=0;p[1]=0;}if(p[2]){handle_manager_destroy(p[2]);p[2]=0;p[0]=0;}}

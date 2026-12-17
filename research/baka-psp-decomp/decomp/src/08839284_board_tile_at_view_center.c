@@ -1,0 +1,4 @@
+typedef struct {u8 p[64];f32 scale;u8 q[100];u8 pos[152];} Glob392;
+extern Glob392 board_scene_state;
+s32 board_motion_get_pixel_x(void*);s32 board_motion_get_pixel_y(void*);s32 board_tile_count(void);s32 board_tile_pixel_x(s32);s32 board_tile_pixel_y(s32);
+s32 board_tile_at_view_center(void){s16 x=board_motion_get_pixel_x(board_scene_state.pos)+240;s16 y=board_motion_get_pixel_y(board_scene_state.pos)+136;s32 n=board_tile_count();s32 i;for(i=0;i<n;i++){u8 id=i; s32 a=board_tile_pixel_x(id);s32 b=board_tile_pixel_y(id);f32 fx=(f32)a;f32 t=1.f-board_scene_state.scale;f32 fy=(f32)b;s16 xx=(s32)(fx-fx*t);s16 yy=(s32)(fy-fy*t);if(x<xx || xx+128<x || y<yy || yy+64<y)continue;return id;}return 255;}

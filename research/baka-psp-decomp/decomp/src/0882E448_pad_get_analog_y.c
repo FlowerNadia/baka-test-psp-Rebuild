@@ -1,0 +1,1 @@
+typedef struct {u8 pad[14];volatile s16 value;} Entry; extern u8 pad_state[]; s16 pad_get_analog_y(s32 n){if(n<=0){Entry*p=(Entry*)(pad_state+4+n*140);return p->value;}return 0;}

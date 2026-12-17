@@ -1,0 +1,1 @@
+extern void *window_slots[32];extern void window_begin_open(void*,s16,s16);void window_slot_begin_open(u8 n,s16 x,s16 y){if(window_slots[n]!=NULL&&n<32)window_begin_open(window_slots[n],x,y);}

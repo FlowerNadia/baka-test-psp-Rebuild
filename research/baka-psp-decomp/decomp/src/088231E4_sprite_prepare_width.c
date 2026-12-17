@@ -1,0 +1,3 @@
+typedef struct{u32 a,b;} Pair;typedef struct{void*a;Pair*entries;u32*indices;u32 count;} Table;
+extern Table sprite_resource_table[];extern s32 sprite_active_resource;typedef union{u64 whole;u16 half[4];} PairOut;extern PairOut sprite_stretch_descriptor;
+void sprite_prepare_width(u16 a,u16 b){Table*t=&sprite_resource_table[sprite_active_resource];if(a<t->count){sprite_stretch_descriptor.whole=*(u64*)&t->entries[a];sprite_stretch_descriptor.half[0]=b;sprite_stretch_descriptor.half[2]=b;}}

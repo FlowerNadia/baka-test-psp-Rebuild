@@ -1,0 +1,7 @@
+#define F(p,t,o) (*(t*)((u8*)(p)+(o)))
+void*fpl_pool_split_allocation(void*p,void*ptr,u32 size){u8*head=(u8*)ptr-8;void*r;if(size<8)return 0;{s32 n=((size-1)>>3)+1;if(!p||F(p,s32,0)!=(s32)p-1)return 0;else{r=0;if(ptr&&(u32)head>=(u32)p+24&&(u32)head<(u32)p+F(p,u32,8)&&F(ptr,void*,-8)==p){s32 count=F(head,s32,4);if(n<count){u8*next=head+n*8;F(next,s32,4)=count-n;r=next+8;F(head,s32,4)=n;F(next,void*,0)=p;}}}}return r;}
+extern u8 setup_scene_state[];extern void anim_counter_load_preset(void*,s32,s32);
+void setup_reset_digit_arrows(void){u8*p=setup_scene_state;anim_counter_load_preset(p+0x624,5,1);anim_counter_load_preset(p+0x638,16,1);p[0x617]=0;p[0x618]=0;p[0x619]=0;}
+extern void setup_decode_end_values(void),setup_edit_first_end_value(s8),setup_edit_second_end_value(s8);
+void setup_adjust_end_value(u8 a,s8 b){setup_decode_end_values();if(a==0)setup_edit_first_end_value(b);else if(a==1)setup_edit_second_end_value(b);setup_scene_state[0x617]=0;if(b>0){setup_scene_state[0x618]=1;setup_scene_state[0x619]=0;}else{setup_scene_state[0x618]=0;setup_scene_state[0x619]=1;}}
+u8 setup_wrap_stage_index(u8 a,s8 b,u8 c){s32 sum=a+b;u8 r;if((s8)a+b<0)return sum+c;if(sum>=c)r=sum-c;else r=sum;return r;}

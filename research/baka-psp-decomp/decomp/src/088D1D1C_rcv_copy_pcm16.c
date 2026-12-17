@@ -1,0 +1,2 @@
+extern void libc_copy_bytes(void*,void*,s32);
+void rcv_copy_pcm16(void*p,void*src,s32*a,void*dst,s32*b){s32 n; s32 x=*a,y=*b;if(x<y){n=x;*b=n;}else {n=y;*a=n;}libc_copy_bytes(dst,src,n*2);*(s32*)((u8*)p+0x2c)+=n;*(s32*)((u8*)p+0x30)+=n;}

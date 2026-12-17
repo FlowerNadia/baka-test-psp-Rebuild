@@ -1,0 +1,1 @@
+typedef struct { f32 row[4]; } Row; f32 matrix4_trace(Row *p){f32 a=p[0].row[0],b=p[1].row[1],c=p[2].row[2],d=p[3].row[3];return ((a+b)+c)+d;}

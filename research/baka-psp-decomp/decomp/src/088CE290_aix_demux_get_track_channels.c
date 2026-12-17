@@ -1,0 +1,1 @@
+s32 aix_demux_get_track_channels(s8 *base,u32 index){return *(base+(index<<4)+0xB0);}

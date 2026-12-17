@@ -1,0 +1,2 @@
+typedef struct{u32 a,b;s32 count;} Partition;extern Partition*D_08B23570[];extern char D_0894E154[],D_0894E17C[],D_0894E1B0[];extern void adx_report_error(char*);
+s32 adxf_validate_member_id(u32 id,s32 file){Partition*p;if(id>=256){adx_report_error(D_0894E154);return -3;}p=D_08B23570[id];if(!p){adx_report_error(D_0894E154);return -3;}if(p->count<=0){adx_report_error(D_0894E17C);return -3;}if(file<0||file>=p->count){adx_report_error(D_0894E1B0);return -3;}return 0;}

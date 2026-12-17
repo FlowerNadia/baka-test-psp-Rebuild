@@ -1,0 +1,4 @@
+extern s32 audio_set_channel_data_length(s32,s32);extern s32 audio_set_channel_config(s32,s32);
+extern char D_08951340[],D_08951350[];extern s32 movie_audio_timestamp_step;
+extern s32 sceKernelCreateSema(char*,s32,s32,s32,void*);extern s32 sceKernelCreateEventFlag(char*,s32,s32,void*);
+s32 movie_audio_init(s32*p,s32 a,s32 b,s32 c){s32 result=0;p[5]=0;p[7]=0;p[0]=c;if(audio_set_channel_data_length(c,128)!=0)result=-1;else if(audio_set_channel_config(p[0],0)!=0)result=-2;else{p[1]=sceKernelCreateSema(D_08951340,0,1,1,0);p[2]=sceKernelCreateEventFlag(D_08951350,0,0,0);p[13]=a;p[12]=b;movie_audio_timestamp_step=0x1053;}return result;}

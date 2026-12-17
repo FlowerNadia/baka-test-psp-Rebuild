@@ -1,0 +1,2 @@
+extern s32 board_thread_slot_index(s32); extern s32 sceKernelGetThreadExitStatus(s32); extern s32 board_thread_manager;
+s32 board_thread_is_finished(s32 a){s32 i=board_thread_slot_index(a&255); switch(sceKernelGetThreadExitStatus(*(s32*)((u8*)&board_thread_manager+i*4+4))){default:return 1;case (s32)0x800201A4:return 0;}}

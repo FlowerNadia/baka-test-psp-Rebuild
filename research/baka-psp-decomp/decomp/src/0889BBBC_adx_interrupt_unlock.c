@@ -1,0 +1,2 @@
+extern s32 adx_interrupt_lock_depth,adx_saved_interrupt_state;extern void sceKernelCpuResumeIntr(s32);
+void adx_interrupt_unlock(void){if(--adx_interrupt_lock_depth==0)sceKernelCpuResumeIntr(adx_saved_interrupt_state);if(adx_interrupt_lock_depth<0)adx_interrupt_lock_depth=0;}

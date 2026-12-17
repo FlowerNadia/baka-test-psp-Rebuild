@@ -1,0 +1,3 @@
+typedef struct Slots5 {u8 pad[0x24];s32 *a,*b;u8 gap[0xc];s32 na,nb;}Slots5;
+extern s32 gmo_texture_retain_or_clone(s32,s32);extern void gmo_texture_release(s32);
+s32 gmo_replace_texture(Slots5*p,s32 idx,s32 a,s32 b){s32 input=a;s32 i=idx&0xfff;a=0;if(!p)goto done;if(i>=p->na)goto done;{s32 old=p->a[i];s32 v=gmo_texture_retain_or_clone(input,b);gmo_texture_release(old);p->a[i]=v;a=v;}done:return a;}

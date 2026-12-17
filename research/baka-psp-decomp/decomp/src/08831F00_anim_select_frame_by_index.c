@@ -1,0 +1,5 @@
+typedef struct {u16 v,pad;} Item;typedef struct {u8 a,index;s8 value;} Selection;
+void anim_select_frame_by_index(Item*p,Selection*q){q->value=p[q->index].v;}
+s32 approach_float_eighth(f32*p,f32 target,f32 step){f32 old=*p;f32 delta=(target-old)*0.125f;if((!(step<=0.0f)&&delta<step)||((step<0.0f)&&!(delta<=step)))delta=step;*p=old+delta;if((!(step<=0.0f)&&!(*p<target))||((step<0.0f)&&*p<=target)){*p=target;return 1;}return 0;}
+s32 approach_s16_shifted(s16 target,s16*p,s8 step,s32 shift){s32 n=shift&255; s16 old=*p; s32 diff;if(n==0 || (diff=target-old,n>=8)){n=3;diff=target-old;}s16 delta=diff>>n;if((step>0&&delta<step)||(step<0&&step<delta))delta=step;*p=old+delta;if((step>0&&*p>=target)||(step<0&&target>=*p)){*p=target;return 1;}return 0;}
+s32 palette_step_channel(s16 value,s16 target,s32 amount){s16 v=value;s32 step=amount&255;if(target<v){v-=step;if(v<target){v=target;}return v&255;}if(v<target){v+=step;if(target<v)v=target;}return v&255;}

@@ -1,0 +1,1 @@
+extern s32 (*D_08AEA590)();s32 gmo_call_aux_query(void){s32 r=0;if(__builtin_expect(D_08AEA590!=0,1))r=D_08AEA590();return r;}

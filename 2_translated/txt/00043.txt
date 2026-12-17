@@ -1,30 +1,30 @@
 [0000]
 Yuuji Sakamoto
 **********
-Eh!?
-All three of us actually lost!?
+What?
+The three of us lost!?
 
 --------------------
 [0001]
 Hideyoshi Kinoshita
 **********
-We really underestimated Muttsurini.
-He actually had such strength......!
+We really underestimated Kouta.
+Such strength...!
 
 --------------------
 [0002]
 Shouko Kirishima
 **********
-I'm sorry, Yuuji......
+I'm sorry, Yuuji.
 I couldn't help you.
 
 --------------------
 [0003]
 Yuuji Sakamoto
 **********
-Nevermind. I don't blame you.......
-It's my shotcalling that went wrong.
-Shouko, sorry for troubling you.
+Nevermind.
+It's not your fault, it's mine.
+Shouko, I'm sorry.
 
 --------------------
 [0004]
@@ -36,23 +36,23 @@ If so, you have to make it right.
 [0005]
 Yuuji Sakamoto
 **********
-Do well? Do what?
---He, hey!
-Where are you bringing me to!?
+Make what right?
+H-hey!
+Where are you taking me!?
 
 --------------------
 [0006]
 Shouko Kirishima
 **********
-......To somewhere without people.
-Yuuji has to be responsible,
-Let's go do it.
+Somewhere we can be alone.
+You have to take responsibility.
+Let's go.
 
 --------------------
 [0007]
 Kouta Tsuchiya
 **********
-...Let me get photographic evidence.
+Let me grab my camera.
 
 --------------------
 [0008]
@@ -72,7 +72,7 @@ Don't use the stun gun- ahhhhhhhh!!
 [0010]
 Shouko Kirishima
 **********
-......I'll be leaving with Yuuji.
+Yuuji and I are leaving.
 
 --------------------
 [0011]
@@ -85,6 +85,6 @@ I really couldn't do anything...
 [0012]
 Kouta Tsuchiya
 **********
-......win number 1.
+One down.
 
 --------------------

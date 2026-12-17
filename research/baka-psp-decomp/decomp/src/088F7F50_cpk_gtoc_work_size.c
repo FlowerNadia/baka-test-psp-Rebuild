@@ -1,0 +1,1 @@
+extern s64 cpk_get_gtoc_size(void*); void *cpk_gtoc_work_size(void*a){u8 *v=0;if(a)v=(u8*)(u32)cpk_get_gtoc_size(a);v+=0x5e8;return v;}

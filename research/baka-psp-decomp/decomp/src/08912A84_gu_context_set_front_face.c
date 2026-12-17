@@ -1,0 +1,2 @@
+typedef struct {u32 pad[2];u32*cur;} GuList;
+void gu_context_set_front_face(GuList*p,s32 v){u32 c=0x9b000001;u32*q;if(__builtin_expect(v!=0,0)){q=p->cur;c=0x9b000000;goto store;}q=p->cur;store:*q++=c;p->cur=q;}

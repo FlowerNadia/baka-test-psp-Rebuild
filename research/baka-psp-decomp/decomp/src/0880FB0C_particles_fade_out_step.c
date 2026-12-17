@@ -1,0 +1,7 @@
+typedef struct {s32 a;u16 *pc;s32 b;u8 state,d,flag;u8 pad[0x1c1];u8 mode,kind,x,y;s32 index;} Script;
+extern Script dialogue_script_state;extern s32 D_08930A70[4][4];extern struct {u8 pad[0x1822];u16 fade;} D_089693C0;
+extern void particles_setup(s32,s32,s32,s32,s32,s32,s32,s32),render_set_vertex_depth(s32),particles_draw(s32,s32,s32,s32),particles_reset_state(void);extern s32 particles_active(void);
+void script_else(void){u16 *p;u32 id;dialogue_script_state.state=1;dialogue_script_state.flag=0;p=dialogue_script_state.pc+1;id=*p;dialogue_script_state.pc=p;for(;;){p++;dialogue_script_state.pc=p;if(*p==0xffdb){if(p[1]==id)break;}}}
+s32 particles_start_preset(s32 a,s32 b,s32 c,s32 d){s32 *p;a&=255;d&=255;b&=255;c&=255;p=D_08930A70[d];particles_setup(a,b,p[0]&65535,p[1]&65535,p[2]&65535,p[3]&65535,0,1);dialogue_script_state.x=a;dialogue_script_state.y=b;dialogue_script_state.mode=0;dialogue_script_state.kind=c;dialogue_script_state.index=d;return 1;}
+void particles_draw_layer(s32 a,s32 b,s32 c){a&=255;b&=65535;if(b){render_set_vertex_depth(c&65535);particles_draw(dialogue_script_state.mode,dialogue_script_state.kind,a,b);}}
+u8 particles_fade_out_step(s32 a,s32 b){a&=255;b&=255;if((a|b)==0){if(!particles_active())return 0;}if(b==2){s32 v=D_089693C0.fade-16;D_089693C0.fade=v;if((v&65535)<256)return 0;}particles_reset_state();dialogue_script_state.x=0;dialogue_script_state.y=0;return dialogue_script_state.mode=1;}

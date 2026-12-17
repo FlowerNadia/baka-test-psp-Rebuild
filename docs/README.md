@@ -1,8 +1,6 @@
-# Baka to Test to Shoukanjuu Portable
+# Project log
 
-> An attempt to decompile and recompile aseets NPJH-50680 (バカとテストと召喚獣 Portable)
-
-# Blog
+Historical notes from 2022-2023. For the current patch, see [building and editing](build.md) and [0.9pre](0.9pre.md).
 
 ## 2023-02-28
 gil-unx creates program to encode/decode script files.

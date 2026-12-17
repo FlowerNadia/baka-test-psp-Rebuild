@@ -1,0 +1,9 @@
+typedef struct{u8 pad0[8];u32 base,other;u8 data[0x854];u8 mode,state,saved;u8 pad867[9];u8 a,b,c;u8 pad873[2];u8 code;} MenuState6;
+typedef struct{u8 pad[0x10];u8 a,b,pad12,c,pad14,flag;} Config6;
+typedef struct{void(*fn[22])(void);} Callbacks6;
+extern MenuState6 savedata_work;extern Config6 game_runtime_flags;extern Callbacks6 scene_api;
+s32 savedata_delete_utility_tick(void);s32 sprite_dialog_poll(void);void savedata_reset_work(void);void savedata_alloc_buffers(s32);void asset_reset_load_steps(void);void psp_utility_init_header(void*,u32);
+void save_menu_delete_utility_tick(void){if(savedata_delete_utility_tick()==1){savedata_work.code=255;savedata_work.state=1;savedata_work.saved=255;}}
+void save_menu_confirm_load_tick(void){switch(sprite_dialog_poll()){case 1:savedata_work.code=11;savedata_work.state=7;return;case 2:savedata_work.code=255;savedata_work.state=5;return;}}
+void save_menu_confirm_exit_tick(void){switch(sprite_dialog_poll()){case 1:if(game_runtime_flags.flag&&savedata_work.code==22){savedata_work.code=26;savedata_work.state=14;savedata_work.saved=1;return;}savedata_work.code=255;savedata_work.state=18;return;case 2:savedata_work.code=255;savedata_work.state=savedata_work.saved;return;}}
+void save_menu_init(void){scene_api.fn[9]();savedata_reset_work();savedata_alloc_buffers(0);asset_reset_load_steps();savedata_work.mode=((s32(*)(void))scene_api.fn[18])()==5;savedata_work.a=game_runtime_flags.c;savedata_work.b=game_runtime_flags.a;savedata_work.c=game_runtime_flags.b;savedata_work.other=savedata_work.base+0x74800;psp_utility_init_header(savedata_work.data,0x600);}

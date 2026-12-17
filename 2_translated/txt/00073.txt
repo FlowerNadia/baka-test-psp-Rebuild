@@ -1,70 +1,67 @@
 [0000]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
-Ugh...School is almost done for today.
-Just a little more before it ends......
-Other than that...uhh...my body hurts...
+Ugh............The school day is almost over.
+Just a little more before I can sleep............
+.......uhh......my aching body......
 
 --------------------
 [0001]
 Mizuki Himeji
 **********
-Is it the side effect of the ring you got
-as prize?
-Akihisa-kun, are you fine?
+Does it hurt because of your ring?
+Akihisa, are you alright?
 
 --------------------
 [0002]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
-Not really......I don't remember doing
-anything yet my whole body hurts......
-My consciousness feels blurred......
+Not really......I don't remember doing anything but my body is killing me......
+My mind is a bit of a blur......
 
 --------------------
 [0003]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
-If it's as usual, I should feel hungry 
-after school, but I don't have any 
-appetite at all......
+Not to mention, usually I'm hungry after school,
+But right now I couldn't eat a thing......
 
 --------------------
 [0004]
 Mizuki Himeji
 **********
 That can't do!
-I'll have to use the new cooking utensils
+I'll have to use my new cooking utensils
 And make something for you.
 
 --------------------
 [0005]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
 No, no need!
-My life is at risk if so--No.
-It'd trouble Himeji-san!
+It would kill me so--No.
+I'd hate to trouble you, Himeji!
 
 --------------------
 [0006]
 Mizuki Himeji
 **********
-That's not true!
-If, if Akihisa allows, 
-That, this......I'll feed you......
+It's no trouble!
+If, if you let me...
+......I'll feed you......
 
 --------------------
 [0007]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
-Ehhhhh!? That makes me glad!
+Ehhhhh!? That sounds good to me!
 
 --------------------
 [0008]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
-(But, my life will be......at risk!
-But, I do want her to feed me!
+(But, I might not survive it..
+But, being fed by Himeji? I can't miss this
 What should I do......)
 
 --------------------
@@ -77,14 +74,14 @@ Shouko Kirishima
 [0010]
 Yuuji Sakamoto
 **********
-I don't want, I'am full.
+I don't want, and I'm not even hungry.
 
 --------------------
 [0011]
 Shouko Kirishima
 **********
 ......Liar.
-There must be space left for sure.
+There must be some space left, for sure.
 
 --------------------
 [0012]
@@ -104,144 +101,140 @@ Huh!? Grabbing my stomach......!?
 Shouko Kirishima
 **********
 ......Vomit.
-All the extra stuffs.
+Everything you have in you.
 Then I can feed you.
 
 --------------------
 [0015]
 Yuuji Sakamoto
 **********
-Ugh......Who'll vomit......!
-If I vomit, I'd also vomit the marriage
-application that I ate just now.
+Ugh......I'm not gonna......!
+If I vomit,
+I'd vomit the marriage application I just ate.
 
 --------------------
 [0016]
 Shouko Kirishima
 **********
-......I see that it'll kill two birds
-with one stone.
+......I see, It's like killing two birds with one stone.
 
 --------------------
 [0017]
 Yuuji Sakamoto
 **********
-Ughhh!? But, I definitely can't do that!
-If I vomit now, all my efforts to destroy
-it will be wasted!
+Ughhh!?
+But, I definitely can't do that!
+If I vomit now, all my efforts to destroy it will be wasted!
 
 --------------------
 [0018]
 Hideyoshi Kinoshita
 **********
-Being reluctant won't work. 
-I want to help, but after having my
-joints locked, my legs and arms hurt badly
+Yuuji, I don't think you can stop it.
+Although I want to help, uhh......
+After having my joints locked by sis, my legs and arms hurt too badly......
 
 --------------------
 [0019]
 Yuuko Kinoshita
 **********
 Serves you right.
-......Even though, ufufu,
-It's good that I've hurt your arms.
+Dressing like me...,
+Your arms and legs are the least that should hurt.
 
 --------------------
 [0020]
 Hideyoshi Kinoshita
 **********
-That book that was given as prize.
-The title is--
+But that book you got...
+Wasn't the title--
 
 --------------------
 [0021]
 Yuuko Kinoshita
 **********
-Hideyoshi, if you keep talking you'll 
-wish you could feel your arms hurt.
+Hideyoshi, if you keep talking you'll wish you could feel your arms.
 
 --------------------
 [0022]
 Hideyoshi Kinoshita
 **********
-Tha, that's troublesome!
-Uhh......today I'm just a punching bag,
-aren't I......
+Tha, that's not good!
+Uhh......today I'm just a punching bag, aren't I......
 
 --------------------
 [0023]
 Minami Shimada
 **********
-That's true......
-Even though I got the VIP tickets,
-This person......Wait! Go away!
+Seems like it......
+Even though I got the Kisaragi Grand Park VIP tickets,
+Miharu......Wait! Go away!
 
 --------------------
 [0024]
 Miharu Shimizu
 **********
-Don't Miharu and Onee-Sama love each
-other?
-We can't be separated!
+I don't want to!
+Don't you love me Honey-Bunch?
+We shouldn't be separated!
 
 --------------------
 [0025]
 Minami Shimada
 **********
-The person I want to be with...
-Isn't you!
+No, I love....
+well, it isn't you!
 
 --------------------
 [0026]
 Miharu Shimizu
 **********
-Well......I see you're shy being in front
-of everyone and so. But, this personality
-Is what Miharu likes the most!
+Well......I see you're just not ready to admit it infront of everyone.
+But, your firey personality..
+It's what I love about you most of all!
 
 --------------------
 [0027]
 Minami Shimada
 **********
-Ah, darn! How did it turn out this way!?
-I'd have to find a way to make Miharu 
-leave.
+Ah, darn! Why does it always turn out like this!?
+I've got to find a way to get rid of her......
 
 --------------------
 [0028]
 Minami Shimada
 **********
-Right! Everyone, can we battle once more?
-What I want as prize is a restraining
-order on Miharu!
+Got it! Everyone, can we battle once more?
+I want a new prize of a restraining order
+on Miharu!
 
 --------------------
 [0029]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
-Agreed! I want some other prize as well,
-I want the ring with no defects next.
+Agreed! I want another prize,
+Like a ring with no defects.
 
 --------------------
 [0030]
 Shouko Kirishima
 **********
 ......Me too.
-I want a study room just for Yuuji and I.
+I want a private study room just for Yuuji and I.
 
 --------------------
 [0031]
 Yuuji Sakamoto
 **********
-I reject! I will stop you for sure!
+I reject! I'm not gonna let that happen!
 
 --------------------
 [0032]
 Miharu Shimizu
 **********
-Miharu as well!
-Onee-Sama, please don't be so headstrong!
-Miharu will be sad!
+I second the rejection!
+Honey-Bunch, please don't be so mean!
+You'll hurt my feelings!
 
 --------------------
 [0033]
@@ -253,15 +246,15 @@ What......should I do?
 [0034]
 Yuuko Kinoshita
 **********
-Why not join in as well?
+Why don't you join in?
 This time I'll decide the prize for you.
 
 --------------------
 [0035]
 Hideyoshi Kinoshita
 **********
-What do you mean?
-Sis actually want--
+You mean....
+you actually want--
 
 --------------------
 [0036]
@@ -275,21 +268,20 @@ Hideyoshi, help me. Or else--
 Hideyoshi Kinoshita
 **********
 I, I understand!
-I understand so please let go of my 
-wrist!
+I understand, so please let go of my wrist!
 
 --------------------
 [0038]
 Kouta Tsuchiya
 **********
 ............I'll join as well.
-I want a good prize too.
+I want a good prize next.
 
 --------------------
 [0039]
 Mizuki Himeji
 **********
-Huh? Is everyone joining?
+Huh? Is everyone battling?
 ......Isn't there too many of us?
 
 --------------------
@@ -309,23 +301,22 @@ We can only do 1 battle at most.
 [0042]
 Yuuji Sakamoto
 **********
-Then, just stop here.
-Just let it end this way.
+Then, we stop here.
+This is just how it's gonna end.
 
 --------------------
 [0043]
 Shouko Kirishima
 **********
 ......No.
-I definitely must have a battle. 
-And then win.
+I definitely need to win another battle.
 
 --------------------
 [0044]
 Yuuko Kinoshita
 **********
-I'll say it beforehand, I must join.
-And I won't be holding back.
+I'll say it again, I need those prizes.
+I won't be holding back.
 
 --------------------
 [0045]
@@ -338,28 +329,28 @@ Me too.
 Kouta Tsuchiya
 **********
 ..........Me too.
-For the future of my company.
+For the future of my photos.
 
 --------------------
 [0047]
 Yuuji Sakamoto
 **********
 If so then count me in!
-How can I let Shouko win!
+I can't let Shouko win it!
 
 --------------------
 [0048]
 Miharu Shimizu
 **********
-Miharu too! Not allowing me to get close
-to Onee-Sama...
+Me too!
+Not letting get close to my love-dove......
 I definitely won't allow it!
 
 --------------------
 [0049]
 Mizuki Himeji
 **********
-There's too many of us.
+Now there is definitely too many...
 ......What should we do?
 
 --------------------
@@ -372,10 +363,10 @@ We don't have enough time to do that......
 
 --------------------
 [0051]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
 Even so, why not just have everyone play?
-Everyone just join this 1 battle.
+Everyone just join 1 battle.
 
 --------------------
 [0052]
@@ -385,11 +376,11 @@ What do you mean?
 
 --------------------
 [0053]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
-An All-Out battle with everyone, thus
-Making it harder than 3 normal battles.
-We can negotiate that with the principal.
+Even it's just once, but there's so many participants who want to win
+Making it alot harder than 3 normal battles.
+We can probably negotiate with the principal.
 
 --------------------
 [0054]
@@ -399,19 +390,19 @@ But, are you sure it'll work?
 
 --------------------
 [0055]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
 I'm not sure......But,
-If it works for 4 people, 
-Won't it be fine if it's just a few more?
+If it works for 4 people,
+it should work for more, right?
 
 --------------------
 [0056]
 Yuuko Kinoshita
 **********
-I don't trust your logic, but we don't 
-have any other options. So, the winner of
-this battle gets the prize. Is that fine?
+I don't trust your logic, but we don't have any other options.
+So, the winner of this battle royale gets the prize.
+Is that fine?
 
 --------------------
 [0057]
@@ -433,23 +424,23 @@ Kouta Tsuchiya
 
 --------------------
 [0060]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
-Great, then let's begin!
+Good, then let's do it!
 
 --------------------
 [0061]
 Minami Shimada
 **********
-What is this!? What is happening!?
+What is this!? What's happening!?
 
 --------------------
 [0062]
 Yuuji Sakamoto
 **********
-Looks like a system error. 
-In conclusion,it's not possible to have
-more than 4 people to battle.
+Looks like a system error.
+I guess it wasn't possible.
+The system just couldn't handle everyone at once.
 
 --------------------
 [0063]
@@ -462,7 +453,7 @@ My avatar summoned itself......
 [0064]
 Miharu Shimizu
 **********
-How can it be! Miharu didn't summon!
+Mine did too, how'd it do that!
 
 --------------------
 [0065]
@@ -472,19 +463,17 @@ Me too......what in the world happened?
 
 --------------------
 [0066]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
-Look! The avatars are starting to fool 
-around! They're rampaging around the
-school grounds!
+Look! The avatars are going rogue!
+They're rampaging around the school grounds!
 
 --------------------
 [0067]
 Kouta Tsuchiya
 **********
 ......That's really weird.
-Avatars shouldn't have an physical
-capabilities.
+Regular avatars shouldn't affect physical things...
 
 --------------------
 [0068]
@@ -497,30 +486,29 @@ I can't......I can't control my avatar!
 Mizuki Himeji
 **********
 Kyaaaaa!?
-The avatar got here......Stop!
+The avatar is getting too close!
 Please don't pull my skirt!
 
 --------------------
 [0070]
 Minami Shimada
 **********
-Mizuki, I'll come help you now!
-......Eh, I can't! I can't touch the
-avatar!
+Mizuki, I'll help you!
+......Eh, I can't! I can't touch the avatar!
 
 --------------------
 [0071]
 Yuuji Sakamoto
 **********
-We can't seem to intervene.
-What kind of mechanism is this?
+They can touch us, but we can't touch them.
+What kind of error is this?
 
 --------------------
 [0072]
 Yuuko Kinoshita
 **********
-Please don't be so calm!
-The avatar got on my leh--Ahhh!
+Don't be so nonchalant about this!
+The avatar, it's got my leg--Ahhh!
 It got into my skirt!!
 
 --------------------
@@ -533,8 +521,8 @@ Kouta Tsuchiya
 [0074]
 Hideyoshi Kinoshita
 **********
-Muttsurini!
-This is not the time for such things!
+Kouta!
+Now's not the time for that!
 
 --------------------
 [0075]
@@ -544,50 +532,49 @@ This is really bad......
 
 --------------------
 [0076]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
 Yuuji, what should we do!?
-Although I want to look for awhile more,
-But we need to think of something fast!
+Although I wouldn't mind watching a little more,
+But we need to stop this soon!
 
 --------------------
 [0077]
 Yuuji Sakamoto
 **********
-...Right! Akihisa, where's your avatar?
-Can you control it?
+......Right! Akihisa, where's your avatar?
+Can you control it fine?
 
 --------------------
 [0078]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
-Eh? Huh......it looks fine.
-It can move how I want it to.
+Eh? Huh......seems normal...
+I can control it too.
 
 --------------------
 [0079]
 Yuuji Sakamoto
 **********
-I see, your avatar belongs to a
-probationary student, That's why 
-it's different from everyone's.
+I see, since you're a probationary student,
+It's not effected by the error...
 
 --------------------
 [0080]
 Hideyoshi Kinoshita
 **********
-Which also means, we can only rely on
-Akihisa's avatar.
+It's up to you, Akihisa!
+Use your avatar.
 
 --------------------
 [0081]
 Kaoru Toudou
 **********
-Then hurry up and take action.
+Hurry up and take action.
 
 --------------------
 [0082]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
 Principal!?
 
@@ -595,12 +582,12 @@ Principal!?
 [0083]
 Kaoru Toudou
 **********
-You create the problem, you fix it.
-This is the way. Is it not?
+You lot made this mess, so fix it.
+You're gonna stop it, aren't you?
 
 --------------------
 [0084]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
 Even though it's my mistake,
 This isn't my responsibility......
@@ -609,24 +596,24 @@ This isn't my responsibility......
 [0085]
 Yuuji Sakamoto
 **********
-The one who proposed for everyone to
-participate, is no doubt Akihisa.
+The idea of all of us fighting at once,
+Weren't you the one who talked everyone into it?
 
 --------------------
 [0086]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
-How is it so! Didn't everyone agree to it?
-Also to rely on my avatar,
-The difference in strength is too much!
+But, you guys didn't have to agree!
+Having to rely on my avatar...
+It's not gonna be strong enough!
 
 --------------------
 [0087]
 Kaoru Toudou
 **********
-The only person who can control his avatar
-is you, that's why we all can only
-rely on you.
+You're the only one with the means to do it.
+So it's your responsibility to do something.
+We're relying on you.
 
 --------------------
 [0088]
@@ -638,41 +625,39 @@ I'll give you something you like.
 
 --------------------
 [0089]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
-Really!? If you say so......
-Everyone, If you're here believing in me,
-I think I can do it
+Really!?
+If you say so......
+Everyone, If you're here believing in me, I think I can do it
 
 --------------------
 [0090]
 Yuuji Sakamoto
 **********
-......Nevermind.
+......Yeah, no.
 Listen, Akihisa, while we escape,
-You be the bait. And at that moment--
+You just distract them til we get out of here.
 
 --------------------
 [0091]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
-At this moment?
+Some friends you are!
 
 --------------------
 [0092]
 Yuuji Sakamoto
 **********
-Use your avatar and take down the 
-opponent. How is it, isn't it killing
-two birds with one stone?
+When we're gone, take them down.
+We're just getting away from the battlefield.
 
 --------------------
 [0093]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
-Yuuji, this isn't killing two birds with
-one stone, It's me doing two different
-things simultaneously......
+Yuuji, it's easier said than done.
+How am I supposed to distract them, take them down, and survive?
 
 --------------------
 [0094]
@@ -686,26 +671,26 @@ It's all you, man.
 [0095]
 Kouta Tsuchiya
 **********
-......Everyone, flee as fast as possible.
+.....Fine, everyone, leave as fast as you can!
 
 --------------------
 [0096]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
-Eh!? Wait, everyone!?
+Eh!? Wait, you left already?!
 
 --------------------
 [0097]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
-Just wait! Don't go!
+Wait, don't go!
 It's too much to rely on me alone!
 
 --------------------
 [0098]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
-I'm begging all of you to come back!
+I'm begging, all of you, come back!
 If not ahhhhhhhhhhhhhh!!
 
 --------------------

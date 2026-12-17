@@ -1,0 +1,1 @@
+void gmo_bone_set_pivot(s32*p,s32*q){if(p){s32 flags,next;p[28]=*(volatile s32*)&q[0];flags=*(volatile s32*)&p[6]|0x80;next=q[1];*(volatile s32*)&p[6]=flags;p[29]=next;p[30]=q[2];p[31]=q[3];}}

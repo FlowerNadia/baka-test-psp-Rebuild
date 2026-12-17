@@ -10,15 +10,14 @@ Yuuko Kinoshita
 **********
 W-what?
 I, a class A student, lost to
-a class F student...!
+A class F student...!
 
 --------------------
 [0002]
 Hideyoshi Kinoshita
 **********
-Uh, I didn't think that even sis would 
-lose...... Muttsurini actually had such
-strength when he gets serious.
+I didn't think sis would lose...
+Kouta is very strong when he gets serious.
 
 --------------------
 [0003]
@@ -32,14 +31,14 @@ I'll prove it if we battle again!
 Hideyoshi Kinoshita
 **********
 Sis, calm down!
-Battles that can be won will be lost if
-you're this agitated.
+You'll lose even an easy battle
+If you're this upset.
 
 --------------------
 [0005]
 Yuuko Kinoshita
 **********
-Can't you see? I am calm!
+I am calm!
 
 --------------------
 [0006]
@@ -47,15 +46,15 @@ Hideyoshi Kinoshita
 **********
 You're obviously angry.
 Even if you take it out on me,
-You still can't change the results.
+It won't change anything.
 
 --------------------
 [0007]
 Yuuko Kinoshita
 **********
-Hideyoshi, who do you think you are
-You dare talk to me like that!
-I'm the elder sister, don't you know?
+Hideyoshi, who do you think you are?
+How dare you talk to me,
+Your elder sister, that way?
 
 --------------------
 [0008]
@@ -68,15 +67,14 @@ Just calm down...
 [0009]
 Yuuko Kinoshita
 **********
-I, I know......
+I-I will...
 
 --------------------
 [0010]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
-But, from an observer's point of view,
-It's really difficult to discern who's
-the sister or the brother.
+From here, it's hard to tell
+which one of you is the sister and brother.
 
 --------------------
 [0011]
@@ -87,17 +85,16 @@ What are you saying!?
 
 --------------------
 [0012]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
-Just think, regardless of which part we
-talk about, Hideyoshi is the one that
-looks more feminine--
+Well, I mean, Hideyoshi
+is the one that seems more feminine...
 
 --------------------
 [0013]
 Hideyoshi Kinoshita
 **********
-Siiis! Don't listen to him!
+Sis! Don't listen to him!
 It doesn't matter how we look,
 I'm a guy, and you're a girl!
 
@@ -117,7 +114,7 @@ Huh? What are you talking about?
 [0016]
 Yuuko Kinoshita
 **********
-Hideyoshi...come over here for a sec...
+Hideyoshi...come over here...
 
 --------------------
 [0017]
@@ -131,14 +128,14 @@ Akihisa, you go over there!
 [0018]
 Yuuko Kinoshita
 **********
-Yoshii, this is a Kinoshita family's
-problem, Please don't obstruct me, okay?
+Yoshii, this is our family problem.
+Please don't get in my way.
 
 --------------------
 [0019]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
-O-okay......
+O-okay.
 
 --------------------
 [0020]
@@ -152,7 +149,7 @@ Please let me go!
 [0021]
 Kouta Tsuchiya
 **********
-...The nuisances disappeared.
-I'll go claim my prize now.
+Finally, those nuisances left.
+Now to claim my prize.
 
 --------------------

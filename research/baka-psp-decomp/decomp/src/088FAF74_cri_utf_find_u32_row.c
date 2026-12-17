@@ -1,0 +1,4 @@
+typedef struct {s32 kind;s32 unk4;u8 unk8,enabled;u16 offset;u8 pad[28];} FieldAF;
+typedef struct {u8 pad[36];u8 *data;u8 pad28[6];u16 stride;u32 count;FieldAF*fields;} TableAF;
+extern void cri_utf_decode_value(void*,void*,s32,void*);
+u32 cri_utf_find_u32_row(TableAF*t,s32 field,s32 key){u32 result=-1U;u16 stride=t->stride;FieldAF*f=t->fields+field;u8*p;field=(s32)t->data;u32 i;u16 offset=f->offset; s32 out[8];if(f->enabled){if(f->kind==4){i=0;if(t->count){p=(u8*)field+offset;do{cri_utf_decode_value(t,p,f->kind,out);p+=stride;if(key==out[2]){result=i;break;}i++;}while(i<t->count);}}}return result;}

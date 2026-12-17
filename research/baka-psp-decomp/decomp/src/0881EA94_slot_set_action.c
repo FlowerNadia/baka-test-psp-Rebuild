@@ -1,0 +1,3 @@
+typedef struct {u32 lo,hi;} Pair;typedef struct {u8 p0[0x26];u16 code;u8 p1[7];u8 id;u8 p2[0x22];u8 slot[2];u8 p3[6];u8 action,active;u16 mask,ref;u64 times[4];} Rec;
+extern struct{Rec rec[7];u8 pad[0x4c];u8 enabled;}D_0896AC30;
+extern u64 D_08935160;extern void slot_action_stop_se(u8);void slot_set_action(u32 arg0,u8 action){Rec*p=(Rec*)(((arg0 & 255)<<7)+(u32)&D_0896AC30);arg0=255;if(p->active==1){Rec *volatile saved;volatile u8 savedAction=action;u8 old=p->action;saved=p;slot_action_stop_se(old);p=saved;arg0=255;action=savedAction;}if(action>=9){p->action=arg0;p->mask=0;p->ref=65535;}else{p->action=action;p->mask=arg0;p->ref=p->code;}if(p->ref==65535){p->action=arg0;p->mask=0;}p->times[3]=D_08935160;p->active=0;}

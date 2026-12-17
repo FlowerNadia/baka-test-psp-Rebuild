@@ -1,0 +1,4 @@
+typedef struct {u16 frame;s16 delay;} Frame;
+typedef struct {u8 state,index,frame,pad;s16 delay;} Anim;
+extern s32 (*game_runtime_api[])(void);
+s32 anim_script_step(Frame *frames,Anim *a){s32 result=0;s16 old;s32 raw;Frame *p;u16 value;if(a->state!=255){old=a->delay;if(old>=0)goto update;goto negative;}else return 1;update:{raw=old-game_runtime_api[11]()-1;a->delay=raw;if((s16)raw<0){p=frames+a->index;value=p->frame;if(value!=254){if(value==255){result=1;a->index=p->delay;p=frames+p->delay;value=p->frame;}a->frame=value;a->delay=p->delay;a->index++;}else{a->index=254;a->delay=-1;return 1;}}}goto done;negative:result=1;done:return result;}

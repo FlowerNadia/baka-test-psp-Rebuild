@@ -1,0 +1,4 @@
+typedef struct{ s32 state;void*handle;u8 pad[0x134];s32 mode;void*buffer;u8 gap[0x14];s32 size;} Obj;
+extern s32 cri_loader_destroy(void*),cri_loader_cancel(void*),cri_loader_set_auto_close(void*,s32);
+extern s32 cri_loader_load_with_handle(void*,void*,s32,s64,s64,s32,s64);
+void cpk_mount_close_loader(Obj*p,s32 a){if(p->handle){if(p->mode==1)cri_loader_set_auto_close(p->handle,0);else cri_loader_set_auto_close(p->handle,1);if(a&&p->buffer&&p->mode!=1){cri_loader_load_with_handle(p->handle,p->buffer,p->size,0,0,0,0);p->state=19;}else{cri_loader_cancel(p->handle);cri_loader_destroy(p->handle);p->handle=0;if(p->buffer){if(p->mode!=1)p->buffer=0;}}}}

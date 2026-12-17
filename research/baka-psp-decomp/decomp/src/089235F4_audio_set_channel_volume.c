@@ -1,0 +1,1 @@
+extern s32 audio_output_channel_ids[]; extern s32 sceAudioChangeChannelVolume(s32,u32,u32); s32 audio_set_channel_volume(u32 ch,u32 l,u32 r){if(ch>=4)return 0x80440010;if(l>0x8000)return 0x8044000A;if(r>0x8000)return 0x8044000A;return sceAudioChangeChannelVolume(audio_output_channel_ids[ch],l,r);}

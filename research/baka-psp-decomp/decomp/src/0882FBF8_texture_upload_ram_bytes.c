@@ -1,0 +1,2 @@
+extern void* texture_ram_address(s32);extern void libc_copy_bytes(void*,const void*,s32),sceKernelDcacheWritebackRange(void*,s32);
+void* texture_upload_ram_bytes(s32 a,s32 b,void*c){void*p=texture_ram_address(a);if(p!=c){libc_copy_bytes(p,c,b);sceKernelDcacheWritebackRange(p,b);}return p;}

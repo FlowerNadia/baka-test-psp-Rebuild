@@ -1,0 +1,2 @@
+extern u8 *au_parse_header(u8*,s32,s32*,s32*,s32*,s32*,s32);
+s32 au_read_stream_info(u8 *data,s32 size,s16 *used,s8 *format,s8 *channels,s8 *stride,s8 *bits,s32 *rate,s32 *extra,s32 *valid,s32 mode){s32 a=0,b=0,c=0,d=0;u8 *end;s32 consumed;if(size<8){*used=0;return -1;}end=au_parse_header(data,size,&a,&b,&c,&d,mode);consumed=end-data;if(!end)return -1;*used=consumed;if((s16)consumed<=0)return -1;*rate=a;*bits=b;*channels=c;*extra=d;*format=-1;*stride=(*bits * *channels)/8;*valid=1;return 0;}

@@ -1,0 +1,1 @@
+extern void adxstmf_enter_noop(void);extern s32 adxstmf_leave_noop(void);s32 adxstmf_get_refill_limits(s32*p,s32*a,s32*b){adxstmf_enter_noop();*a=p[8];*b=p[7];adxstmf_leave_noop();return 1;}

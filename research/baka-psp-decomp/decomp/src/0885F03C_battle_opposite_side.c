@@ -1,0 +1,1 @@
+u8 battle_opposite_side(u8 a){switch(a){case 1:return 0;default:return 1;}}

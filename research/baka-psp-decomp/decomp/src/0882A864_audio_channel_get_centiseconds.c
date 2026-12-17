@@ -1,0 +1,2 @@
+extern u8 audio_manager[];s32 acs_api_sound_get_active_adxt(s32);s32 adxt_get_centiseconds(s32);
+void audio_channel_get_centiseconds(u8 a,s32 *b){s32 r=0;volatile s32 *p;if(a<12){p=(s32*)((u32)audio_manager+((a<<6)+(a<<2)));r=adxt_get_centiseconds(acs_api_sound_get_active_adxt(*p));}*b=r;}

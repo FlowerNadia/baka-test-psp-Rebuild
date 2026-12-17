@@ -1,0 +1,5 @@
+extern void confirm_dialog_draw_answers(s32,s32,s32),sprite_dialog_draw_800_lines(s32,s32,s32),sprite_dialog_draw_piece(s32,s16*,s32,s32);
+void sprite_dialog_draw_800_with_piece_30(s32 a){s16 x=0x88; s32 y=0x90;confirm_dialog_draw_answers(0xa6,0xaa,a);sprite_dialog_draw_800_lines(0x6e,0x6a,a);sprite_dialog_draw_piece(0x1e,&x,y,a);}
+void sprite_dialog_draw_800_with_extra_line(s32 a){s16 x=0x78;s32 y=0x90;confirm_dialog_draw_answers(0xa6,0xaa,a);sprite_dialog_draw_800_lines(0x6e,0x6a,a);sprite_dialog_draw_piece(0x2f,&x,y,a);sprite_dialog_draw_piece(0x30,&x,y,a);sprite_dialog_draw_piece(0x31,&x,y,a);sprite_dialog_draw_piece(0x16,&x,y,a);}
+void sprite_dialog_draw_answers_and_pieces_50_52(s32 a){s16 x=0x8c;s32 y=0x75;confirm_dialog_draw_answers(0xa6,0x9f,a);sprite_dialog_draw_piece(0x32,&x,y,a);x=0x8c;y=0x85;sprite_dialog_draw_piece(0x34,&x,y,a);}
+void sprite_dialog_draw_answers_and_pieces_55_to_58(s32 a){s16 x=0x89;s32 y=0x75;confirm_dialog_draw_answers(0xa6,0x9f,a);sprite_dialog_draw_piece(0x37,&x,y,a);sprite_dialog_draw_piece(0x38,&x,y,a);x=0x89;y=0x85;sprite_dialog_draw_piece(0x39,&x,y,a);sprite_dialog_draw_piece(0x3a,&x,y,a);}

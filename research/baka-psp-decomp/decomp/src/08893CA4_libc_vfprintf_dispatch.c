@@ -1,0 +1,2 @@
+extern s32 libc_vfprintf_reentrant(s32,void*,const char*,void*),libc_vfiprintf_reentrant(s32,void*,const char*,void*);
+s32 libc_vfprintf_dispatch(void*ctx,const char*fmt,void*args){const char*p=fmt;s32 ch=*p;while(ch){if(ch=='%'&&p[1]){p++;while(*p<'A'&&p[1])p++;switch(*p){case 'E':case 'G':case 'L':case 'e':case 'f':case 'g':return libc_vfprintf_reentrant(*(s32*)((u8*)ctx+0x54),ctx,fmt,args);}}p++;ch=*p;}return libc_vfiprintf_reentrant(*(s32*)((u8*)ctx+0x54),ctx,fmt,args);}

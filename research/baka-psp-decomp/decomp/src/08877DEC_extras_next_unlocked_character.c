@@ -1,0 +1,4 @@
+extern void blc_entry_reset_animation(u8),blc_build_character_frame(u8,u8,s32),sound_play_rotating_effect(s32),extras_step_selection(void*,s32,s32),extras_blc_update_selection(s32,s32),extras_blc_refresh_noop(void);extern s32 character_unlock_requirements_met(u8,void*);
+extern struct{u8 data[1608];}extras_menu_state;extern u8 system_save_live[];
+typedef struct{u8 pad[0x26];u8 a,b;}State;
+s32 extras_next_unlocked_character(void){State*p=(State*)((u8*)&extras_menu_state+0x3fc);void*q=&p->a;extras_step_selection(q,9,1);sound_play_rotating_effect(2);extras_blc_update_selection(0,0);extras_blc_refresh_noop();extras_menu_state.data[0x420]=0;blc_entry_reset_animation(p->a);blc_build_character_frame(p->a,p->b,1);extras_menu_state.data[0x612]=0;extras_menu_state.data[0x613]=4;while(!character_unlock_requirements_met(p->a,system_save_live+0x15d8)){extras_step_selection(q,9,1);blc_entry_reset_animation(p->a);blc_build_character_frame(p->a,p->b,1);}return 0;}

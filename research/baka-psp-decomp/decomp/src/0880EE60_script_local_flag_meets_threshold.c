@@ -1,0 +1,2 @@
+extern s32 script_test_local_flag(u16);extern s32 dialogue_script_state;
+s32 script_local_flag_meets_threshold(void){s32 x=(s16)script_test_local_flag(*(u16*)((u8*)*(void**)((u8*)&dialogue_script_state+4)+2));s32 y=(s16)*(u16*)((u8*)*(void**)((u8*)&dialogue_script_state+4)+4);switch(x<y){default:return 0;case 0:return 1;}}

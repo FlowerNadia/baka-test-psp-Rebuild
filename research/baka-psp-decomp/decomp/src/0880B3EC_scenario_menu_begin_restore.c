@@ -1,0 +1,1 @@
+extern s32 scenario_refresh_message_hook_flags(s32);extern s8 screen_effect_get_tile_alpha_byte(void);extern s32 dialogue_script_state;s32 scenario_menu_begin_restore(void){scenario_refresh_message_hook_flags(1);*((s8*)&dialogue_script_state+0x954)=1;*((s8*)&dialogue_script_state+0x956)=screen_effect_get_tile_alpha_byte();*((s8*)&dialogue_script_state+0x958)=0;return 0;}

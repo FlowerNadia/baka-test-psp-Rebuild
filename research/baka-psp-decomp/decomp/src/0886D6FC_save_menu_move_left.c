@@ -1,0 +1,7 @@
+extern void character_frame_states_reset_all(void),sound_play_rotating_effect(s32),save_menu_page_refresh_noop(s32),save_menu_reset_motion(void*,void*,s32);
+typedef struct{u8 pad[0x842];s16 previous;u16 x,y;s8 a,b,c,d;u8 pad2[0x25];s8 selected,page;u8 rest[5];} Menu;
+extern Menu savedata_work;
+s32 save_menu_move_up(void){s8 old=savedata_work.selected;savedata_work.previous=(s8)old;savedata_work.selected=old+(old<5?5:-5);character_frame_states_reset_all();sound_play_rotating_effect(2);return 0;}
+s32 save_menu_move_left(void){s8 old=savedata_work.selected;savedata_work.previous=(s8)old;s32 n=old-1;savedata_work.selected=n;if((s8)n<0)savedata_work.selected=9;character_frame_states_reset_all();sound_play_rotating_effect(2);return 0;}
+s32 save_menu_move_right(void){s8 old=savedata_work.selected;savedata_work.previous=(s8)old;s32 n=old+1;savedata_work.selected=n;if((s8)n>=10)savedata_work.selected=0;character_frame_states_reset_all();sound_play_rotating_effect(2);return 0;}
+s32 save_menu_previous_page(void){s32 v=savedata_work.page-10;s32 next=v<<24;if(v<0)next=(savedata_work.page+90)<<24;savedata_work.page=(s8)(next>>24);savedata_work.a=1;savedata_work.c=1;savedata_work.d=0;savedata_work.b=0;save_menu_reset_motion(&savedata_work.x,&savedata_work.y,-1);save_menu_page_refresh_noop(255);sound_play_rotating_effect(2);return 0;}

@@ -1,0 +1,1 @@
+extern s32 adxt_tick_count;extern void adxt_service_players(void);void adxt_tick_and_service(void){adxt_tick_count++;adxt_service_players();}

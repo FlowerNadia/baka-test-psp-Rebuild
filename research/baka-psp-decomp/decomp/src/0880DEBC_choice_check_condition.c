@@ -1,0 +1,2 @@
+extern s32 script_test_local_flag(u16),script_eval_branch_conditions(u16*,u16*);
+s32 choice_check_condition(u16*a,u16*b){s32 r;switch(a[0]){case 0:*b=1;return 1;case 3:*b=2;if(script_test_local_flag(a[1]))return 2;break;case 4:*b=2;if(!script_test_local_flag(a[1]))return 2;break;case 5:r=script_eval_branch_conditions(a,b);--*b;if(r!=65535)return r;break;}return 0;}

@@ -1,0 +1,2 @@
+typedef struct{u32 a,b,c,d,e;f32 f,g;u32 h,i,j;}Data;typedef struct{u8 state,flag,kind,pad;Data data;}Obj;extern u8 board_cpu_route_plan[];extern void board_cpu_build_route_candidates(void*,u8,u8,Data*,u8),board_cpu_rank_routes(void*),board_cpu_route_worker_exit(void);
+s32 board_cpu_route_worker_main(s32 unused,Obj*p){Data tmp[1]={p->data};Data*d=tmp;board_cpu_build_route_candidates(board_cpu_route_plan,((u8*)d)[5],((u8*)d)[6],d,p->kind);board_cpu_rank_routes(board_cpu_route_plan);board_cpu_route_worker_exit();return 0;}

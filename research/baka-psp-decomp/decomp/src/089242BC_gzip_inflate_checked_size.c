@@ -1,0 +1,3 @@
+extern s32 deflate_inflate_raw(s32,s32,s32,u8**);extern s32 gzip_get_payload(void*);
+s32 gzip_inflate_checked_size(s32 a,s32 b,void*c,s32*d){struct {s32 a,b;} v;u8*p;s32 n,r,k;u8*src,*dst;u32 i;
+n=gzip_get_payload(c);r=0x80000108;if(__builtin_expect(n!=0,1)){r=0x80000004;if(__builtin_expect(((u8*)c)[2]==8,1)){k=deflate_inflate_raw(a,b,n,&p);if(__builtin_expect(k>=0,1)){src=p;dst=(u8*)&v;i=0;do{i++;*dst=*src;src++;dst++;}while(i<8U);r=0x80000108;if(__builtin_expect(k==v.b,1)){if(d){*d=v.a;}r=k;}}else r=k;}}return r;}

@@ -1,0 +1,1 @@
+extern volatile s32 D_08AE7578; void cri_increment_counter_7578(void){D_08AE7578+=1;D_08AE7578;}

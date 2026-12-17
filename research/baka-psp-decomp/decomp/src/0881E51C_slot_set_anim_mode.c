@@ -1,0 +1,4 @@
+typedef struct{u32 a,b;} Pair;extern u64 D_08935160;
+typedef struct{u8 pad[0x34];s32(*cb)(void*,Pair*);} Methods;extern Methods D_0893C00C;extern void*D_08958770[];
+typedef struct{u8 p[9];u8 index;u8 pA[0x48];u8 ids[2];u8 mode;u8 p55[11];Pair vals[4];} Record;extern Record D_0896AC30[];
+void slot_set_anim_mode(u8 a,u8 b){Record*p=&D_0896AC30[a];u8 n=p->index;Pair*q=&p->vals[n];volatile u8*r=&p->ids[n];if(a!=1&&a<7){switch((u32)b){case 0:*r=a;break;case 1:*r=7;break;case 2:*r=8;break;case 3:*r=9;break;case 4:*r=14;break;default:return;}*(u64*)q=D_08935160;p->mode=b;{u32 table=(u32)D_08958770;s32 rc;do{u8 id=*r;s32(*cb)(void*,Pair*)=D_0893C00C.cb;rc=cb(*(void**)(id*4+table),q);}while(rc==0);}}}

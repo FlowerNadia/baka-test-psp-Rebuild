@@ -53,7 +53,7 @@ That's my phrase!
 [0008]
 Kouta Tsuchiya
 **********
-... it'll be wise not to get in 
+... It'll be wise not to get in 
 my way.
 
 --------------------
@@ -74,7 +74,7 @@ as stocks arrive.
 [0011]
 Shouko Kirishima
 **********
-... roger.
+... Roger.
 
 --------------------
 [0012]
@@ -86,7 +86,7 @@ Kouta Tsuchiya
 [0013]
 Yuuko Kinoshita
 **********
-... what if I am not 
+... What if I am not 
 Hideyoshi!?
 
 --------------------
@@ -178,7 +178,7 @@ choice.
 [0027]
 Kouta Tsuchiya
 **********
-... it seems I have to do this.
+... It seems I have to do this.
 
 --------------------
 [0028]
@@ -337,7 +337,7 @@ how vexing.
 [0051]
 Souichi Nishimura
 **********
-Loser to Supplementary class!
+Loser to supplementary class!
 
 --------------------
 [0052]
@@ -428,7 +428,7 @@ please help me!!
 [0065]
 Kouta Tsuchiya
 **********
-... a tie, huh? It's all well as long 
+... A tie, huh? It's all well as long 
 as I don't lose.
 
 --------------------
@@ -449,19 +449,19 @@ liven things up a bit.
 [0068]
 Kouta Tsuchiya
 **********
-... she's finally gone.
+... She's finally gone.
 
 --------------------
 [0069]
 Kouta Tsuchiya
 **********
-... lucky.
+... Lucky.
 
 --------------------
 [0070]
 Kouta Tsuchiya
 **********
-... that's uneccesary.
+... That's uneccesary.
 
 --------------------
 [0071]
@@ -486,20 +486,20 @@ Kouta Tsuchiya
 [0074]
 Kouta Tsuchiya
 **********
-... what a blunder. Things are looking good
+... What a blunder. Things are looking good
 if this goes on.
 
 --------------------
 [0075]
 Kouta Tsuchiya
 **********
-... what a shame.
+... What a shame.
 
 --------------------
 [0076]
 Kouta Tsuchiya
 **********
-... area conquest succesful.
+... Area conquest succesful.
 I'm going offensive.
 
 --------------------
@@ -512,7 +512,7 @@ Kouta Tsuchiya
 [0078]
 Kouta Tsuchiya
 **********
-... specified type secured.
+... Specified type secured.
 
 --------------------
 [0079]
@@ -525,7 +525,7 @@ no need to be impatient.
 [0080]
 Kouta Tsuchiya
 **********
-... strange.
+... Strange.
 
 --------------------
 [0081]
@@ -537,67 +537,67 @@ Kouta Tsuchiya
 [0082]
 Kouta Tsuchiya
 **********
-... a break is required.
+... A break is required.
 
 --------------------
 [0083]
 Kouta Tsuchiya
 **********
-... this is... Shutter 
+... This is... shutter 
 chance.
 
 --------------------
 [0084]
 Kouta Tsuchiya
 **********
-... perfect.
+... Perfect.
 
 --------------------
 [0085]
 Kouta Tsuchiya
 **********
-... this is... unexpected.
+... This is... unexpected.
 
 --------------------
 [0086]
 Kouta Tsuchiya
 **********
-... beyond expectation.
+... Beyond expectation.
 
 --------------------
 [0087]
 Kouta Tsuchiya
 **********
-... time to rework the plan.
+... Time to rework the plan.
 
 --------------------
 [0088]
 Kouta Tsuchiya
 **********
-... this is bad.
+... This is bad.
 
 --------------------
 [0089]
 Kouta Tsuchiya
 **********
-... it hurts a lot.
+... It hurts a lot.
 
 --------------------
 [0090]
 Kouta Tsuchiya
 **********
-... surroundings confirmed.
+... Surroundings confirmed.
 
 --------------------
 [0091]
 Kouta Tsuchiya
 **********
-... crap!
+... Crap!
 
 --------------------
 [0092]
 Kouta Tsuchiya
 **********
-... crap!
+... Crap!
 
 --------------------

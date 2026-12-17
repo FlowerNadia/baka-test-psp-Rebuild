@@ -1,42 +1,42 @@
 [0000]
 Shouko Kirishima
 **********
-...Mizuki are you my next foe?
+Are you my next opponent?
 
 --------------------
 [0001]
 Mizuki Himeji
 **********
-Y-Yes, let's have a good match!
+Y-Yes. Let's have a good match!
 
 --------------------
 [0002]
 Mizuki Himeji
 **********
-...But, I do want to win.
-No, I *need* to win!
-I have to do my best for Akihisa!
+But, I do want to win... No,
+I NEED to win! I have to do
+my best for Akihisa!
 
 --------------------
 [0003]
 Shouko Kirishima
 **********
-...I have the same ambition.
+I have the same ambitions.
 I cannot lose, for Yuuji's sake.
 
 --------------------
 [0004]
 Hideyoshi Kinoshita
 **********
-Sis. We're being ignored over here.
+Hey sis, we're being ignored over here.
 
 --------------------
 [0005]
 Yuuko Kinoshita
 **********
-At least I've got a chance.
-Aim for you enemiy's weakness, 
-and winning isn't so hard.
+At least I've got a chance. If you
+aim for the enemy's vitals, victory
+will be easily attainable.
 
 --------------------
 [0006]
@@ -63,17 +63,16 @@ I'd do something like that!
 [0009]
 Yuuko Kinoshita
 **********
-It's not like it's that hard.
-How about you just find a way
-to help me win?
+It's not like it's that hard. How about
+you just find a way to help me win?
 
 --------------------
 [0010]
 Hideyoshi Kinoshita
 **********
-I believe that's in my best interests.
-Himeji would not lose otherwise.
-Alright,Let's work together, sis.
+I suppose working with you could be
+in my best interests. I can't let Himeji
+win, so I'll work with you, Sis.
 
 --------------------
 [0011]
@@ -86,7 +85,7 @@ What did she ever do to you?
 [0012]
 Hideyoshi Kinoshita
 **********
-The situation may soon get... 
+Things are about to get pretty...
 complicated... I don't have time
 to explain the details.
 
@@ -94,7 +93,7 @@ to explain the details.
 [0013]
 Mizuki Himeji
 **********
-If everyone's ready, let's begin!
-Good luck, everyone!
+Well, if everyone's ready, let's get
+started! Good luck, everyone!
 
 --------------------

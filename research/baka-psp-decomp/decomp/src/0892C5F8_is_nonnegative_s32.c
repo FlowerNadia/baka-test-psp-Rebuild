@@ -1,0 +1,1 @@
+u32 is_nonnegative_s32(s32 arg0){return (u32)~arg0>>31;}

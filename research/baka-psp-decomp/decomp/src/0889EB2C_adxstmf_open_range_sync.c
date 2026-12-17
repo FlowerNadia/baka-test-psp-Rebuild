@@ -1,0 +1,4 @@
+extern void adxstmf_enter_noop(void),adxstmf_lock(void),adxstmf_unlock(void),adxstmf_leave_noop(void),adx_service_streams(void);
+extern s32 sceKernelDelayThreadCB(u32);extern s32 D_08AE5B40;
+#define F(p,t,o) (*(t*)((u8*)(p)+(o)))
+void adxstmf_open_range_sync(void*p,s32 a,s32 b,s32 c,s64 size){adxstmf_enter_noop();adxstmf_enter_noop();adxstmf_lock();F(p,s32,0xc)=c;F(p,s32,0x18)=(size+2047)/2048;F(p,u8,0x49)=1;F(p,s32,0x54)=a;F(p,s32,0x58)=b;F(p,s64,0x10)=size;adxstmf_unlock();adxstmf_leave_noop();for(;;){adx_service_streams();if(!F(p,s8,0x49))break;sceKernelDelayThreadCB(D_08AE5B40?100:1);}adxstmf_leave_noop();}

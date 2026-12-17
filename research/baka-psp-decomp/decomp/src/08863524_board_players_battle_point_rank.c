@@ -1,0 +1,2 @@
+typedef struct {u8 pad[10];u16 value;} Entry;extern Entry *items_get_or_default(u8*,s32);extern s32 board_player_has_any_flags(Entry*,s32);
+u8 board_players_battle_point_rank(u8*p,u8 n){u8 count=0;s32 i;u16 v=items_get_or_default(p,n)->value;for(i=0;i<*p;i++){if(board_player_has_any_flags(items_get_or_default(p,n),1)&&i!=n&&v<items_get_or_default(p,i)->value)count++;}return count;}

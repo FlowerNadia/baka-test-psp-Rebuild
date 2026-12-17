@@ -1,0 +1,3 @@
+typedef struct{u8 pad[12];s32 field;} Data;typedef struct{Data*a;void*b;s32*items;u32 count;} Entry;extern Entry sprite_resource_table[];extern u8 board_bounce_overlay_state[];extern f32 (*D_0893C00C[])(s32);
+extern void sprite_set_active_resource(s32),texture_bind_with_offsets(void*,s32,s32),sprite_draw_resized_at(s32,s32,s32,s32,s32,s32);
+void board_bounce_overlay_draw(void){s32 color=-1;u8*p=board_bounce_overlay_state;s16 y;sprite_set_active_resource(74);texture_bind_with_offsets(&sprite_resource_table[74].a->field,1,1);y=240-(u16)(s32)(D_0893C00C[3](p[3])*64.0f);{u16 w=(s32)(D_0893C00C[3](p[3])*128.0f);s32 mode=3;sprite_draw_resized_at(281,w,164,y,mode,color);}}

@@ -1,9 +1,8 @@
 [0000]
 Yuuko Kinoshita
 **********
-Who should I start with?
-It's best I find someone I know well for
-my first battle.
+Who should I battle first?
+It should probably be someone I know, first.
 
 --------------------
 [0001]
@@ -15,7 +14,7 @@ Kouta Tsuchiya
 [0002]
 Yuuko Kinoshita
 **********
-That's Tsuchiya from Class F!
+That's Kouta from Class F!
 Wait!
 
 --------------------
@@ -23,35 +22,35 @@ Wait!
 Yuuko Kinoshita
 **********
 Ha, ha, didn't I tell you to wait?
-Why did you need to run?
+Why did you run from me?
 
 --------------------
 [0004]
 Kouta Tsuchiya
 **********
-............Mission complete.
+............My Mission's complete.
 
 --------------------
 [0005]
 Mizuki Himeji
 **********
-Th, that......Kinoshita-san,
+Th, that's......Yuuko from Class A,
 Please battle me!
 
 --------------------
 [0006]
 Yuuko Kinoshita
 **********
-Himeji-san!? Uh......
-A strong opponent for my first battle.
-...Huh? Is the mission you mentioned!?
+Himeji-san!?
+Uh......Someone that strong for my frist battle?.
+......Huh? Did he plan this?
 
 --------------------
 [0007]
 Kouta Tsuchiya
 **********
 ............Correct.
-It's to lure you here.
+I lured you here.
 
 --------------------
 [0008]
@@ -64,21 +63,21 @@ It's Miharu's turn to win!
 Yuuko Kinoshita
 **********
 Aren't you from Class D......
-You are their friends as well?
+You're with them now?
 
 --------------------
 [0010]
 Miharu Shimizu
 **********
-No problem.
-If it's to achieve my aim,
-I don't care who's my opponent!
+Just for the moment.
+I need to win,
+No matter what it takes!
 
 --------------------
 [0011]
 Yuuko Kinoshita
 **********
 If so......it can't be helped.
-I'll eradicate all of you.
+I'll decimate you all!
 
 --------------------

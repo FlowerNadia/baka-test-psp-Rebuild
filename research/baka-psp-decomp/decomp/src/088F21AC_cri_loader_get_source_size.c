@@ -1,0 +1,2 @@
+extern s32 cri_io_get_size(s32,s32,void*);
+s32 cri_loader_get_source_size(s32*p,s64*out){s64 tmp;if(*(s64*)(p+56)>0){*out=*(s64*)(p+56);return 0;}if(!p[41] || !p[64]){*out=-1;return -1;}do {if(cri_io_get_size(p[41],p[64],&tmp)!=0)break;if(tmp<0)break;*out=tmp;return 0;}while(0);return -1;}

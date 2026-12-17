@@ -1,54 +1,54 @@
 [0000]
 Kouta Tsuchiya
-...Principal.
+**********
+Principal.
 
 --------------------
 [0001]
 Kaoru Toudou
 **********
-Wh, when did you come in!?
-Wh, why didn't you knock!?
+W-when did you come in!?
+W-why didn't you knock!?
 
 --------------------
 [0002]
 Kouta Tsuchiya
 **********
-...You just didn't hear it.
+You just didn't hear it.
 I'm here to claim my prize.
 
 --------------------
 [0003]
 Kaoru Toudou
 **********
-You're Tsuchiya Kouta from Class F, 
-correct?
+You're Tsuchiya Kouta from Class F, correct?
 Hm... What is it you want?
 
 --------------------
 [0004]
 Kouta Tsuchiya
 **********
-...A mini satellite.
+A mini satellite.
 
 --------------------
 [0005]
 Kaoru Toudou
 **********
-I must've heard wrongly.
+I must have misheard you.
 I thought you said a mini satellite.
 
 --------------------
 [0006]
 Kouta Tsuchiya
 **********
-......You didn't hear wrongly.
-I want a mini satellite.
+That's what I said.
+I want a mini satellite
 
 --------------------
 [0007]
 Kaoru Toudou
 **********
-Rejected.
+Absolutely not.
 
 --------------------
 [0008]
@@ -68,9 +68,9 @@ Why would the school do that!?
 [0010]
 Kaoru Toudou
 **********
-Furthermore, even if it was possible
-Your aims are obviously unrelated to your
-studies.
+Also, even if it were possible,
+It obviously has nothing to do
+With your studies.
 
 --------------------
 [0011]
@@ -95,14 +95,13 @@ Kouta Tsuchiya
 [0014]
 Kaoru Toudou
 **********
-Rejected!!
+Absolutely not!!
 
 --------------------
 [0015]
 Kouta Tsuchiya
 **********
-......If, if so......
-...a compact microphone...
+H-how about a compact microphone...
 
 --------------------
 [0016]
@@ -126,13 +125,13 @@ Do you want to be expelled?
 [0019]
 Kouta Tsuchiya
 **********
-If so what prize should I want......!?
+Then what should I ask for!?
 
 --------------------
 [0020]
 Kaoru Toudou
 **********
-Don't bother,
+Don't bother asking for anything.
 I'll decide for you.
 
 --------------------
@@ -145,22 +144,22 @@ What?
 [0022]
 Kaoru Toudou
 **********
-A week from today, extra classes 
-for every subject.
-It'll correct your corrupted morality!
+A week of remedial classes
+In every subject.
+It'll correct your corrupt morality!
 
 --------------------
 [0023]
 Kouta Tsuchiya
 **********
-......I'll reject with all my might.
-I don't need this kind of prize......!
+I refuse.
+This is no kind of prize!
 
 --------------------
 [0024]
 Kaoru Toudou
 **********
-You're welcome. Receive your prize well.
+You're welcome.  Enjoy it.
 
 --------------------
 [0025]
@@ -172,41 +171,41 @@ Kouta Tsuchiya
 [0026]
 Kaoru Toudou
 **********
-What outstanding results. Let's make the
-extra classes one month instead of one 
-week. This is my generous help.
+What outstanding results.
+Let's make it for one month, not one week.
+I'm feeling generous today.
 
 --------------------
 [0027]
 Kouta Tsuchiya
 **********
-......How did it turn out this way?
+How did it turn out this way?
 
 --------------------
 [0028]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
-That's right, Muttsurini.
-From today onwards you have eight hours
-of extra classes.
+Well, Kouta,
+From today on, you have eight hours
+of remedial classes.
 
 --------------------
 [0029]
 Yuuji Sakamoto
 **********
-Hah, this is an inevitable end.
+Figures it turned out this way.
 
 --------------------
 [0030]
 Hideyoshi Kinoshita
 **********
-Correct. Just think, a mini satellite 
-for creep photos could never be given
-as a prize.
+Correct.
+Just think, a mini satellite for creep shots
+could never be given as a prize.
 
 --------------------
 [0031]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
 I didn't realize it until now,
 but maybe we were acting like idiots.
@@ -220,40 +219,38 @@ That's why you're the only idiot.
 
 --------------------
 [0033]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
-Ehhhh?
-Don't make me an exception!!
+What?
+Don't single me out!!
 
 --------------------
 [0034]
 Kouta Tsuchiya
 **********
-.....................No......
-Akihisa is on the same boat.
+No...Akihisa is...
 
 --------------------
 [0035]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
-Mu, Muttsurini!!
-Aren't you going for extra classes!?
+K-Kouta!!
+Don't you have remedial classes!?
 
 --------------------
 [0036]
 Kouta Tsuchiya
 **********
-............I came here with permission.
-To call Akihisa to go for extra classes
-together.
+I got permission to come here
+To get Akihisa to go with me...
 
 --------------------
 [0037]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
-Eh? No need!
-You're the only one who won the prize!
-I have no part of it as a loser!
+What? There's no need!
+You're the one who won!
+I lost, so I don't get any prize!
 
 --------------------
 [0038]
@@ -261,25 +258,24 @@ Kouta Tsuchiya
 **********
 Don't worry.
 I've talked about it with Ironman.  
-It's 100% okay with it.
+It's 100% okay.
 
 --------------------
 [0039]
 Yuuji Sakamoto
 **********
-Akihisa, we suddenly had something to do.
-You have to get along with Muttsurini.
+Akihisa, we have something we need to do.
+You'd better go with Kouta.
 
 --------------------
 [0040]
 Hideyoshi Kinoshita
 **********
-Sorry for the trouble, 
-Akihisa! Study hard!
+Sorry, Akihisa.  Study hard!
 
 --------------------
 [0041]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
 E-Everyone!? Wait for me, I'm coming too!
 
@@ -287,14 +283,14 @@ E-Everyone!? Wait for me, I'm coming too!
 [0042]
 Kouta Tsuchiya
 **********
-I won't let you go.
+I won't let you.
 
 --------------------
 [0043]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
-Let me go, Muttsurini!
-......Ah, Ironman's voice!
+Let me go, Kouta!
+Ahh! Ironman's coming!
 
 --------------------
 [0044]

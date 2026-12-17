@@ -1,0 +1,5 @@
+typedef struct{u8 pad[9];u8 id;u16 time;} TimingObj;
+typedef struct{u8 pad[4];u8 state;u8 pad5[7];u8 data[44];} TimingState;
+typedef struct{u8 pad[0x23];u8 from,to;u8 pad25[0x25];u8 kind;} TimingGlobal;
+extern u32 exam_roll_score(u8,u8);extern void board_cpu_prediction_init(void*,void*,s32);extern s32 board_cpu_prediction_tick(void*),board_cpu_score_landing(void*,u8);extern TimingState board_cpu_state;extern TimingGlobal board_scene_state;
+s32 board_cpu_exam_choice_tick(TimingObj*p){s8 delta=board_scene_state.to-board_scene_state.from;s32 t;switch(board_cpu_state.state){case 0:if(delta){board_cpu_prediction_init(board_cpu_state.data,p,delta&255);board_cpu_state.state++;break;}if(p->time<exam_roll_score(p->id,board_scene_state.kind))goto one0;goto two0;one0:return 1;two0:return 2;case 1:if(board_cpu_prediction_tick(board_cpu_state.data)!=255){t=exam_roll_score(p->id,board_scene_state.kind);board_cpu_state.state=0;t-=p->time;if(t-board_cpu_score_landing(p,board_cpu_state.data[1])*200-delta*200>=1501)goto one1;goto two1;one1:return 1;two1:return 2;}break;default:break;}return 0;}

@@ -1,68 +1,69 @@
 [0000]
 Shouko Kirishima
 **********
-... I lost.
-It appears that I was not prepared.
+...I lost.
+It would appear that I was ill prepared.
 
 --------------------
 [0001]
 Yuuko Kinoshita
 **********
 No way... I can understand Hideyoshi,
-but how could the class rep and I lose?!
+but how could the class rep and I
+lose?!
 
 --------------------
 [0002]
 Shouko Kirishima
 **********
-... I've really failed here.
-Yuuji will be sad.
+Yuuji will be sad to find out that
+I failed him here.
 
 --------------------
 [0003]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
-Uh... I don't know about that.
-He may actually be feeling grateful...
+Uh... I'm not so sure about that.
+He might actually be grateful.
 
 --------------------
 [0004]
 Shouko Kirishima
 **********
-... That is not impossible.
+No. He will be sad.
 
 --------------------
 [0005]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
-Y-Yeah. You're right. Impossible.
+Y-Yeah. Right. Sad...
 
 --------------------
 [0006]
 Shouko Kirishima
 **********
-... Next I'll be together with Yuuji.
-The bonds of our love...
-will carry us to the very end.
+Next match, it'll be me and Yuuji.
+The bonds of our love will lead us
+to victory.
 
 --------------------
 [0007]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
-Hold on, what do you mean next time?
-...and she's gone.
+Wait, next match...? Hold on a minute!
+...And she's gone.
 
 --------------------
 [0008]
 Yuuko Kinoshita
 **********
-Battling for love, 
-hand in hand with Sakamoto, huh?
-That sounds pretty fun.
+Hand in hand with Sakamoto,
+passionately fighting for the sake of
+their love... Sounds kinda fun.
 
 --------------------
 [0009]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
 That doesn't sound fun!
 ...Wait, did you mean the part about
@@ -78,19 +79,19 @@ could hold hands with... Hideyoshi?
 
 --------------------
 [0011]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
 Why would Yuuji be holding hands with
 Hideyoshi?! Though, I wouldn't mind
-holding hands with Hideyoshi, myself...
+holding hands with Hideyoshi, myself.
 
 --------------------
 [0012]
 Hideyoshi Kinoshita
 **********
-Why do you even understand that?! It's
-not like I'm interested in that...
-I wish she'd leave me out of her fantas--
+Why is that the part you latch on to?!
+I don't even swing that way. You'd do
+best to just ignore her weird fantas-
 
 --------------------
 [0013]
@@ -102,24 +103,22 @@ Hideyoshi, could you come here a sec?
 [0014]
 Hideyoshi Kinoshita
 **********
-Aaaaaah...!
+Aaaaaah!
 Save me, Akihisa!
-
 
 --------------------
 [0015]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
-Sorry, Hideyoshi.
-It's my policy to not get involved
-in other's private family matters.
+Sorry, Hideyoshi. I try not to get
+involved in other people's family
+matters.
 
 --------------------
 [0016]
 Hideyoshi Kinoshita
 **********
-Sis!
-Where are you taking me!?
+Hey, Sis! Where are you taking me?!
 Wherever it is, I don't wanna go!
 
 --------------------

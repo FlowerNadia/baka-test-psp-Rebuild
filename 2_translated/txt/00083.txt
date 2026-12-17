@@ -1,7 +1,7 @@
 [0000]
 Kaoru Todo
 **********
-what should I do...
+What should I do...
 
 --------------------
 [0001]
@@ -14,7 +14,7 @@ for now.
 [0002]
 Kaoru Todo
 **********
-let's see...
+Let's see...
 
 --------------------
 [0003]
@@ -40,7 +40,7 @@ a little.
 [0006]
 Kaoru Todo
 **********
-what is it going to be...
+What is it going to be...
 
 --------------------
 [0007]
@@ -53,7 +53,7 @@ that money.
 [0008]
 Kaoru Todo
 **********
-what should I do now...
+What should I do now...
 
 --------------------
 [0009]
@@ -66,7 +66,7 @@ little bit.
 [0010]
 Kaoru Todo
 **********
-what should I do...
+What should I do...
 
 
 --------------------
@@ -94,14 +94,14 @@ more expensive.
 [0014]
 Kaoru Todo
 **********
-the next test subject
+The next test subject
 will be...
 
 --------------------
 [0015]
 Kaoru Todo
 **********
-the next test subject
+The next test subject
 will be...
 
 --------------------
@@ -114,7 +114,7 @@ High School Japanese.
 [0017]
 Kaoru Todo
 **********
-the next test subject
+The next test subject
 will be...
 
 --------------------
@@ -127,7 +127,7 @@ High School English.
 [0019]
 Kaoru Todo
 **********
-the next test subject
+The next test subject
 will be...
 
 --------------------
@@ -140,7 +140,7 @@ High School Math.
 [0021]
 Kaoru Todo
 **********
-the next test subject
+The next test subject
 will be...
 
 --------------------
@@ -154,7 +154,7 @@ Classical Literature.
 [0023]
 Kaoru Todo
 **********
-the next test subject
+The next test subject
 will be...
 
 --------------------
@@ -167,7 +167,7 @@ High School Biology.
 [0025]
 Kaoru Todo
 **********
-the next test subject
+The next test subject
 will be...
 
 --------------------
@@ -180,7 +180,7 @@ High School Physics.
 [0027]
 Kaoru Todo
 **********
-the next test subject
+The next test subject
 will be...
 
 --------------------
@@ -193,7 +193,7 @@ High School Chemistry.
 [0029]
 Kaoru Todo
 **********
-the next test subject
+The next test subject
 will be...
 
 --------------------
@@ -207,7 +207,7 @@ Modern Society.
 [0031]
 Kaoru Todo
 **********
-the next test subject
+The next test subject
 will be...
 
 --------------------
@@ -221,7 +221,7 @@ World History.
 [0033]
 Kaoru Todo
 **********
-the next test subject
+The next test subject
 will be...
 
 --------------------
@@ -235,7 +235,7 @@ Japanese History.
 [0035]
 Kaoru Todo
 **********
-the next test subject
+The next test subject
 will be...
 
 --------------------
@@ -248,7 +248,7 @@ High School Geography.
 [0037]
 Kaoru Todo
 **********
-the next test subject
+The next test subject
 will be...
 
 --------------------
@@ -262,7 +262,7 @@ Politics and Economics
 [0039]
 Kaoru Todo
 **********
-the next test subject
+The next test subject
 will be...
 
 --------------------
@@ -276,7 +276,7 @@ Health
 [0041]
 Kaoru Todo
 **********
-the next test subject
+The next test subject
 will be...
 
 --------------------
@@ -290,7 +290,7 @@ Japanese.
 [0043]
 Kaoru Todo
 **********
-the next test subject
+The next test subject
 will be...
 
 --------------------
@@ -303,7 +303,7 @@ Middle School English.
 [0045]
 Kaoru Todo
 **********
-the next test subject
+The next test subject
 will be...
 
 --------------------
@@ -316,7 +316,7 @@ Middle School Math.
 [0047]
 Kaoru Todo
 **********
-the next test subject
+The next test subject
 will be...
 
 --------------------
@@ -329,7 +329,7 @@ Middle School Science.
 [0049]
 Kaoru Todo
 **********
-the next test subject
+The next test subject
 will be...
 
 --------------------
@@ -343,7 +343,7 @@ Social Studies.
 [0051]
 Kaoru Todo
 **********
-the next test subject
+The next test subject
 will be...
 
 --------------------
@@ -357,7 +357,7 @@ Health\P.E.
 [0053]
 Kaoru Todo
 **********
-the next test subject
+The next test subject
 will be...
 
 --------------------
@@ -371,7 +371,7 @@ Japanese.
 [0055]
 Kaoru Todo
 **********
-the next test subject
+The next test subject
 will be...
 
 --------------------
@@ -385,7 +385,7 @@ Arithmetic.
 [0057]
 Kaoru Todo
 **********
-the next test subject
+The next test subject
 will be...
 
 --------------------
@@ -399,7 +399,7 @@ Science.
 [0059]
 Kaoru Todo
 **********
-the next test subject
+The next test subject
 will be...
 
 --------------------

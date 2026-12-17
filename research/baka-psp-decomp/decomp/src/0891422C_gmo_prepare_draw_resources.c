@@ -1,0 +1,3 @@
+typedef struct Collection { u8 pad[0x18]; s32 *a18,*a1c,*a20,*a24; void *p28; s32 n2c,n30,n34,n38; } Collection;
+s32 gmo_part_prepare_draw_resources(s32,s32); s32 gmo_texture_prepare_draw_resources(s32,s32);
+s32 gmo_prepare_draw_resources(Collection *p,s32 a) { s32 ok,i; if(p) { ok=1; i=0; if(p->n30>0) do { s32 x=p->a1c[i]; i++; ok=gmo_part_prepare_draw_resources(x,a)==0?0:ok; }while(i<p->n30); i=0; if(p->n38>0) do { s32 x=p->a24[i]; i++; ok=gmo_texture_prepare_draw_resources(x,a)==0?0:ok; }while(i<p->n38); return ok; } return 0; }

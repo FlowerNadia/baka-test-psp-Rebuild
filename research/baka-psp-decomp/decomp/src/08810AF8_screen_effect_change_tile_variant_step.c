@@ -1,0 +1,8 @@
+typedef struct{u8 pad[0x13C];u16 value;} Fade;
+typedef struct{u8 pad[0x1BD];u8 mode;u16 value;u8 gap[0x39];u8 kind;u16 gap1FA;u16 value2;u8 gap1FE[0x14];s8 output;} Display;
+extern Fade scenario_session;extern Display dialogue_script_state;extern s8 screen_effect_clamp_tile_parameter(u16,s32,s32);
+s32 screen_effect_change_tile_variant_step(s32 a){s32 mode=a&65535;s32 output;s32 value;
+if(mode==2){value=scenario_session.value-16;scenario_session.value=value;if((value&65535)<128){scenario_session.value=128;dialogue_script_state.output=6;dialogue_script_state.kind=2;dialogue_script_state.mode=2;dialogue_script_state.value2=128;dialogue_script_state.value=128;return 1;}switch(dialogue_script_state.kind){case 0:dialogue_script_state.output=screen_effect_clamp_tile_parameter(scenario_session.value,2,6);break;case 1:dialogue_script_state.output=screen_effect_clamp_tile_parameter(scenario_session.value,4,6);break;default:dialogue_script_state.output=6;break;}return 0;}
+value=scenario_session.value+16;scenario_session.value=value;if((value&65535)>=255)scenario_session.value=255;
+if(dialogue_script_state.kind==2){switch(mode){case 0:dialogue_script_state.output=screen_effect_clamp_tile_parameter(scenario_session.value,2,6);break;case 1:dialogue_script_state.output=screen_effect_clamp_tile_parameter(scenario_session.value,4,6);break;default:dialogue_script_state.output=4;break;}}
+if(scenario_session.value>=255){scenario_session.value=255;output=4;if(mode==0)output=2;dialogue_script_state.output=output;dialogue_script_state.kind=mode;dialogue_script_state.mode=mode;dialogue_script_state.value2=255;dialogue_script_state.value=255;return 1;}return 0;}

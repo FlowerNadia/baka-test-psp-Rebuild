@@ -1,0 +1,2 @@
+# Scenario-source trailing spaces are encoded data.
+2_translated/txt/*.txt whitespace=-blank-at-eol

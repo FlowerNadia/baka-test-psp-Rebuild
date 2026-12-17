@@ -1,0 +1,1 @@
+s32 cpk_check_magic(s8*p){s32 r;if(p[0]!='C')goto fail;if(p[1]!='P')goto fail;if(p[2]!='K')goto fail;r=1;if(p[3]==' ')goto done;fail:r=0;done:return r;}

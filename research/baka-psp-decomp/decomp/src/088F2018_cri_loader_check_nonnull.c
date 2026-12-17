@@ -1,0 +1,2 @@
+extern char D_089537D8[];extern void cri_report_error_code(s32,char*,s32,...);
+s32 cri_loader_check_nonnull(s32 a){s32 r=0;switch(a==0){case 1:cri_report_error_code(0,D_089537D8,-2);r=-2;break;default:break;}return r;}

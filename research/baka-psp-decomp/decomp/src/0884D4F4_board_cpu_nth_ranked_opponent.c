@@ -1,0 +1,2 @@
+extern u8 board_player_table;extern s32 board_players_find_by_rank(u8*,u8);
+s32 board_cpu_nth_ranked_opponent(u8*p,u8 n){u8 count=0;s32 i=0;while(i<board_player_table){s32 v=board_players_find_by_rank(&board_player_table,(u8)i);if(v!=p[1]){if(count++==n)return v;}i++;}return 0;}

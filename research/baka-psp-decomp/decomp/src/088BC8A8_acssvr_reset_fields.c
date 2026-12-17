@@ -1,0 +1,25 @@
+void acssvr_reset_fields(void *arg0) { if(arg0) {
+*(s32*)((char*)arg0+0)=0;
+*(s32*)((char*)arg0+4)=0;
+*(s32*)((char*)arg0+8)=0;
+*(s32*)((char*)arg0+12)=0;
+*(s32*)((char*)arg0+16)=0;
+*(s32*)((char*)arg0+20)=0;
+*(s32*)((char*)arg0+24)=0;
+*(s32*)((char*)arg0+28)=0;
+*(s32*)((char*)arg0+32)=0;
+*(s32*)((char*)arg0+36)=0;
+*(s32*)((char*)arg0+40)=0;
+*(s32*)((char*)arg0+44)=0;
+*(s32*)((char*)arg0+48)=0;
+*(s32*)((char*)arg0+52)=0;
+*(s32*)((char*)arg0+56)=0;
+*(s32*)((char*)arg0+60)=0;
+*(s32*)((char*)arg0+164)=0;
+*(s32*)((char*)arg0+168)=0;
+*(s32*)((char*)arg0+172)=0;
+*(s32*)((char*)arg0+176)=0;
+*(s32*)((char*)arg0+180)=0;
+*(s32*)((char*)arg0+184)=0;
+*(s32*)((char*)arg0+188)=0;
+}}

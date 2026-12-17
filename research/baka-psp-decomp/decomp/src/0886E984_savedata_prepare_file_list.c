@@ -1,0 +1,4 @@
+typedef struct {u8 p0[0x40];s32 kind;u8 p44[0x600-0x44];s32 a600;u8 p604[4];void *ptr608;u8 p60c[4];s32 a610;u8 p614[4];s32 a618;u8 p61c[12];void*ptr628;u8 p62c[4];void*ptr630;} State;
+extern State savedata_work;
+void memset(void*,s32,s32);void psp_utility_init_header(void*,s32);void savedata_set_game_and_slot_ids(s32);
+void savedata_prepare_file_list(s32 a,s32 b){void*p,*q,*r,*s;p=(u8*)&savedata_work+0x10;memset(p,0,0x600);q=&savedata_work.a610;memset(q,0,0x24);r=(u8*)&savedata_work+0x670;memset(r,0,0xa0);s=(u8*)&savedata_work+0x710;memset(s,0,0xf0);psp_utility_init_header(p,0x600);savedata_work.kind=12;savedata_work.a600=a;savedata_work.a610=2;savedata_work.a618=3;savedata_work.ptr628=r;savedata_work.ptr630=s;savedata_work.ptr608=q;savedata_set_game_and_slot_ids(b);}

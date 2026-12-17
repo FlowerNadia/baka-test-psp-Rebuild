@@ -1,0 +1,1 @@
+typedef struct {s32 v[16];} M; extern void *gmo_alloc_pool0(u32); extern void gmo_free_pool0(void*); void gmo_layer_set_texture_mapping_matrix(M **a,M *b){M*p;if(!a)goto done;if(!b)goto clear;p=a[15];if(__builtin_expect(p!=0,1))goto copy;p=gmo_alloc_pool0(64);a[15]=p;if(__builtin_expect(p==0,1))goto done;copy:*p=*b;done:return;clear:gmo_free_pool0(a[15]);a[15]=0;}

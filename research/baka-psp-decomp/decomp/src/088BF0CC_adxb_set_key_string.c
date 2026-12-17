@@ -1,0 +1,2 @@
+typedef struct {u8 pad[160];u16 x,y,z;} Obj;extern s32 libc_cstring_length(void *);extern s32 adxb_derive_key_words(void *,s32,u16 *,u16 *,u16 *);
+void adxb_set_key_string(Obj*a,void*b){u16 x,y,z;if(b){adxb_derive_key_words(b,libc_cstring_length(b),&x,&y,&z);a->x=x;a->y=y;a->z=z;}else {a->x=0;a->y=0;a->z=0;}}

@@ -1,0 +1,4 @@
+typedef struct {u8 p[70];u8 selected,a,b,c;} GlobA6;typedef struct {u8 p[9];u8 id;} ObjA6;
+extern GlobA6 board_scene_state;extern u8 board_player_table[];
+ObjA6*items_get_or_default(void*,u8);s32 board_player_has_any_flags(ObjA6*,s32);s32 board_player_sum_tile_levels(ObjA6*);s32 board_current_player_is_cpu(void);s32 board_reaction_try_begin(u8,s32,s32);
+s32 board_try_turn_start_reaction(void){ObjA6*p=items_get_or_default(board_player_table,board_scene_state.selected);if(board_player_has_any_flags(p,2)==0){if(board_scene_state.a==0){u8 id=p->id;if(board_reaction_try_begin(id,32,board_current_player_is_cpu()))return 1;}else if(board_scene_state.a+3==board_scene_state.c){u8 id=p->id;if(board_reaction_try_begin(id,33,board_current_player_is_cpu()))return 1;}else{if(board_player_sum_tile_levels(p)+3>=board_scene_state.b){u8 id=p->id;if(board_reaction_try_begin(id,34,board_current_player_is_cpu()))return 1;}}}return 0;}

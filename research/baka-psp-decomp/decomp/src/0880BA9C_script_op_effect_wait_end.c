@@ -1,0 +1,1 @@
+extern s32 script_op_effect_begin(s32,s32,s32);extern u8 dialogue_script_state[];s32 script_op_effect_wait_end(s32 a,s32 b){a&=255;b&=255;if((a|b)||dialogue_script_state[0x1c2]){script_op_effect_begin(0,0,0);return 1;}return 0;}

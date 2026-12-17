@@ -1,0 +1,2 @@
+extern char D_08953790[];extern s32 cri_loader_prepare_source(void*,s32,s32,s32,s32);extern s32 cri_loader_read_range_i32(void*,s32,s32,s32,s32);extern void cri_report_error_code(void*,char*,s32);
+s32 cri_loader_load_path_i32(void*a,s32 b,s32 c,s32 d,s32 e,s32 f,s32 g){s32 r;switch(a!=0){case 0:cri_report_error_code(0,D_08953790,-2);return -2;default:r=cri_loader_prepare_source(a,b,c,-1,0);if(r)return r;return cri_loader_read_range_i32(a,d,e,f,g);}}

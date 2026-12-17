@@ -1,0 +1,1 @@
+extern void gmo_free_pool1(void*);void gmo_mesh_unprepare_draw_list(s32*p,s32 flags){if(p){if(flags&1){gmo_free_pool1((void*)p[3]);p[3]=0;}}}

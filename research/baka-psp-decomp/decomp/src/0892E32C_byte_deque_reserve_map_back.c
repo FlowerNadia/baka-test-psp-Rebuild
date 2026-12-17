@@ -1,0 +1,1 @@
+typedef struct {s32 x[4];u8*cur,*start,*end;u8**node,**map;u32 cap;} Deque; extern void deque_reallocate_map(Deque*,s32,s32); void byte_deque_reserve_map_back(Deque*p,s32 n){s32 original=n; if(p->cap-((s32)((u8*)p->node-(u8*)p->map)/4)<(u32)(n+1))deque_reallocate_map(p,original,0);}

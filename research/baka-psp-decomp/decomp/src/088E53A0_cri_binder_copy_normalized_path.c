@@ -1,0 +1,7 @@
+s32 cri_binder_hash_path(s8 *p){s32 sum=0,i=1,lead=0; s8 ch=*p,next,c;if(ch){s8 cur=ch;do{c=cur;if(lead)lead=0;else{c=(cur^0x5c)?cur:0x2f;lead=cur<0;}p++;next=*p;sum+=c*i;i++;cur=next;}while(next);}return sum;}
+s32 cri_binder_path_equals(u8 *a,u8 *b){s32 r,lead=0;u8 first=*a,raw;u32 x=first&255,y;u8 *p=a;if(x){y=*b;if(!y){raw=first;goto tail;}do{u32 c=y;p++;b++;if(lead)lead=0;else if((s8)x>=0)c=(y^0x5c)?y:0x2f;else lead=1;r=0;if(x!=c)return r;raw=*p;x=raw&255;if(!x)goto tail2;y=*b;}while(y);tail:x=raw&255;tail2:r=0;if(!x){r=1;if(*b)r=0;}}else{raw=*a;goto tail;}return r;}
+__attribute__((noinline)) void cri_binder_copy_normalized_path(u8 *dst,u32 cap,u8 *src,s32 len){u32 limit=len+1,i=1;if(cap<limit)limit=cap;while(i<limit){u8 c=*src;if(c==0x5c)c=0x2f;i++;*dst++=c;src++;if((s8)c<0){if(i>=limit)break;{u8 trail=*src++;i++;*dst++=trail;}}}*dst=0;}
+typedef struct {u8 p[0x18];u8 *text;s32 id;} Entry;
+typedef struct {u8 p[0x18];s32 type;} Meta;
+extern Meta *cri_binder_lookup_bind_id(s32);extern s32 libc_cstring_length();extern void cri_binder_join_paths(u8*,u32,u8*,s32);
+void cri_binder_build_source_path(Entry *e,u8 *fallback,u8 *dst,u32 cap){Meta *m=cri_binder_lookup_bind_id(e->id);s32 n;u8 *s;if(m){if(m->type!=3){n=libc_cstring_length(e->text,cap);s=e->text;goto copy;}cri_binder_join_paths(dst,cap,e->text,(s32)fallback);}else{n=libc_cstring_length(fallback);s=fallback;copy:cri_binder_copy_normalized_path(dst,cap,s,n);}}

@@ -1,0 +1,14 @@
+{
+  "placement": "top",
+  "left": 148,
+  "right": 390,
+  "top": 4,
+  "bottom": 252,
+  "font_pixels": 12,
+  "line_step": 15,
+  "body_lines_per_page": 2,
+  "minimum_reading_cs": 140,
+  "reading_cs_per_character": 4,
+  "end_hold_cs": 30,
+  "fade_frames": 10
+}

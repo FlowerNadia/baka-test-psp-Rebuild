@@ -1,0 +1,2 @@
+typedef struct{u8 pad[0x3c];u32 a[4];struct{u16 a,b;} r[4];u32 z;} S;extern S asset_io_manager;extern s32 cri_loader_create(void*);
+s32 asset_create_loaders(void){s32 i;for(i=0;i<4;i++){if(cri_loader_create(&asset_io_manager.a[i]))return 0;asset_io_manager.r[i].a=13;asset_io_manager.r[i].b=65535;}asset_io_manager.z=0;return 1;}

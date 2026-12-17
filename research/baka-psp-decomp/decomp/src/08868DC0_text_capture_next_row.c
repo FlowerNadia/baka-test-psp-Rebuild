@@ -1,0 +1,1 @@
+extern s32 text_capture_state;void text_capture_next_row(void){s32 v=*((u8*)&text_capture_state+0x102)+1;*((u8*)&text_capture_state+0x102)=v;if((v&255)>=4){*((u8*)&text_capture_state+0x102)=3;*((s8*)&text_capture_state+0x103)=20;}else{*((s8*)&text_capture_state+0x103)=0;}}

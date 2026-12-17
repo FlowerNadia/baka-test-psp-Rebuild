@@ -1,0 +1,1 @@
+int is_gzip_magic(u8 *p) { int r=1; if(p[0]!=0x1f) goto fail; if(p[1]==0x8b){}else{fail:r=0;}return r;}

@@ -1,5 +1,6 @@
 import os
 import struct
+import subprocess
 
 def update_pointer():
     eboot = open("3_patched\\SYSDIR\\EBOOT.BIN","r+b")
@@ -13,8 +14,9 @@ def update_pointer():
 def sc_pack():
     #pack sc
     print("packing sc.cpk....")
-    os.system(
-        "tools\\crifilesystem\\cpkmakec.exe tools\\src\\sc\\sc.csv 3_patched\\DATA\\sc.cpk")
+    subprocess.run([
+        "tools/crifilesystem/cpkmakec.exe", "tools/src/sc/sc.csv", "3_patched/DATA/sc.cpk",
+    ], check=True)
     update_pointer()
 
     

@@ -1,0 +1,2 @@
+extern void aixp_enter_noop(void),aixp_leave_noop(void),aixp_lock(void),aixp_unlock(void),aixp_report_error(const char*);extern char D_0894ECCC[],D_0894ECF4[];
+s32 aixp_get_track_volume(s32*p,s32 n){s32 r;aixp_enter_noop();aixp_lock();if(!p){r=0;aixp_report_error(D_0894ECCC);}else if(n>=32){r=0;aixp_report_error(D_0894ECF4);}else r=*(s32*)((u32)p+((u32)n<<2)+0x1f4);aixp_unlock();aixp_leave_noop();return r;}

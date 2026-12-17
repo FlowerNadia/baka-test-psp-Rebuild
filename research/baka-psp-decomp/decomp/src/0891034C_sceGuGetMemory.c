@@ -1,0 +1,2 @@
+typedef struct {u32 a,start,current;} GuCtx;extern GuCtx *D_08AE9C88;
+void *sceGuGetMemory(s32 size){u32 *p=(u32*)D_08AE9C88->current;u32 next,hi,lo;size=(size+3)&~3;next=(u32)p+size+8;hi=(((next>>24)&15)<<16)|0x10000000;lo=(next&0xffffff)|0x08000000;D_08AE9C88->current=next;p[0]=hi;p[1]=lo;return p+2;}

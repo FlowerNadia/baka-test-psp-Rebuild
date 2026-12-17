@@ -1,0 +1,23 @@
+{
+  "heading": {"original": "システム", "translation": "System"},
+  "entries": [
+    {"original": "ルーレット", "translation": "Roulette"},
+    {"original": "カード", "translation": "Card"},
+    {"original": "マップ確認", "translation": "Map View"},
+    {"original": "委任", "translation": "Auto"},
+    {"original": "システム", "translation": "System"},
+    {"original": "オプション", "translation": "Options"},
+    {"original": "セーブ", "translation": "Save"},
+    {"original": "ロード", "translation": "Load"},
+    {"original": "タイトルに戻る", "translation": "Title Screen"},
+    {"original": "リスタート", "translation": "Restart"},
+    {"original": "スクリーンショット", "translation": "Screenshot"}
+  ],
+  "choices": [
+    {"original": "はい", "translation": "Yes"},
+    {"original": "いいえ", "translation": "No"},
+    {"original": "買収", "translation": "Buy"},
+    {"original": "バトル", "translation": "Battle"},
+    {"original": "何もしない", "translation": "Nothing"}
+  ]
+}

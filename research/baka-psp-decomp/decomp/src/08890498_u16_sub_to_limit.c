@@ -1,0 +1,1 @@
+s32 u16_sub_to_limit(u16*p,s32 b,s32 c){s32 step=b&65535;u16 value;s32 limit=c&65535;*p-=step;value=*p;if(limit==0){if((s32)value>=65535-step){*p=limit;return 1;}return 0;}if((s32)limit>=(s32)value){*p=limit;return 1;}return 0;}

@@ -1,0 +1,5 @@
+extern u8 D_00FFFFFF;
+typedef struct{u8 pad[8];s16 alpha;u8 padA[0x202];u8 first;u8 padB[0x3b];u8 second;} State7;
+extern State7 D_08B0FEF8;extern s32 sprite_resource_table[];extern u8*board_get_turn_info(void);
+extern void sprite_set_active_resource(s32);extern void texture_bind_direct(s32,s32,s32);extern void sprite_draw_id_at(s32,s16,s16,u16,s32);
+void battle_draw_human_marker(void){s32 color=(D_08B0FEF8.alpha<<24)|(s32)&D_00FFFFFF;u8 first=D_08B0FEF8.first;if(first==board_get_turn_info()[1]){sprite_set_active_resource(0x42);texture_bind_direct(sprite_resource_table[0x420/4]+12,0,0);sprite_draw_id_at(0x170,4,0xd2,65535,color);}else{u8 second=D_08B0FEF8.second;if(second==board_get_turn_info()[1]){sprite_set_active_resource(0x42);texture_bind_direct(sprite_resource_table[0x420/4]+12,0,0);sprite_draw_id_at(0x170,0x19e,0xd2,65535,color);}}}

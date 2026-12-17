@@ -1,0 +1,8 @@
+/* identical to render_heap_free_callback (matched), with its names changed by decompdecomp */
+typedef void (*Callback)(void); extern Callback game_heap_api[10]; extern u8 render_vertex_state[]; extern s32 D_0895A430,D_0895A434; extern void memset(void *,s32,u32); extern void render_reset_tile_and_vertex_state(void); extern void render_heap_alloc_callback(void); extern void gim_set_main_allocators(Callback,Callback); extern void gim_set_resource_allocators(Callback,Callback); extern void gmo_set_heap_callbacks(Callback,Callback); extern void gmo_set_pool1_callbacks(Callback,Callback);
+extern void gmo_set_model_matrix(void); extern void gmo_update_all_bones_and_materials(void *); extern void gmo_draw_model_current_list(void *); extern void gmo_animate(void *,s32,f32);
+void runtime_heap_free_dispatch(void *p) { ((void (*)(void *))game_heap_api[3])(p); }
+typedef struct InitState { u32 words[9]; } InitState;
+extern char D_0080011E;
+void render_init_state_and_allocators(void) { InitState *p=(InitState *)render_vertex_state; memset(p,0,0x24); p->words[4]=(u32)&D_0080011E; D_0895A430=0; D_0895A434=0; render_reset_tile_and_vertex_state(); gim_set_main_allocators(render_heap_alloc_callback,(Callback)runtime_heap_free_dispatch); gim_set_resource_allocators(render_heap_alloc_callback,(Callback)runtime_heap_free_dispatch); gmo_set_heap_callbacks(render_heap_alloc_callback,(Callback)runtime_heap_free_dispatch); gmo_set_pool1_callbacks(render_heap_alloc_callback,(Callback)runtime_heap_free_dispatch); }
+void gmo_animate_and_draw_with_matrix(void *p,s32 unused,s32 n,f32 f) { gmo_set_model_matrix(); gmo_animate(p,n,f); gmo_update_all_bones_and_materials(p); gmo_draw_model_current_list(p); }

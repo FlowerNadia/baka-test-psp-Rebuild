@@ -1,0 +1,8 @@
+typedef struct{u32 unused;u16*pc;s16 half8;u8 padA[2];u8 active,padD,flag;u8 padF[9];s16 half18;u8 pad1A[38];s32 word40;u8 pad44[8];s16 half4C;u16 mode;u8 pad50[466];u8 byte222,byte223;u8 pad224[2620];u8 byteC60;} Script39;
+extern Script39 dialogue_script_state;extern s32 scenario_session[];
+extern s32 script_slots_idle(u16);extern void script_slots_set_motion(u16,s16,s16,s16,s16,u16);extern void msg_restore_auto_mode(void);
+extern void sprite_anim_reset_counter(s32),event_hook_dispatch(s32,s32),msg_clear_secondary_selector(void);
+void script_wait_slots_idle(void){dialogue_script_state.active=0;dialogue_script_state.flag=0;if(script_slots_idle(dialogue_script_state.pc[1])){dialogue_script_state.active=1;dialogue_script_state.pc+=2;}}
+void script_set_slot_motion(void){dialogue_script_state.active=1;dialogue_script_state.flag=0;script_slots_set_motion(dialogue_script_state.pc[1],(s16)dialogue_script_state.pc[2],(s16)dialogue_script_state.pc[3],(s16)dialogue_script_state.pc[4],(s16)dialogue_script_state.pc[5],dialogue_script_state.pc[6]);dialogue_script_state.pc+=7;}
+s32 msg_check_read_skip(void){if(dialogue_script_state.mode==2){if(dialogue_script_state.word40||!dialogue_script_state.byteC60){msg_restore_auto_mode();dialogue_script_state.word40=0;return 0;}return 1;}return 0;}
+void msg_reset_advance(u8 a,u8 b){dialogue_script_state.half18=0;dialogue_script_state.half8=0;dialogue_script_state.half4C=0;if(a)sprite_anim_reset_counter(0);if(!b)event_hook_dispatch(2,scenario_session[1]&65535);dialogue_script_state.byte222=0;dialogue_script_state.byte223=0;msg_clear_secondary_selector();}

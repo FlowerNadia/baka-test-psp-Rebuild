@@ -1,0 +1,2 @@
+extern u8 board_player_table[];extern s32 board_card_target_tick(u8*);extern void *items_get_or_default(void*,u8);extern void board_player_set_timed_effect(void*,u8,u8);
+s32 card_use_target_timed_effect_tick(u8*a,u8 b,u8 c){s32 status=board_card_target_tick(a+3);u8 result;switch(status){case 1:result=1;break;default:switch(status){case 2:result=1;break;default:return 0;}if(result)return 2;return 0;}board_player_set_timed_effect(items_get_or_default(board_player_table,a[3]),b,c);if(result)return 1;return 0;}

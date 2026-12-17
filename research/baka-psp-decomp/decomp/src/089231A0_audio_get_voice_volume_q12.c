@@ -1,0 +1,2 @@
+typedef struct {s32 x[16];} Channel; extern Channel audio_mixer_voices[];
+s32 audio_get_voice_volume_q12(u32 i,s32*x,s32*y){Channel*p;if(i>=8)return 0x80440005;if(!x)return 0x8044000A;if(!y)return 0x8044000A;p=&audio_mixer_voices[i];*x=p->x[2];*y=p->x[3];return 0;}

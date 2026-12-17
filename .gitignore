@@ -1,6 +1,5 @@
 
 0_iso/*.iso
-4_build/*.iso
 2_translated/union/*.bin
 2_translated/sc/*.bin
 3_patched/*
@@ -8,20 +7,37 @@
 *.BAC
 *.backup
 *.bak
-2_translated/union/01072.bin
-2_translated/union/01073.bin
-2_translated/union/01074.bin
-2_translated/union/01098.bin
-2_translated/union/01099.bin
-2_translated/union/01100.bin
-2_translated/union/01101.bin
-2_translated/union/01102.bin
-2_translated/union/01103.bin
-2_translated/union/01104.bin
-2_translated/union/01147.bin
-2_translated/union/01150.bin
-2_translated/union/01151.bin
-2_translated/union/01152.bin
-2_translated/union/01157.bin
-2_translated/union/01158.bin
-2_translated/union/01172.bin
+
+/4_build/*
+!/4_build/This is where the rebuild iso will appear.txt
+__pycache__/
+desktop.ini
+~$*
+.~lock.*#
+/tools/src/eboot/resident_ui_data.inc
+/1_extracted/movie/
+/1_extracted/voice-cues/
+/tools/src/subtitles/generated/
+/tools/src/eboot/equipment_popup_layout.inc
+/tools/src/eboot/ranking_name_layout.inc
+/tools/src/eboot/save_results_pixels.inc
+/tools/src/eboot/modal_dialog_layout.inc
+/tools/src/pr/generated/
+/tools/src/eboot/viewer_label_cells.inc
+/tools/src/eboot/sale_layout.inc
+/outputs/
+/tools/src/eboot/setup_parameter_layout.inc
+/tools/src/eboot/battle_name_layout.inc
+/tools/src/eboot/board_choice_layout.inc
+/tools/src/eboot/map_legend_layout.inc
+/tools/src/eboot/options_layout.inc
+/tools/src/eboot/player_count_layout.inc
+/tools/src/eboot/selection_name_lines_layout.inc
+
+# Local font inputs and generated EBOOT text
+/tools/src/eboot/*.otf
+/tools/src/eboot/ebootstringsDEF.asm
+/tools/src/eboot/ebootstringsPTR.asm
+
+# Generated UI extraction previews
+/1_extracted/ui/

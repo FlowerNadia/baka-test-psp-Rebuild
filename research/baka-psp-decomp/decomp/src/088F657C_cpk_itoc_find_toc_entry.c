@@ -1,0 +1,3 @@
+void cpk_toc_read_entry(s32,s32,u32);u32 cri_utf_get_u32(s32,u32,s32);
+s32 cpk_itoc_find_toc_entry(s32*p,s32 a,s32 b,s32 c){s32 r;u32 mid,key,v,hi,lo;key=b&0xffff;lo=0;hi=p[3];
+for(;;){mid=(lo+hi)>>1;v=cri_utf_get_u32(p[1],mid,0);if(v==key){cpk_toc_read_entry(c,a,cri_utf_get_u32(p[1],mid,1));r=1;break;}r=0;if(lo>=hi)break;if(key<v){if(mid){if(mid==lo)break;mid--;}hi=mid;}else lo=mid+1;}return r;}

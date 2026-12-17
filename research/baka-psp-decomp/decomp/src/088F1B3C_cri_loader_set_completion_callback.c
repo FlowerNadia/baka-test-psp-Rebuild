@@ -1,0 +1,3 @@
+typedef struct {u8 pad[0xAC];s32 lock;u8 gap[12];s32 b,c;} Obj;
+s32 cri_atomic_exchange_s32(void*,s32);void cri_report_error_code(s32,void*,s32);extern char D_08953760[],D_0895376C[];
+s32 cri_loader_set_completion_callback(Obj*a,s32 b,s32 c){switch(a==0){case 1:cri_report_error_code(0,D_08953760,-2);return -2;default:if(cri_atomic_exchange_s32(&a->lock,1)!=1){a->b=b;a->c=c;cri_atomic_exchange_s32(&a->lock,0);}else{cri_report_error_code(0,D_0895376C,-4);return -4;}return 0;}}

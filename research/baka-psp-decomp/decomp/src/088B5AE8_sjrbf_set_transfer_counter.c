@@ -1,0 +1,4 @@
+extern void sj_lock(void),sj_unlock(void),sj_report_error(char*);extern s32 crw_strcpy_ignoring_capacity(char*,s32,const char*),crw_strcat_ignoring_capacity(char*,s32,const char*);extern char D_0894C4B4[],D_0894C4D4[],D_0894C600[],D_0894C60C[];
+typedef struct {s32 vt,valid,pad[8],values[1];} Handle;
+static inline void report_error(const char*c,const char*m){char b[64];crw_strcpy_ignoring_capacity(b,64,c);crw_strcat_ignoring_capacity(b,64,m);sj_report_error(b);}
+void sjrbf_set_transfer_counter(Handle*p,u32 a,u32 b,s32 value){sj_lock();if(!p)report_error(D_0894C600,D_0894C4D4);else if(!p->valid)report_error(D_0894C60C,D_0894C4B4);else ((Handle*)((char*)p+(s32)((a*2+b)<<2)))->values[0]=value;sj_unlock();}

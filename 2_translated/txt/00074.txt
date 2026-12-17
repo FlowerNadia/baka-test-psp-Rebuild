@@ -564,7 +564,7 @@ Don't panic. Don't panic.
 Yoshii Akihisa Yoshii
 **********
 You know what they say,
-Slow and steady, just in case.
+slow and steady, just in case.
 
 --------------------
 [0085]

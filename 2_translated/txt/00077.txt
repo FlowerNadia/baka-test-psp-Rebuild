@@ -64,7 +64,7 @@ discuss with you ...
 [0009]
 Kouta Tsuchiya
 **********
-... negotiation denied. We are now
+... Negotiation denied. We are now
 fellow rivals.
 
 --------------------
@@ -114,7 +114,7 @@ going?!
 Yuuji Sakamoto
 **********
 Akihisa? 
-this one is in the bag.
+This one is in the bag.
 
 --------------------
 [0017]
@@ -149,7 +149,7 @@ try so hard...
 Yuuji Sakamoto
 **********
 Shimada, let's settle the score
-once and for all, Okay?
+once and for all, okay?
 
 --------------------
 [0022]
@@ -183,7 +183,7 @@ borrow this stuff...
 [0026]
 Kouta Tsuchiya
 **********
-... get your own.
+... Get your own.
 
 --------------------
 [0027]
@@ -225,7 +225,7 @@ man to man!
 Miharu Shimizu
 **********
 Who are you calling a man? No way
-It can lose to a swine like you!
+it can lose to a swine like you!
 
 --------------------
 [0033]
@@ -246,7 +246,7 @@ in myself...
 Souichi Nishimura
 **********
 But, zero ability!
-Which means, Supplementary class!
+Which means, supplementary class!
 
 --------------------
 [0036]
@@ -358,7 +358,7 @@ Before that, supplementary class!
 [0052]
 Kouta Tsuchiya
 **********
-... roger.
+... Roger.
 
 --------------------
 [0053]
@@ -491,7 +491,7 @@ Tsk... useless.
 [0072]
 Yuuji Sakamoto
 **********
-Okay, Let's just get this
+Okay, let's just get this
 over with!
 
 --------------------

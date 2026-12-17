@@ -1,0 +1,1 @@
+typedef struct{s32 x[8];}Info;extern s32 cri_utf_find_column(s32,s32);extern void cri_utf_get_value(s32,s32,s32,Info*);s32 cpk_utf_get_blob_by_name(s32 a,s32 b,s32 c,s32*d){volatile Info i;s32 t=cri_utf_find_column(a,c),r=0;if(t>=0){cri_utf_get_value(a,b,t,(Info*)&i);r=i.x[2];*d=i.x[3];}else *d=-1;return r;}

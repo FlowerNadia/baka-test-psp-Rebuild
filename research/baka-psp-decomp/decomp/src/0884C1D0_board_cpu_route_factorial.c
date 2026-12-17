@@ -1,0 +1,1 @@
+s32 board_cpu_route_factorial(void *p,u32 n){switch(n<2){default:return 1;case 0:return n*board_cpu_route_factorial(p,n-1);}}

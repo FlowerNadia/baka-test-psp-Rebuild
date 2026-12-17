@@ -7,28 +7,26 @@ Awesome, I won!
 [0001]
 Kouta Tsuchiya
 **********
-......I was careless.
+I was careless.
 
 --------------------
 [0002]
 Yuuji Sakamoto
 **********
-It's because of all that blood you lost
-before the battle.
+It's because of all that blood you lost before the battle.
 
 --------------------
 [0003]
 Mizuki Himeji
 **********
 Oh no, that can't do!
-If you don't eat something to supplement 
-what you lost...
+If you don't eat something to supplement what you lost...
 
 --------------------
 [0004]
 Mizuki Himeji
 **********
-Tsuchiya, please eat. 
+Kouta, please eat these.
 I baked these cookies myself.
 
 --------------------
@@ -48,7 +46,7 @@ I know! Why don't you all have some?
 [0007]
 Hideyoshi Kinoshita
 **********
-Sorry, but I have somewhere I need to be.
+S-Sorry, but I have somewhere I need to be.
 Really urgent business, you know!
 
 --------------------
@@ -62,19 +60,20 @@ Thanks for the concern, Himeji!
 [0009]
 Mizuki Himeji
 **********
-If so......what a waste.
+Oh my... What a waste.
 
 --------------------
 [0010]
 Mizuki Himeji
 **********
-Then, I guess Tsuchiya have to eat it all
+I guess you'll just have to eat it alone.
 
 --------------------
 [0011]
 Kouta Tsuchiya
 **********
-I guess you'll just have to eat it alone.
+U-Understood.
+I'll eat it... T-Thanks for the food--*gulp*
 
 --------------------
 [0012]
@@ -87,8 +86,8 @@ Is it any good?
 [0013]
 Kouta Tsuchiya
 **********
-......Ugh!
-AJust need... some rest--
+...ngh!
+Just need... some rest--
 
 --------------------
 [0014]

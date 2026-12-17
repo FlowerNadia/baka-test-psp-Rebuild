@@ -1,0 +1,6 @@
+typedef struct{u8 pad[12];s32 val;u8 rest[32];} Entry;extern Entry dialogue_texture_slots[];extern void msg_set_backlog_name_buffers(void),sceKernelDcacheWritebackRange(void*,s32),texture_bind_with_offsets(void*,s32,s32);
+void dialogue_set_texture_offsets(s32 a,s32 b,s32 c,s32 d){dialogue_texture_slots[1].val=a;dialogue_texture_slots[2].val=b;dialogue_texture_slots[3].val=c;dialogue_texture_slots[4].val=d;msg_set_backlog_name_buffers();}
+void dialogue_writeback_texture_range(void*a,s32 b,u8 c){if(c<10)sceKernelDcacheWritebackRange(a,b);}
+void dialogue_bind_texture_slot(u8 a){if(a<10)texture_bind_with_offsets(&dialogue_texture_slots[a].val,1,1);}
+extern s32 slot_get_current_image_id(s32),slot_get_target_image_id(s32);extern struct{u8 pad[0x214];u8 status[1];}dialogue_script_state;
+void dialogue_update_slot0_image_status(u8 a){s32 r=0;if(slot_get_current_image_id(0)!=65535&&(r=0,slot_get_target_image_id(0)!=65535))r=1;else if(slot_get_current_image_id(0)!=65535||slot_get_target_image_id(0)!=65535)r=2;dialogue_script_state.status[a]=r;}

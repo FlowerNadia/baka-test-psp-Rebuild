@@ -1,0 +1,3 @@
+extern void sprite_dialog_draw_piece(s32,s16*,s16,s32);
+extern void dialog_draw_number(s16*,s16,s32,s32);
+void sprite_dialog_draw_800_lines(s16 x,s16 y,s32 a){s16 orig;x+=5;orig=x;sprite_dialog_draw_piece(0x26,&x,y,a);sprite_dialog_draw_piece(0x10,&x,y,a);sprite_dialog_draw_piece(0x29,&x,y,a);y+=16;x=orig;dialog_draw_number(&x,y,a,0x320);sprite_dialog_draw_piece(0x2b,&x,y,a);sprite_dialog_draw_piece(0x2a,&x,y,a);sprite_dialog_draw_piece(0x27,&x,y,a);}

@@ -1,0 +1,1 @@
+s32 CountAsciiBeforeColon(u8 *p){s32 skip=0,count=0;u32 i;if(!p)return 0;for(i=0;i<31;i++){u8 c=p[i];if(skip>0)skip--;else if((s8)c<0)skip=1;else{if(c==0||c==':')break;count++;}}return count;}

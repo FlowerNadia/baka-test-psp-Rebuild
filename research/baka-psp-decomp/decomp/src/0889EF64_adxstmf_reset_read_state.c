@@ -1,0 +1,2 @@
+typedef struct {u8 unk0;volatile s8 state,kind;u8 pad3[0x15];s32 limit;u8 pad1c[0xc];volatile s32 count,other;u8 pad30[8];s32 pos;u8 pad3c[0xf];volatile s8 active;u8 pad4c[4];s32 last;} ResetState;
+void adxstmf_reset_read_state(ResetState*p){p->pos=0;p->last=0;if(p->limit==0)p->state=3;else p->state=2;p->kind=0;p->count=0;p->other=0;p->active=1;}

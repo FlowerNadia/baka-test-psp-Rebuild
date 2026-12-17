@@ -1,0 +1,1 @@
+extern u32 *gmo_command_cursor;void gu_patch_jump_to_current_list(u32*out){if(out){u32 a=(u32)gmo_command_cursor,lo=a;a=(a>>24)&15;a<<=16;lo&=0xffffff;a|=0x10000000;lo|=0x09000000;out[-2]=a;out[-1]=lo;}}

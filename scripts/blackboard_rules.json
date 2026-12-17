@@ -1,0 +1,22 @@
+{
+  "asset": "union/01074.bin image 1",
+  "reference": "User-supplied corrected blackboard artwork, 2026-12-16",
+  "font": "{WINDIR}/Fonts/CHILLER.TTF",
+  "font_size": 15,
+  "horizontal_scale": 1.3,
+  "chalk_rgb": [232, 228, 230],
+  "plane_size": [440, 160],
+  "board_quad": [[20, 41], [454, 20], [460, 169], [25, 188]],
+  "text_x": 72,
+  "check_x": 53,
+  "top": 8,
+  "line_height": 16,
+  "paragraph_gap": 4,
+  "max_line_width": 340,
+  "rules": [
+    "You will buy and sell equipment using virtual currency.",
+    "The equipment can be taken by fighting each other with\nyour avatars.",
+    "Instead of wars between classes, only 4 players\nwill compete per match.",
+    "As we compete throughout the school, anyone who wins\n3 times in a row will be granted a prize."
+  ]
+}

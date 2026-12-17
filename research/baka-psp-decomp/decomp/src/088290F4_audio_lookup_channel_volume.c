@@ -1,0 +1,2 @@
+extern s16 audio_standard_volume_table[],audio_voice_volume_table[];
+s16 audio_lookup_channel_volume(u8 a,s32 b){s16 r=-960;if(a<12&&b<11){switch(a){case 2:r=audio_voice_volume_table[b];break;case 3:r=audio_voice_volume_table[b];break;default:r=audio_standard_volume_table[b];break;}}return r;}

@@ -106,7 +106,7 @@ Not interested!
 [0016]
 Shouko Kirishima
 **********
-...  let’s duel.
+...  Let’s duel.
 
 --------------------
 [0017]
@@ -119,7 +119,7 @@ It’s a lost cause already...
 [0018]
 Shouko Kirishima
 **********
-...please be my battle
+...Please be my battle
 opponent.
 
 --------------------
@@ -133,7 +133,7 @@ I’m in your care.
 [0020]
 Shouko Kirishima
 **********
-...let’s duel.
+...Let’s duel.
 
 --------------------
 [0021]
@@ -173,7 +173,7 @@ Ugh...I’m troubled.
 Shouko Kirishima
 **********
 ...I’ll have you hand over
-This equipment.
+this equipment.
 
 --------------------
 [0027]
@@ -212,7 +212,7 @@ Even if I have to stop you by force!
 [0032]
 Shouko Kirishima
 **********
-... it’s my victory.
+... It’s my victory.
 
 --------------------
 [0033]
@@ -238,8 +238,8 @@ Th-that’s not necessary!
 [0036]
 Shouko Kirishima
 **********
-...the difference was 
-Paper-thin but I’ve won.
+...The difference was 
+paper-thin but I’ve won.
 
 --------------------
 [0037]
@@ -266,7 +266,7 @@ best!
 [0040]
 Shouko Kirishima
 **********
-...the match’s decided.
+...The match’s decided.
 
 --------------------
 [0041]
@@ -342,13 +342,13 @@ Kinoshita, to the supplementary class!
 Hideyoshi Kinoshita
 **********
 Well then, I should hurry
-Up and get on with it.
+up and get on with it.
 
 --------------------
 [0052]
 Shouko Kirishima
 **********
-...match ends.
+...Match ends.
 
 --------------------
 [0053]
@@ -361,14 +361,14 @@ Kouta Tsuchiya
 Souichi Nishimura
 **********
 However, before that, 
-Loser to the supplementary class!
+loser to the supplementary class!
 
 --------------------
 [0055]
 Kouta Tsuchiya
 **********
-...got it. I’ll just head to 
-The supplementary classroom.
+...Got it. I’ll just head to 
+the supplementary classroom.
 
 --------------------
 [0056]
@@ -453,32 +453,32 @@ Shouko Kirishima
 [0068]
 Shouko Kirishima
 **********
-...a fine card.
+...A fine card.
 
 --------------------
 [0069]
 Shouko Kirishima
 **********
-...this is a poor card.
+...This is a poor card.
 
 --------------------
 [0070]
 Shouko Kirishima
 **********
-...for Yuuji’s sake, I 
+...For Yuuji’s sake, I 
 must win this.
 
 --------------------
 [0071]
 Shouko Kirishima
 **********
-...there’s no time.
+...There’s no time.
 
 --------------------
 [0072]
 Shouko Kirishima
 **********
-...just a bit more.
+...Just a bit more.
 
 --------------------
 [0073]
@@ -498,7 +498,7 @@ of something.
 [0075]
 Shouko Kirishima
 **********
-...area conquered.
+...Area conquered.
 
 --------------------
 [0076]
@@ -510,13 +510,13 @@ Shouko Kirishima
 [0077]
 Shouko Kirishima
 **********
-...all done.
+...All done.
 
 --------------------
 [0078]
 Shouko Kirishima
 **********
-...they got in my way…
+...They got in my way…
 
 --------------------
 [0079]
@@ -554,7 +554,7 @@ I refuse to do so even for one round!
 [0084]
 Shouko Kirishima
 **********
-...that’s a lie. Yuuji is just too shy 
+...That’s a lie. Yuuji is just too shy 
 and said that.
 
 --------------------
@@ -568,25 +568,25 @@ you see me as being shy...
 [0086]
 Shouko Kirishima
 **********
-...as usual. 
+...As usual. 
 
 --------------------
 [0087]
 Shouko Kirishima
 **********
-...bad luck.
+...Bad luck.
 
 --------------------
 [0088]
 Shouko Kirishima
 **********
-...you got too arrogant.
+...You got too arrogant.
 
 --------------------
 [0089]
 Shouko Kirishima
 **********
-...the plan that I’ve set 
+...The plan that I’ve set 
 up has been spoiled.
 
 --------------------
@@ -594,21 +594,21 @@ up has been spoiled.
 Shouko Kirishima
 **********
 ...I can endure this if
-It’s only this much.
+it’s only this much.
 
 --------------------
 [0091]
 Shouko Kirishima
 **********
-...the funds for the 
-Love nest is...
+...The funds for the 
+love nest is...
 
 --------------------
 [0092]
 Shouko Kirishima
 **********
-...let’s start by 
-Confirming the route.
+...Let’s start by 
+confirming the route.
 
 --------------------
 [0093]

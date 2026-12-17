@@ -1,0 +1,1 @@
+extern s32 gamedata_install_callback_result, gamedata_install_busy_flag; extern s32 sceUtilityGamedataInstallGetStatus(void); s32 gamedata_install_poll(void) { switch(sceUtilityGamedataInstallGetStatus() | gamedata_install_busy_flag) { case 0: return 1; default: return gamedata_install_callback_result; } }

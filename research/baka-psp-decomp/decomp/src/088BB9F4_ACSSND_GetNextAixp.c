@@ -1,0 +1,1 @@
+typedef struct Voice Voice;struct Voice{struct{int pad[17];int(*get)(Voice*);}*vt;};extern char D_0894D1D4[];extern void acs_report_error(char*);int ACSSND_GetNextAixp(int*p){int i;Voice*v;if(!p[22]){acs_report_error(D_0894D1D4);return 0;}if(!p[39])return 0;i=p[4]+1;if(i>=p[42])i=0;v=((Voice**)p)[i];return v->vt->get(v);}

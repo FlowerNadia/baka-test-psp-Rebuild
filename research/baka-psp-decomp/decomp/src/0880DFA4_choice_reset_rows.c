@@ -1,0 +1,3 @@
+typedef struct {u8 pad[0x54];u16 a,b;u32 c;u16 d,e,f,g;u8 rest[0x8c];u16 f0;u8 f2[2];u8 f4,f5;u16 f6;u8 f8[4];s8 fc;u8 fd;u16 fe;} State;
+extern State dialogue_script_state; extern void choice_clear_texture(void);
+void choice_reset_rows(u8 a, State *p){s32 i=0;u32 invalid=65535;u32 empty=255;p=&dialogue_script_state;for(;i<5;i++,p=(State*)((u8*)p+20)){p->b=invalid;p->c=0;p->e=empty;p->g=0;}if(a){dialogue_script_state.f0=0;dialogue_script_state.fc=0;dialogue_script_state.fd=0;for(i=0,p=&dialogue_script_state;i<5;i++,p=(State*)((u8*)p+20)){p->a=0;p->d=0;}choice_clear_texture();}dialogue_script_state.f4=0;dialogue_script_state.f6=0;dialogue_script_state.fe=0;}

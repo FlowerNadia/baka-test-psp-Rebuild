@@ -1,0 +1,2 @@
+extern void gum_matrix_mode(s32);extern void gum_push_matrix(void);extern void gum_load_identity(void);extern void gum_ortho(f32,f32,f32,f32,f32,f32);extern void gum_look_at(f32*,f32*,f32*);
+void camera_push_screen_ortho(void){f32 eye[3],up[3],at[3];gum_matrix_mode(0);gum_push_matrix();gum_load_identity();gum_ortho(0.f,480.f,272.f,0.f,200.f,-400.f);eye[0]=0.f;eye[1]=0.f;eye[2]=10.f;up[0]=0.f;up[1]=1.f;up[2]=0.f;at[0]=0.f;at[1]=0.f;at[2]=1.f;gum_matrix_mode(1);gum_push_matrix();gum_load_identity();gum_look_at(eye,up,at);gum_matrix_mode(2);gum_load_identity();}

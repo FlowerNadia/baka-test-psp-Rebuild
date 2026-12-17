@@ -1,0 +1,3 @@
+typedef struct {s32 item[16];s32 handle;s32 pad[27];void(*begin)(void*);void*beginarg;void(*end)(void*);void*endarg;} Obj;
+s32 acssvr_is_initialized(Obj*);s32 acsvhl_is_enabled(s32);void acsvhl_update_ducking(s32);void acssvr_update_sound(Obj*,s32);
+void acssvr_update(Obj*p){s32 i;s32 *v; if(!acssvr_is_initialized(p))return; if(p->begin)p->begin(p->beginarg);if(acsvhl_is_enabled(p->handle))acsvhl_update_ducking(p->handle);i=0;v=p->item;for(;i<16;i++,i+=7){if(*v)acssvr_update_sound(p,*v);v++;if(*v)acssvr_update_sound(p,*v);v++;if(*v)acssvr_update_sound(p,*v);v++;if(*v)acssvr_update_sound(p,*v);v++;if(*v)acssvr_update_sound(p,*v);v++;if(*v)acssvr_update_sound(p,*v);v++;if(*v)acssvr_update_sound(p,*v);v++;if(*v)acssvr_update_sound(p,*v);v++;}if(p->end)p->end(p->endarg);}

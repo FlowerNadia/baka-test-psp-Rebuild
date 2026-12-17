@@ -1,0 +1,31 @@
+void sprite_draw_id_at(u16,s16,s16,u16,s32);
+void sprite_draw_x_advance_at(u16,u16,s16,s16,u16,s32);
+void sprite_draw_y_advance_at(u16,u16,s16,s16,u16,s32);
+void sprite_draw_resized_at(u16,u16,u16,s16,u16,s32);
+u16 sprite_get_width(u16);
+u16 sprite_get_height(u16);
+typedef struct {u32 a,b,c,count;} SpriteSet;
+extern SpriteSet sprite_resource_table[];
+extern s32 sprite_active_resource;
+void sprite_draw_nine_slice(u16 id, u16 w, u16 h, s16 x, s32 y, s32 color) {
+    s32 i = id;
+    s16 cy = y, cx = x;
+    if (id >= sprite_resource_table[sprite_active_resource].count) return;
+    sprite_draw_id_at(i, cx, cy, 0xFFFF, color);
+    cx = x + sprite_get_width(i);
+    sprite_draw_x_advance_at(i + 1, w, cx, cy, 0xFFFF, color);
+    cx += w;
+    sprite_draw_id_at(i + 2, cx, cy, 0xFFFF, color);
+    cy += sprite_get_height(i + 2);
+    sprite_draw_y_advance_at(i + 3, h, x, cy, 0xFFFF, color);
+    cx = x + sprite_get_width(i + 3);
+    sprite_draw_resized_at(i + 4, w, h, cx, cy, color);
+    cx += w;
+    sprite_draw_y_advance_at(i + 5, h, cx, cy, 0xFFFF, color);
+    cy += h;
+    sprite_draw_id_at(i + 6, x, cy, 0xFFFF, color);
+    cx = x + sprite_get_width(i + 6);
+    sprite_draw_x_advance_at(i + 7, w, cx, cy, 0xFFFF, color);
+    cx += w;
+    sprite_draw_id_at(i + 8, cx, cy, 0xFFFF, color);
+}

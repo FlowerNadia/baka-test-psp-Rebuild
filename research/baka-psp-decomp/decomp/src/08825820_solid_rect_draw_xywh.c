@@ -1,0 +1,5 @@
+typedef struct {s32 a,b;s16 x,y,z,pad;} Vtx; extern Vtx solid_vertex_pair[2]; extern void render_prepare_untextured_2d(void),render_set_vertex_depth(s32),render_submit_sprite_pair(void*),render_submit_line_strip(void*,s32);
+void line_pair_set_color_depth(s32 a,s32 b){solid_vertex_pair[0].b=a;solid_vertex_pair[0].z=b;solid_vertex_pair[1].b=a;solid_vertex_pair[1].z=b;}
+void solid_rect_begin(s32 a,s32 b){render_prepare_untextured_2d();solid_vertex_pair[0].b=a;solid_vertex_pair[0].z=b;solid_vertex_pair[1].b=a;solid_vertex_pair[1].z=b;}
+void solid_rect_draw_xywh(s32 x,s32 y,u32 w,u32 h,s32 f){x=(s16)x;y=(s16)y;w&=65535;h&=65535;solid_vertex_pair[0].x=x;solid_vertex_pair[0].y=y;solid_vertex_pair[1].x=x+w;solid_vertex_pair[1].y=y+h;if(f)render_set_vertex_depth(f&65535);render_submit_sprite_pair(solid_vertex_pair);}
+void line_pair_draw_delta(s32 x,s32 y,u32 w,u32 h,s32 f){x=(s16)x;y=(s16)y;w&=65535;h&=65535;solid_vertex_pair[0].x=x;solid_vertex_pair[0].y=y;solid_vertex_pair[1].x=x+w;solid_vertex_pair[1].y=y+h;if(f)render_set_vertex_depth(f&65535);render_submit_line_strip(solid_vertex_pair,2);}

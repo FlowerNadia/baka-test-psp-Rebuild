@@ -1,0 +1,1 @@
+void psprna_set_silence_fill_mode(void *p,s32 v) { *(s8 *)((char *)p+0x2c)=v; if(v!=1) return; *(s32 *)((char *)p+0x14)=0; }

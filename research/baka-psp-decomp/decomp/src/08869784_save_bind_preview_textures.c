@@ -1,0 +1,8 @@
+extern s32 snapshot_last_indices; s32 snapshot_get_last_index(s32 a){s32 v=*(s32*)(((a&255)*4)+(u32)&snapshot_last_indices);s32 r=0;if(v!=-1)r=v&255;return r;}
+typedef struct{u8 pad[0x22];u16 count;} Counter;extern s32 snapshot_menu_state;s32 snapshot_load_delay_tick(void){s32 v=(*(u16*)((s8*)&snapshot_menu_state+0x22))+1;(*(u16*)((s8*)&snapshot_menu_state+0x22))=v;if((v&65535)>=31)return 1;return 0;}
+typedef struct{u8 pad[0x102];u8 count,timer;} Repeated;extern s32 text_capture_state;void text_capture_next_row(void){s32 v=(*((u8*)&text_capture_state+0x102))+1;(*((u8*)&text_capture_state+0x102))=v;if((v&255)>=4){(*((u8*)&text_capture_state+0x102))=3;(*((s8*)&text_capture_state+0x103))=20;return;}(*((s8*)&text_capture_state+0x103))=0;}
+typedef struct{u8 pad[12];s32 data;u8 pad2[16];s32 other;} Item;
+typedef struct{u8 pad[16];Item *a;u8 pad2[12];Item *b;} Main;
+extern s32 sprite_resource_table,asset_shared_scratch;
+extern s32 resource_get_slice_ptr(s32),texture_vram_address(s32);extern void sceKernelDcacheWritebackRange(s32,s32);
+s32 save_bind_preview_textures(void){((Main*)&sprite_resource_table)->a->data=resource_get_slice_ptr(1);((Main*)&sprite_resource_table)->a->other=resource_get_slice_ptr(22);((Main*)&sprite_resource_table)->b->data=asset_shared_scratch;((Main*)&sprite_resource_table)->b->other=texture_vram_address(0);sceKernelDcacheWritebackRange(resource_get_slice_ptr(1),0x8000);sceKernelDcacheWritebackRange(resource_get_slice_ptr(22),0x400);return 1;}

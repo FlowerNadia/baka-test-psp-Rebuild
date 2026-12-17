@@ -1,0 +1,3 @@
+static inline f32 uf(u32 n){return (f32)n;}
+extern u32 (*D_0893C00C[] )();extern u8 exam_subject_ratings[];
+u32 exam_roll_score(u8 a,u8 b){u32 r,v;s32 n,m;f32 f,g;D_0893C00C[5](D_0893C00C[20]());r=D_0893C00C[6](100);f=(exam_subject_ratings[a*24+b]/100.f)*9200.f;if(f<2147483648.f){n=(s32)f;m=n;}else{n=(s32)(f-2147483648.f)+0x80000000;m=n;}f=(f32)(u32)m;v=(u32)(f+(r*1000)/100.f);if(v>=10000)v=10000;return v;}

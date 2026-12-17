@@ -1,0 +1,4 @@
+s32 sceUtilitySavedataGetStatus(void),sceUtilitySavedataUpdate(s32),sceUtilitySavedataShutdownStart(void);
+extern struct{u8 pad[0x24];void(*cb)(s32,void(*)(void));} game_runtime_api;
+extern struct{u8 pad[0x830];s32 result,state;} savedata_work;
+void savedata_update_callback(void){u32 st=sceUtilitySavedataGetStatus();switch(st){case 1:savedata_work.state=1;return;case 2:savedata_work.result=sceUtilitySavedataUpdate(1);return;case 3:savedata_work.result=sceUtilitySavedataShutdownStart();case 4:return;case 0:game_runtime_api.cb(0,0);savedata_work.result=0;savedata_work.state=0;break;default:return;}}

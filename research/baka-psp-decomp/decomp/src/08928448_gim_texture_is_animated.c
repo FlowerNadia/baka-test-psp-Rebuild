@@ -1,0 +1,2 @@
+s32 gim_texture_is_animated(u32*p){s32 r=0;if(p)r=__builtin_allegrex_ext(p[1],4,1);return r;}
+void gim_anim_set_looping(u32*p,s32 a){if(p){if(!a){p[1]|=128;return;}p[1]=__builtin_allegrex_ins(p[1],0,7,1);}}

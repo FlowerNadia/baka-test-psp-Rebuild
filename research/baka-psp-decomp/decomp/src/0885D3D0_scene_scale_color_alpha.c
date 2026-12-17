@@ -1,0 +1,2 @@
+extern char D_FFFFFF[];
+void scene_scale_color_alpha(s32 *arg0,s32 arg1,s16 arg2){if(arg0){switch(arg2){case 255:*arg0=arg1;break;default:*arg0=((((u32)(((u32)(arg1&0xff000000)>>24)*arg2)/255U)&255)<<24)|(arg1&(s32)D_FFFFFF);break;}}}

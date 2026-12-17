@@ -1,0 +1,1 @@
+s32 label_copy_glyphs(u16*p,u16*out,u8 a,u8 b){s32 limit=a,wrap=b,stop,i,total;u16*dst;total=0;i=0;stop=0;if(wrap){*out=0x39;i=1;limit=(limit+1)&255;}while(*p!=0xffff){if(i<limit){if(*p==0x29)stop=1;if(!stop)out[i++]=*p;}p++;total++;}dst=out+i;if(wrap){*dst=0x3a;i++;dst=out+i;}*dst=0xffff;return total&65535;}

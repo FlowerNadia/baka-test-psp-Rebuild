@@ -1,0 +1,2 @@
+extern s32 script_resolve_slot_selector(u16);extern void script_slot_set_motion(s32,s16,s16,s16,s16,u16);
+void script_slots_set_motion(u16 a,s16 b,s16 c,s16 d,s16 e,u16 f){s32 i;if(a==65535){for(i=2;i<7;i++)script_slot_set_motion((u16)i,b,c,d,e,f);}else{s32 n=script_resolve_slot_selector(a);if(n<7)script_slot_set_motion(n,b,c,d,e,f);}}

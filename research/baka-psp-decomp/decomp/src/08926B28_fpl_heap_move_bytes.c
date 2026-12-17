@@ -1,0 +1,1 @@
+void *fpl_heap_move_bytes(void *dst,const void *src,s32 n){u8 *d=dst;const u8 *s=src;if(!d)return 0;if(d>=s){--n;while(n>=0){d[n]=s[n];--n;}}else{loop: if(n>0){*d=*s;--n;++s;++d;goto loop;}}return dst;}

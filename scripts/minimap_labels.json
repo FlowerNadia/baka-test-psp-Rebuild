@@ -1,0 +1,36 @@
+{
+  "turns_left": {
+    "original": "残りターン",
+    "translation": "Turns left:",
+    "sprite": 20
+  },
+  "target": {
+    "original": "目標表示",
+    "translation": "Target",
+    "sprite": 21
+  },
+  "win_gp": {
+    "original": "目標GP",
+    "translation": "Win GP:",
+    "sprite": 22
+  },
+  "minimap": {
+    "original": "ミニマップ表示",
+    "translation": "Minimap",
+    "sprite": 23
+  },
+  "view_map": {
+    "original": "マップを確認する",
+    "translation": "View Map",
+    "sprite": 82
+  },
+  "back": {
+    "source_key": "ui_board_prompt_back",
+    "sprite": 24
+  },
+  "confirm": {
+    "original": "決定",
+    "translation": "OK",
+    "sprite": 83
+  }
+}

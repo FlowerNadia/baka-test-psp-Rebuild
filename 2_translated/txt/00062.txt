@@ -1,100 +1,98 @@
 [0000]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
 ......That's weird.
-Where is Yuuji and everyone?
+Where is everyone?
 
 --------------------
 [0001]
 Yuuko Kinoshita
 **********
-Ah, are you looking for someone?
+Looking for someone?
 
 --------------------
 [0002]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
-(This is a chance, isn't it?
-The target walked into our trap!)
+(Is this my opportunity?
+The target walked into out trap!)
 
 --------------------
 [0003]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
-(But, Yuuji and the others aren't here...
-Can I win alone!?)
+(But, I'm the only one here.....
+Do I even stand a chance?!)
 
 --------------------
 [0004]
 Yuuko Kinoshita
 **********
-How is it? Will you battle me?
-......It's your aim, is it not?
+Well? Are we going to battle?
+......It's what they told you to do, right?
 
 --------------------
 [0005]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
-How did you find out!
-It can't be that......you've read our 
-minds!?
+How'd you know about that?!
+Can you see into my mind!?
 
 --------------------
 [0006]
 Yuuko Kinoshita
 **********
-Ah, just like that.
-I've seen through everything.
+Ever the idiot, as always.
+I can read you like a book.
 
 --------------------
 [0007]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
-When did you get such a power...
-truly a Class A student!
+Psycho-kenesis powers? You really are a Class A student.
 
 --------------------
 [0008]
 Yuuko Kinoshita
 **********
-Other than that, don't you have something
-you want? If so, to increase the number 
-of victory stars, You'll have to battle.
+Nevermind that nonsense, don't you want the prize?
+If so, you'll need more victory stars,
+Which means, we'll have to battle.
 
 --------------------
 [0009]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
-It's true if you put it that way.
-I can't get the prize if I don't win...
+I guess you're right.
+I can't get the prize if I don't beat you......
 
 --------------------
 [0010]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
-......Fine, here I come, Kinoshita-san!
+......Fine, here I come, Yuuko!
 Let's battle!
 
 --------------------
 [0011]
 Yuuko Kinoshita
 **********
-(Great! He fell for it easily!
+(He fell hook line and sinker,
 As expected of Class F's infamous idiot.
-I'll win easily!)
+This will be a piece of cake!)
 
 --------------------
 [0012]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
-But Kinoshita-san, don't we need 4 people
-in a team? What about the other 2?
+But Yuuko, don't we need 4 people for a team?
+What about the other 2?
 
 --------------------
 [0013]
 Yuuko Kinoshita
 **********
-Ahh, then we'll simply just--
+Well, I guess we'll just--
 
 --------------------
 [0014]
@@ -106,30 +104,30 @@ Shouko Kirishima
 [0015]
 Yuuko Kinoshita
 **********
-(Class rep!? The biggest enemy is here.
+(Class rep!? The juggernaut of Class A is here?!.
 I thought it'd be an easy win......)
 
 --------------------
 [0016]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
-Kirishima!
-Why did you come here on purpose.....
+Shouko!
+You came at a great time...
 
 --------------------
 [0017]
 Shouko Kirishima
 **********
 .....I passed by coincidently.
-But, to achieve my aim, I need opponents.
+But, to get my prize, others must fall.
 
 --------------------
 [0018]
 Yuuko Kinoshita
 **********
-Wa, wait! Even if class rep's here,
-we still lack 1 more.
-Why don't we go somewhere else?
+Wa, wait!
+Even with the class rep here, we can't battle.
+We still need a fourth person, so maybe some other ti--
 
 --------------------
 [0019]
@@ -147,46 +145,44 @@ You're......!
 [0021]
 Minami Shimada
 **********
-This time we can't say for sure.
-Since one of the members here
-Is none other than Kirishima-san.
+This time, It'll be different.
+With our new ultimate weapon,
+Class A's own valedictorian
 
 --------------------
 [0022]
 Shouko Kirishima
 **********
-......I only fight for myself.
+......I'm only here for my prize.
 
 --------------------
 [0023]
 Minami Shimada
 **********
-But, you don't want to lose to Kinoshita,
-right?
-You'll also lose your prize!
+But, you don't want to lose to Yuuko, right?
+You won't get your prize if you do.
 
 --------------------
 [0024]
 Shouko Kirishima
 **********
 ......I won't lose.
-Until I've built a love nest in Fumizuki
-High School.
+Fumizuki Academy will be my love nest.
 
 --------------------
 [0025]
-Yoshii Akihisa Yoshii
+Akihisa Yoshii
 **********
-Although I don't get it,
-But we've enough people,
-And the battle is on, is it not?
+...I don't understand,
+But I guess we have enough people now,
+Ready when you losers are.
 
 --------------------
 [0026]
 Yuuko Kinoshita
 **********
-Fine.
-I just need to be wary of class rep,
-she is almost unbeatable.....Let's begin!
+This is fine.
+If I can just handle the class rep,
+She's almost unbeatable...Let's begin!
 
 --------------------

@@ -1,0 +1,1 @@
+void adx_enter_noop(void);void adx_leave_noop(void);void adx_report_error(const char*);extern char D_0894A1C4[];s32 adxt_get_output_pan(void*p,s32 n){s32 r=0;adx_enter_noop();if(!p)adx_report_error(D_0894A1C4);else r=((s16*)((u8*)p+0x42))[n];adx_leave_noop();return r;}

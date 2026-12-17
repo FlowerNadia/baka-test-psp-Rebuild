@@ -1,0 +1,1 @@
+typedef struct{u8 pad[2];u8 index;u8 rest[5];}Entry;extern s32 D_08935EE8[];extern Entry character_sprite_frame_states[];s32 character_frame_packed_uv(s32 arg0){s32 i=arg0&255;switch(i<9){case 0:return 0;default:return D_08935EE8[i]+(character_sprite_frame_states[i].index<<6);}}
